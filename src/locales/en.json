@@ -88,7 +88,7 @@
     "Everything saved on your device"
   ],
   "currentPlan": "Your current plan",
-  "monthlyPrice": "$2.90",
+  "monthlyPrice": "€2.90",
   "monthly": "Monthly membership",
   "perMonth": "per month",
   "monthlyDescription": "A little care, one month at a time.",
@@ -96,7 +96,7 @@
   "annualSavingsDetail": "12 months for the price of 10 with annual membership.",
   "annual": "Annual membership",
   "bestValue": "BEST VALUE",
-  "annualPrice": "$29",
+  "annualPrice": "€29",
   "perYear": "per year",
   "annualDescription": "More room for curiosity. A whole year of care.",
   "annualFeatures": [

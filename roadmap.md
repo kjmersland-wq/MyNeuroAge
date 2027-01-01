@@ -8,4 +8,4 @@ Publication note: offline worker generation is verified; real offline reopening 
 
 ## Membership pricing
 - [x] Localize monthly membership labels and annual two-month savings message.
-- [x] Display and verify confirmed monthly/annual prices: 29/290 NOK, 2.90/29 USD, 8.90/89 PLN.
+- [x] Display and verify confirmed monthly/annual prices: €2.90 monthly and €29 annually in every language.
