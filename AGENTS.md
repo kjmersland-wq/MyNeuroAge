@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start with small React/TypeScript modules and Tailwind v4; the fixed file router supports localized English, Norwegian, and Polish views.
+- All personal data is client-only localStorage, validated on load; never add accounts, backend functions, or a database, to preserve the requested device-only privacy.
+- Centralize translated copy in src/locales and visual tokens in src/styles.css, to keep language and design consistent.
+- Generate offline caching with vite-plugin-pwa and register only through src/lib/offline.ts outside development and preview, to avoid stale previews.

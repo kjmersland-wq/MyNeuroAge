@@ -9,7 +9,43 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+import { VitePWA } from "vite-plugin-pwa";
+
 export default defineConfig({
+  vite: {
+    plugins: [
+      VitePWA({
+        strategies: "generateSW",
+        registerType: "autoUpdate",
+        injectRegister: null,
+        devOptions: { enabled: false },
+        outDir: "dist/client",
+        filename: "sw.js",
+        manifest: false,
+        includeAssets: ["favicon.svg", "icon-192.png", "icon-512.png", "manifest.webmanifest"],
+        workbox: {
+          navigateFallback: null,
+          globPatterns: ["**/*.{js,css,woff2,svg,png,webmanifest}"],
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+          runtimeCaching: [
+            {
+              urlPattern: ({ request, url }) =>
+                request.mode === "navigate" && !url.pathname.startsWith("/~oauth"),
+              handler: "NetworkFirst",
+              options: { networkTimeoutSeconds: 4 },
+            },
+            {
+              urlPattern: ({ url }) =>
+                url.origin === self.location.origin &&
+                /\/assets\/.*[-.][a-zA-Z0-9_-]{8,}\.(?:js|css|woff2|png|svg)$/.test(url.pathname),
+              handler: "CacheFirst",
+              options: { cacheName: "myneuroage-assets" },
+            },
+          ],
+        },
+      }),
+    ],
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
