@@ -30,3 +30,11 @@ Publication note: offline reopening of every page is verified on the production 
 - [x] Add sourced, practical guides for movement, social contact, and diet and senses in all three languages.
 - [x] Link titles and clear reading links from the daily cards; retain separate check-ins and language-aware navigation.
 - [x] Verify all nine pages, navigation, language switching and mobile layout; all 31 existing tests pass.
+
+## Share the joy
+- [x] Create localized branded wide, square and Story images.
+- [x] Add platform buttons, native sharing, copy fallbacks and image downloads.
+- [x] Add localized OG metadata and favicon compatibility.
+- [x] Verify metadata on all 24 routes, nine image downloads, share destinations, clipboard fallbacks and mobile layout; all 37 tests pass.
+
+Sharing publication note: public social previews require republishing. Actual posts and device share sheets were not sent/tested on users' social accounts; platforms control preview caching and presentation.

@@ -355,5 +355,34 @@
       "gentle": "Follow individual advice for health conditions, allergies or dietary needs. Speak with a health professional about poor appetite or unintended weight loss. Sensory stimulation itself is not established as dementia prevention.",
       "evidence": "NIA recommends a healthy diet and caring for vision and hearing. The Lancet Commission identifies hearing loss and untreated vision loss as risk factors. Evidence for specific diets preventing dementia remains uncertain."
     }
+  },
+  "share": {
+    "title": "Share a little joy.",
+    "description": "Know someone who enjoys a little everyday challenge? Invite them to discover MyNeuroAge.",
+    "text": "A little ritual. A moment for yourself. Discover MyNeuroAge: gentle visual training, crosswords and everyday wellbeing, at your own pace. No account needed.",
+    "short": "A little ritual. A moment for yourself. Visual training, crosswords and everyday wellbeing with MyNeuroAge. No account needed.",
+    "ogTitle": "MyNeuroAge · A little ritual. A moment for yourself.",
+    "ogDescription": "Discover gentle visual training, crosswords and everyday habits in a calm, welcoming space. At your own pace, with progress saved only on your device.",
+    "headline": "A little ritual.\nA moment for yourself.",
+    "imageBody": "Visual training · Crosswords\nEveryday wellbeing",
+    "imageFoot": "At your own pace. No account needed.",
+    "native": "More ways to share",
+    "copy": "Copy link",
+    "copied": "Link copied — ready to share.",
+    "copyText": "Copy invitation",
+    "textCopied": "Invitation copied — ready to paste.",
+    "error": "Could not open sharing. Copy the link or invitation instead.",
+    "manual": "Select and copy this invitation:",
+    "privacy": "Only the public page is shared. Your progress and personal information stay on your device.",
+    "formats": "Images for your favourite platforms",
+    "formatNote": "Link previews use the wide image. For Instagram or Stories, save an image and paste the invitation into your post. Each platform controls how a preview appears.",
+    "wide": "Link preview",
+    "square": "Square post",
+    "story": "Story",
+    "save": "Save image",
+    "alt": "MyNeuroAge: a golden tree of life with an invitation to gentle visual training, crosswords and everyday wellbeing.",
+    "email": "Email",
+    "shareVia": "Share via",
+    "close": "Close"
   }
 }

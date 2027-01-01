@@ -355,5 +355,34 @@
       "gentle": "Stosuj indywidualne zalecenia przy chorobach, alergiach i szczególnych potrzebach żywieniowych. Przy braku apetytu lub niezamierzonej utracie masy ciała porozmawiaj z lekarzem. Sama stymulacja zmysłów nie jest potwierdzoną metodą zapobiegania demencji.",
       "evidence": "NIA zaleca zdrowe odżywianie oraz dbanie o wzrok i słuch. Komisja Lancet wskazuje utratę słuchu i nieleczoną utratę wzroku jako czynniki ryzyka. Dowody, że konkretne diety zapobiegają demencji, pozostają niepewne."
     }
+  },
+  "share": {
+    "title": "Podziel się odrobiną radości.",
+    "description": "Znasz kogoś, kto lubi małe codzienne wyzwania? Zaproś tę osobę do odkrycia MyNeuroAge.",
+    "text": "Mały rytuał. Chwila dla siebie. Odkryj MyNeuroAge: spokojny trening wzrokowy, krzyżówki i dobre codzienne nawyki, we własnym tempie. Bez zakładania konta.",
+    "short": "Mały rytuał. Chwila dla siebie. Trening wzrokowy, krzyżówki i dobre nawyki z MyNeuroAge. Bez zakładania konta.",
+    "ogTitle": "MyNeuroAge · Mały rytuał. Chwila dla siebie.",
+    "ogDescription": "Odkryj spokojny trening wzrokowy, krzyżówki i dobre codzienne nawyki w przyjaznej atmosferze. We własnym tempie, z postępami zapisanymi tylko na Twoim urządzeniu.",
+    "headline": "Mały rytuał.\nChwila dla siebie.",
+    "imageBody": "Trening wzrokowy · Krzyżówki\nDobre codzienne nawyki",
+    "imageFoot": "We własnym tempie. Bez zakładania konta.",
+    "native": "Więcej sposobów udostępniania",
+    "copy": "Kopiuj link",
+    "copied": "Link skopiowany — gotowy do udostępnienia.",
+    "copyText": "Kopiuj zaproszenie",
+    "textCopied": "Zaproszenie skopiowane — gotowe do wklejenia.",
+    "error": "Nie udało się otworzyć udostępniania. Skopiuj link lub zaproszenie.",
+    "manual": "Zaznacz i skopiuj to zaproszenie:",
+    "privacy": "Udostępniasz tylko publiczną stronę. Twoje postępy i dane osobowe pozostają na urządzeniu.",
+    "formats": "Obrazy na Twoje ulubione platformy",
+    "formatNote": "Podgląd linku korzysta z szerokiego obrazu. Na Instagram lub Stories zapisz obraz i wklej zaproszenie do wpisu. Każda platforma decyduje o wyglądzie podglądu.",
+    "wide": "Podgląd linku",
+    "square": "Kwadratowy wpis",
+    "story": "Relacja",
+    "save": "Zapisz obraz",
+    "alt": "MyNeuroAge: złote drzewo życia z zaproszeniem do spokojnego treningu wzrokowego, krzyżówek i dobrych codziennych nawyków.",
+    "email": "E-mail",
+    "shareVia": "Udostępnij przez",
+    "close": "Zamknij"
   }
 }

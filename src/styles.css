@@ -127,6 +127,232 @@ svg {
   border-bottom: 1px solid var(--border);
   background: color-mix(in oklch, var(--card) 45%, transparent);
 }
+.share-joy {
+  margin-top: 46px;
+  padding: 30px 34px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: linear-gradient(120deg, var(--card), var(--gold-tint));
+}
+.share-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.share-heading h2 {
+  font-size: 30px;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.share-heading p {
+  color: var(--muted-foreground);
+  max-width: 800px;
+}
+.share-emblem {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  color: var(--gold-ink);
+  background: var(--gold-tint);
+  flex-shrink: 0;
+}
+.share-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+.share-platform {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 12px 17px;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--primary);
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.share-platform:hover {
+  background: var(--secondary);
+  border-color: var(--primary);
+}
+.share-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+.share-tools .primary-button {
+  font-size: 16px;
+  min-height: 54px;
+}
+.share-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 54px;
+  padding: 10px 14px;
+  background: transparent;
+  color: var(--primary);
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.share-status {
+  color: var(--primary);
+  font-size: 16px;
+}
+.share-status:not(:empty) {
+  margin-top: 12px;
+}
+.share-privacy {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: var(--muted-foreground);
+  font-size: 14px;
+  margin-top: 18px;
+}
+.share-privacy svg {
+  margin-top: 3px;
+}
+.share-dialog {
+  width: min(960px, calc(100vw - 32px));
+  max-width: 960px;
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  background: var(--background);
+  padding: 32px;
+  border-radius: 24px;
+}
+.share-dialog [data-slot="dialog-title"] {
+  font-size: 29px;
+  color: var(--primary);
+}
+.share-dialog [data-slot="dialog-description"] {
+  font-size: 16px;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+.share-image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.share-image-card {
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+.share-image-frame {
+  height: 220px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--secondary);
+  overflow: hidden;
+}
+.share-image-frame img {
+  max-width: 100%;
+  max-height: 220px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.share-image-card h3 {
+  font-size: 21px;
+  color: var(--primary);
+  margin-top: 14px;
+}
+.share-image-card > p {
+  font-size: 14px;
+  color: var(--muted-foreground);
+  margin: 6px 0 12px;
+}
+.share-image-card .share-platform {
+  width: 100%;
+}
+.share-manual {
+  display: block;
+  width: 100%;
+  min-height: 110px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  font: inherit;
+  font-size: 16px;
+  background: var(--card);
+  color: var(--foreground);
+  resize: vertical;
+}
+.share-invitation-label {
+  font-size: 16px;
+  color: var(--primary);
+}
+.share-invitation-label .share-manual {
+  margin-top: 8px;
+}
+.share-dialog-status {
+  font-size: 16px;
+  color: var(--primary);
+}
+@media (max-width: 720px) {
+  .share-joy {
+    padding: 25px 20px;
+  }
+  .share-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .share-heading h2 {
+    font-size: 26px;
+  }
+  .share-emblem {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+  }
+  .share-platforms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .share-platform {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+  .share-platforms > :last-child {
+    grid-column: 1 / -1;
+  }
+  .share-tools {
+    align-items: stretch;
+  }
+  .share-tools .primary-button {
+    width: 100%;
+  }
+  .share-tool {
+    flex: 1;
+    padding-inline: 5px;
+    font-size: 14px;
+  }
+  .share-image-grid {
+    grid-template-columns: 1fr;
+  }
+  .share-dialog {
+    padding: 24px 20px;
+  }
+}
 .header-inner {
   max-width: 1160px;
   margin: auto;

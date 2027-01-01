@@ -355,5 +355,34 @@
       "gentle": "Følg individuelle råd ved sykdom, allergi eller behov for tilpasset kosthold. Ved dårlig matlyst eller ufrivillig vekttap: snakk med helsepersonell. Sansestimulering i seg selv er ikke dokumentert som demensforebygging.",
       "evidence": "NIA anbefaler et sunt kosthold og å ta vare på syn og hørsel. Lancet-kommisjonen peker på hørselstap og ubehandlet synstap som risikofaktorer. Dokumentasjonen for bestemte kosthold som demensforebygging er fortsatt usikker."
     }
+  },
+  "share": {
+    "title": "Del litt glede.",
+    "description": "Kjenner du noen som liker en liten utfordring i hverdagen? Inviter dem til å oppdage MyNeuroAge.",
+    "text": "Et lite ritual. Et øyeblikk for deg selv. Oppdag MyNeuroAge: rolig synstrening, kryssord og gode hverdagsvaner, i ditt eget tempo. Ingen konto nødvendig.",
+    "short": "Et lite ritual. Et øyeblikk for deg selv. Synstrening, kryssord og gode hverdagsvaner med MyNeuroAge. Ingen konto nødvendig.",
+    "ogTitle": "MyNeuroAge · Et lite ritual. Et øyeblikk for deg selv.",
+    "ogDescription": "Oppdag rolig synstrening, kryssord og gode hverdagsvaner i varme omgivelser. I ditt eget tempo, med fremgang lagret bare på din enhet.",
+    "headline": "Et lite ritual.\nEt øyeblikk for deg selv.",
+    "imageBody": "Synstrening · Kryssord\nGode hverdagsvaner",
+    "imageFoot": "I ditt eget tempo. Ingen konto nødvendig.",
+    "native": "Flere måter å dele på",
+    "copy": "Kopier lenke",
+    "copied": "Lenken er kopiert – klar til å deles.",
+    "copyText": "Kopier invitasjon",
+    "textCopied": "Invitasjonen er kopiert – klar til å limes inn.",
+    "error": "Kunne ikke åpne deling. Kopier lenken eller invitasjonen i stedet.",
+    "manual": "Marker og kopier denne invitasjonen:",
+    "privacy": "Bare den offentlige siden deles. Din fremgang og dine personlige opplysninger blir på enheten.",
+    "formats": "Bilder til plattformene du liker",
+    "formatNote": "Lenkeforhåndsvisning bruker det brede bildet. Til Instagram eller Stories: lagre et bilde og lim invitasjonen inn i innlegget. Hver plattform bestemmer hvordan forhåndsvisningen vises.",
+    "wide": "Lenkeforhåndsvisning",
+    "square": "Kvadratisk innlegg",
+    "story": "Story",
+    "save": "Lagre bilde",
+    "alt": "MyNeuroAge: et gyllent livstre med en invitasjon til rolig synstrening, kryssord og gode hverdagsvaner.",
+    "email": "E-post",
+    "shareVia": "Del via",
+    "close": "Lukk"
   }
 }

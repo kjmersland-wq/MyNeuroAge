@@ -1,3 +1,4 @@
+import { SITE_URL, publicImageUrl } from "./share-images";
 import en from "@/locales/en.json";
 import no from "@/locales/no.json";
 import pl from "@/locales/pl.json";
@@ -55,18 +56,32 @@ export function pageHead(lang: Language, view: View) {
         ? t.methodDescription
         : view === "crossword"
           ? t.crosswordDescription
-          : t.tagline;
+          : t.share.ogDescription;
   return {
     meta: [
       { title },
       { name: "description", content: description },
-      { property: "og:title", content: title },
+      { property: "og:title", content: view === "today" ? t.share.ogTitle : title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: `${SITE_URL}${routes[lang][view]}` },
+      { property: "og:site_name", content: "MyNeuroAge" },
+      { property: "og:locale", content: { en: "en_GB", no: "nb_NO", pl: "pl_PL" }[lang] },
+      { property: "og:image", content: publicImageUrl(lang) },
+      { property: "og:image:secure_url", content: publicImageUrl(lang) },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: t.share.alt },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: view === "today" ? t.share.ogTitle : title },
+      { name: "twitter:description", content: description },
+      { name: "twitter:image", content: publicImageUrl(lang) },
+      { name: "twitter:image:alt", content: t.share.alt },
     ],
     // One manifest per language, so the installed app opens in the chosen language.
     links: [
+      { rel: "canonical", href: `${SITE_URL}${routes[lang][view]}` },
       {
         rel: "manifest",
         href: lang === "en" ? "/manifest.webmanifest" : `/manifest-${lang}.webmanifest`,

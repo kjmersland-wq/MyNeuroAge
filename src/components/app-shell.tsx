@@ -14,6 +14,7 @@ import {
 import { useEffect, useState, type ReactNode } from "react";
 import { routes, type View, type Language } from "@/lib/i18n";
 import { BrandMark } from "./emblems";
+import { ShareJoy } from "./share-joy";
 import { useCopy, useRitual } from "./ritual-provider";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "./ui/dialog";
 interface InstallEvent extends Event {
@@ -115,6 +116,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </p>
         )}
         {children}
+        <ShareJoy key={`${lang}-${view}`} view={view} />
         {ready && !state.installDismissed && !installed && (
           <div className="install-banner">
             <Smartphone size={25} />
