@@ -43,6 +43,42 @@ export function dateKey(date = new Date()): string {
 export function adaptExposure(exposure: number, correct: boolean): number {
   return correct ? Math.max(80, exposure - 40) : Math.min(700, exposure + 50);
 }
+export const ROUNDS = 12;
+/** First session starts at 450 ms; later ones start near the last level, with a gentle warm-up. */
+export function startExposure(state: RitualState): number {
+  const last = state.sessions.at(-1)?.trials.at(-1);
+  if (!last) return 450;
+  return Math.min(700, adaptExposure(last.exposure, last.correct) + 80);
+}
+export interface PlannedTrial {
+  vehicle: number;
+  position: number;
+}
+function shuffle<T>(items: T[], random: () => number): T[] {
+  return items
+    .map((item) => ({ item, order: random() }))
+    .sort((a, b) => a.order - b.order)
+    .map(({ item }) => item);
+}
+/** Balanced rounds: each vehicle six times, every position at least once. */
+export function planSession(random: () => number = Math.random): PlannedTrial[] {
+  const all = Array.from({ length: 8 }, (_, i) => i);
+  const positions = shuffle([...all, ...shuffle(all, random).slice(0, ROUNDS - 8)], random);
+  const vehicles = shuffle(
+    Array.from({ length: ROUNDS }, (_, i) => i % 2),
+    random,
+  );
+  return positions.map((position, i) => ({ position, vehicle: vehicles[i] ?? 0 }));
+}
+/** Every completed habit is a leaf; every day with all four habits is a blossom. */
+export function treeGrowth(state: RitualState): { leaves: Pillar[]; blossoms: number } {
+  const order: Pillar[] = ["brain", "movement", "social", "diet"];
+  const days = Object.entries(state.days).sort(([a], [b]) => a.localeCompare(b));
+  return {
+    leaves: days.flatMap(([, day]) => order.filter((p) => day[p])),
+    blossoms: days.filter(([, day]) => order.every((p) => day[p])).length,
+  };
+}
 export function summarize(trials: Trial[]): Pick<Session, "average" | "accuracy" | "best"> {
   const correct = trials.filter((t) => t.correct);
   return {

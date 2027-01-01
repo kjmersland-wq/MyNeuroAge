@@ -166,5 +166,64 @@
   "min": "MIN",
   "fourPillars": "CZTERY FILARY BYSTRZEJSZEGO UMYSŁU",
   "welcome": "Witaj w swoim codziennym rytuale",
-  "sessionLimit": "Jedna dobra sesja na dziś wystarczy. Wróć jutro, by zacząć na nowo."
+  "sessionLimit": "Jedna dobra sesja na dziś wystarczy. Wróć jutro, by zacząć na nowo.",
+  "goodMorning": "Dzień dobry",
+  "goodDay": "Dzień dobry",
+  "goodEvening": "Dobry wieczór",
+  "treeLabel": "Twoje drzewo życia",
+  "treeCount": "Liście: {leaves} · Kwiaty: {blossoms}",
+  "treeHint": "Każdy nawyk to nowy liść. Pełny dzień to kwiat.",
+  "treeEmpty": "Pierwszy liść czeka na Ciebie.",
+  "practice": "Runda próbna",
+  "practiceStart": "Pokaż mi – jedna spokojna próba",
+  "practiceIntro": "Pierwszy raz? Zacznij od spokojnej próby. Nie liczy się do wyniku.",
+  "practiceAgain": "Jeszcze jedna próba",
+  "practiceReady": "Zaczynam sesję",
+  "practiceGood": "Właśnie tak. To już umiesz.",
+  "practiceMiss": "Nic nie szkodzi. Oto, co się pojawiło.",
+  "skipPractice": "Przejdź od razu do sesji",
+  "vehicleLabel": "Samochód",
+  "signLabel": "Znak",
+  "right": "dobrze",
+  "notThisTime": "nie tym razem",
+  "answerShown": "Oto, co się pojawiło i gdzie.",
+  "mask": "I odpoczynek dla oczu.",
+  "method": "Metoda",
+  "methodLink": "Poznaj metodę",
+  "methodDescription": "Jak działa adaptacyjny trening wzrokowy MyNeuroAge, co mówią badania, a czego nie mówią.",
+  "methodTitle": "Metoda, która stoi za rytuałem.",
+  "methodSub": "Prosta w użyciu. Starannie zbudowana. I uczciwa wobec tego, co badania mówią – i czego nie mówią.",
+  "methodHow": "Jak działa każda runda",
+  "methodSteps": [
+    [
+      "Podziel uwagę",
+      "Zauważasz jednocześnie coś na środku i coś dalej od niego. To ćwiczy podzielność uwagi, potrzebną w ruchu ulicznym czy w zatłoczonym sklepie."
+    ],
+    [
+      "Zawsze w sam raz",
+      "Po dobrej odpowiedzi kolejny obraz znika trochę szybciej. Po pomyłce masz więcej czasu. Następna sesja zaczyna się blisko Twojego poziomu, od spokojnej rozgrzewki."
+    ],
+    [
+      "Wyraźne zakończenie",
+      "Zaraz potem obraz zakrywa wzór, dzięki czemu czas wyświetlania jest tak dokładny, jak pozwala Twój ekran."
+    ]
+  ],
+  "evidenceTitle": "Co mówią badania",
+  "evidence": [
+    [
+      "Trening szybkości i 20 lat obserwacji",
+      "W badaniu ACTIVE starsi dorośli odbyli adaptacyjny trening szybkości. U osób, które skorzystały też z sesji przypominających, rzadziej rozpoznawano demencję w ciągu 20 lat (współczynnik hazardu 0,75). Bez sesji przypominających nie zauważono takiej różnicy."
+    ],
+    [
+      "Naukowcy wciąż się spierają",
+      "Ponowna analiza z 2026 roku uwzględniła dużą liczbę porównań. Po tej korekcie wynik nie był już statystycznie pewny."
+    ],
+    [
+      "Dobre nawyki idą w parze",
+      "Komisja „Lancet” wskazuje 14 czynników ryzyka, na które mamy wpływ, w tym brak ruchu, izolację społeczną oraz pogorszenie słuchu i wzroku."
+    ]
+  ],
+  "readSource": "Przeczytaj źródło",
+  "caveatTitle": "Czego nie obiecujemy",
+  "caveat": "MyNeuroAge czerpie z tego rodzaju treningu, ale sama aplikacja nie była testowana w tych badaniach. Sesje ACTIVE trwały 60–75 minut, a Twoje trwają około czterech. Dlatego nie obiecujemy takiego samego efektu."
 }

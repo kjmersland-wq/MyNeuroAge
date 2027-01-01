@@ -96,6 +96,9 @@ export function RitualProvider({ children }: { children: ReactNode }) {
   };
   const complete = (session: Session) => {
     update((s) => addSession(s, session));
+    // Installed apps can ask the device to keep their data when space runs low.
+    if (window.matchMedia("(display-mode: standalone)").matches)
+      void navigator.storage?.persist?.().catch(() => false);
     chime();
   };
   return (

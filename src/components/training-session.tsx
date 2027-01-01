@@ -1,19 +1,34 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { ArrowRight, Check, Eye, Pause, Play, Sparkles, X, Diamond } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "./ui/dialog";
 import { useCopy, useRitual } from "./ritual-provider";
-import { Medal } from "./emblems";
+import { GoldenDrift, LifeTree } from "./life-tree";
 import {
   adaptExposure,
   dateKey,
   medalIds,
   personalBest,
+  planSession,
+  ROUNDS,
+  startExposure,
   summarize,
+  treeGrowth,
   type Session,
   type Trial,
 } from "@/lib/ritual";
 type Phase =
-  "intro" | "fixation" | "flash" | "vehicle" | "position" | "feedback" | "paused" | "complete";
+  | "intro"
+  | "fixation"
+  | "flash"
+  | "mask"
+  | "vehicle"
+  | "position"
+  | "feedback"
+  | "paused"
+  | "complete";
+const PRACTICE_EXPOSURE = 1500;
+const MASK_MS = 250;
 const positions = Array.from({ length: 8 }, (_, i) => ({
   x: 50 + 38 * Math.sin((i * Math.PI) / 4),
   y: 50 - 38 * Math.cos((i * Math.PI) / 4),
@@ -70,9 +85,15 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
   const { t } = useCopy();
   const { state, complete, chime } = useRitual();
   const [phase, setPhase] = useState<Phase>("intro");
-  const [exposure, setExposure] = useState(450);
+  const [practice, setPractice] = useState(false);
+  const [level, setLevel] = useState(() => startExposure(state));
+  const [plan] = useState(() => planSession());
+  const exposure = practice ? PRACTICE_EXPOSURE : level;
+  const firstTime = state.sessions.length === 0;
+  const phaseStart = useRef<number | null>(null);
   const [vehicle, setVehicle] = useState(0);
   const [position, setPosition] = useState(0);
+  const [selectedPosition, setSelectedPosition] = useState<number | null>(null);
   const [selectedVehicle, setSelectedVehicle] = useState<number | null>(null);
   const [trials, setTrials] = useState<Trial[]>([]);
   const [feedback, setFeedback] = useState(false);
@@ -84,19 +105,34 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
   const initialMedals = useRef(state.medals);
   const sessionBest = trials.filter((v) => v.correct).map((v) => v.exposure);
   const currentBest = sessionBest.length ? Math.min(...sessionBest) : null;
-  const startTrial = () => {
-    setVehicle(Math.random() < 0.5 ? 0 : 1);
-    setPosition(Math.floor(Math.random() * 8));
+  const showTrial = (next?: { vehicle: number; position: number }) => {
+    // Practice and restarted rounds are drawn fresh, so an already seen picture never repeats.
+    setVehicle(next?.vehicle ?? (Math.random() < 0.5 ? 0 : 1));
+    setPosition(next?.position ?? Math.floor(Math.random() * 8));
     setSelectedVehicle(null);
+    phaseStart.current = null;
     setPhase("fixation");
   };
-  useEffect(() => {
-    if (phase !== "fixation" && phase !== "flash") return;
+  const startPractice = () => {
+    setPractice(true);
+    showTrial();
+  };
+  const startSession = () => {
+    setPractice(false);
+    setStreak(0);
+    showTrial(plan[0]);
+  };
+  useLayoutEffect(() => {
+    if (phase !== "fixation" && phase !== "flash" && phase !== "mask") return;
+    const duration = { fixation: 400, flash: exposure, mask: MASK_MS }[phase];
+    const following = { fixation: "flash", flash: "mask", mask: "vehicle" } as const;
     let frame = 0;
-    const start = performance.now();
     const tick = (now: number) => {
-      if (now - start >= (phase === "fixation" ? 400 : exposure)) {
-        setPhase(phase === "fixation" ? "flash" : "vehicle");
+      phaseStart.current ??= now;
+      // Half a frame of tolerance; the swap lands in this very frame, so timing stays true.
+      if (now - phaseStart.current >= duration - 8) {
+        phaseStart.current = now;
+        flushSync(() => setPhase(following[phase]));
       } else frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
@@ -104,7 +140,7 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
   }, [phase, exposure]);
   useEffect(() => {
     const pauseWhenHidden = () => {
-      if (document.hidden && ["fixation", "flash", "vehicle", "position"].includes(phase))
+      if (document.hidden && ["fixation", "flash", "mask", "vehicle", "position"].includes(phase))
         setPhase("paused");
     };
     document.addEventListener("visibilitychange", pauseWhenHidden);
@@ -113,14 +149,19 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
   const answer = (answerPosition: number) => {
     const correct = selectedVehicle === vehicle && answerPosition === position;
     setFeedback(correct);
+    setSelectedPosition(answerPosition);
+    if (practice) {
+      setPhase("feedback");
+      return;
+    }
     setStreak((s) => (correct ? s + 1 : 0));
     setTrials((s) => [...s, { exposure, correct }]);
     if (correct) chime();
     setPhase("feedback");
   };
   const next = () => {
-    setExposure((e) => adaptExposure(e, feedback));
-    startTrial();
+    setLevel((e) => adaptExposure(e, feedback));
+    showTrial(plan[trials.length]);
   };
   const finish = () => {
     if (committed.current) return;
@@ -143,7 +184,10 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
   }, [phase, state.medals]);
   const showHeader = !["intro", "complete"].includes(phase);
   const latest = trials.at(-1);
+  const growth = treeGrowth(state);
+  const roundNumber = Math.min(phase === "feedback" ? trials.length : trials.length + 1, ROUNDS);
   const newPace =
+    !practice &&
     feedback &&
     latest &&
     latest.exposure === currentBest &&
@@ -179,13 +223,14 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
             </button>
           </div>
         </div>
-        {showHeader && (
+        {showHeader && practice && <div className="round-label">{t.practice}</div>}
+        {showHeader && !practice && (
           <>
             <div className="training-progress">
-              <div style={{ width: `${(trials.length / 12) * 100}%` }} />
+              <div style={{ width: `${(trials.length / ROUNDS) * 100}%` }} />
             </div>
             <div className="round-label">
-              {t.round.replace("{round}", String(Math.min(trials.length + 1, 12)))}
+              {t.round.replace("{round}", String(roundNumber))}
               <span>{exposure} ms</span>
             </div>
           </>
@@ -213,20 +258,37 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
                 </div>
               ))}
             </div>
-            <button className="primary-button" onClick={startTrial}>
-              {t.begin}
-              <ArrowRight size={20} />
-            </button>
+            <div className="intro-actions">
+              {firstTime && <p>{t.practiceIntro}</p>}
+              <button className="primary-button" onClick={firstTime ? startPractice : startSession}>
+                {firstTime ? t.practiceStart : t.begin}
+                <ArrowRight size={20} />
+              </button>
+              <button className="text-button" onClick={firstTime ? startSession : startPractice}>
+                {firstTime ? t.skipPractice : t.practice}
+              </button>
+            </div>
             <div className="training-gentle">
               {t.noPressure} · {t.adaptive}
             </div>
           </div>
         )}
-        {["fixation", "flash"].includes(phase) && (
+        {["fixation", "flash", "mask"].includes(phase) && (
           <div className="trial-stage" aria-label={t.fixation}>
             <div className="training-arena">
               {phase === "fixation" ? (
                 <span className="fixation-dot" />
+              ) : phase === "mask" ? (
+                <>
+                  <span className="mask-tile centre" style={{ left: "50%", top: "50%" }} />
+                  {positions.map((p, i) => (
+                    <span
+                      key={i}
+                      className="mask-tile"
+                      style={{ left: `${p.x}%`, top: `${p.y}%` }}
+                    />
+                  ))}
+                </>
               ) : (
                 <>
                   <div className="central-vehicle">
@@ -296,27 +358,68 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
         )}
         {phase === "feedback" && (
           <div className="feedback-stage">
-            <span className={`feedback-symbol ${feedback ? "correct" : ""}`}>
-              {feedback ? <Check size={40} /> : <LeafSymbol />}
-            </span>
-            <h2>{feedback ? t.spotOn : t.miss}</h2>
-            {newPace ? (
+            <h2 aria-live="polite">
+              {practice
+                ? feedback
+                  ? t.practiceGood
+                  : t.practiceMiss
+                : feedback
+                  ? t.spotOn
+                  : t.miss}
+            </h2>
+            <div className="reveal-arena" role="img" aria-label={t.answerShown}>
+              <span className="central-vehicle">
+                <Vehicle type={vehicle} />
+              </span>
+              {positions.map((p, i) => (
+                <span
+                  key={i}
+                  className={
+                    i === position
+                      ? "reveal-sign"
+                      : i === selectedPosition
+                        ? "reveal-choice"
+                        : "reveal-dot"
+                  }
+                  style={{ left: `${p.x}%`, top: `${p.y}%` }}
+                >
+                  {i === position && <Diamond size={36} fill="currentColor" strokeWidth={1} />}
+                </span>
+              ))}
+            </div>
+            <div className="answer-parts">
+              {[
+                { label: t.vehicleLabel, ok: selectedVehicle === vehicle },
+                { label: t.signLabel, ok: selectedPosition === position },
+              ].map(({ label, ok }) => (
+                <span key={label} className={ok ? "ok" : ""}>
+                  {ok && <Check size={18} />}
+                  {label}: {ok ? t.right : t.notThisTime}
+                </span>
+              ))}
+            </div>
+            {!practice && (newPace || streak >= 3) && (
               <div className="reward-pill">
-                <Sparkles size={16} />
-                {t.newPace.replace("{ms}", String(latest?.exposure))}
+                <Sparkles size={18} />
+                {newPace ? t.newPace.replace("{ms}", String(latest?.exposure)) : t.rhythm}
               </div>
-            ) : streak >= 3 ? (
-              <div className="reward-pill">
-                <Sparkles size={16} />
-                {t.rhythm}
-              </div>
-            ) : (
-              <p>{t.gentle}</p>
             )}
-            <button className="primary-button" onClick={trials.length === 12 ? finish : next}>
-              {trials.length === 12 ? t.finish : t.nextRound}
-              <ArrowRight size={19} />
-            </button>
+            {practice ? (
+              <>
+                <button className="primary-button" onClick={startSession}>
+                  {t.practiceReady}
+                  <ArrowRight size={19} />
+                </button>
+                <button className="text-button" onClick={startPractice}>
+                  {t.practiceAgain}
+                </button>
+              </>
+            ) : (
+              <button className="primary-button" onClick={trials.length === ROUNDS ? finish : next}>
+                {trials.length === ROUNDS ? t.finish : t.nextRound}
+                <ArrowRight size={19} />
+              </button>
+            )}
           </div>
         )}
         {phase === "paused" && (
@@ -326,10 +429,7 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
             </span>
             <h2>{t.paused}</h2>
             <p>{t.pausedDescription}</p>
-            <button
-              className="primary-button"
-              onClick={() => (trials.length === 12 ? setPhase("feedback") : startTrial())}
-            >
+            <button className="primary-button" onClick={() => showTrial()}>
               <Play size={19} />
               {t.resume}
             </button>
@@ -340,7 +440,10 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
         )}
         {phase === "complete" && result && (
           <div className="training-complete">
-            <Medal unlocked />
+            <GoldenDrift />
+            <div className="complete-tree">
+              <LifeTree leaves={growth.leaves} blossoms={growth.blossoms} label={t.treeLabel} />
+            </div>
             <div className="eyebrow">{t.completeEyebrow}</div>
             <h2>{t.completeTitle}</h2>
             <p>{t.completeSub}</p>
@@ -388,7 +491,4 @@ export function TrainingSession({ onClose }: { onClose: () => void }) {
       </DialogContent>
     </Dialog>
   );
-}
-function LeafSymbol() {
-  return <Sparkles size={38} strokeWidth={1} />;
 }

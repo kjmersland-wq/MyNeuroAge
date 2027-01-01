@@ -11,14 +11,17 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as MembershipRouteImport } from './routes/membership'
+import { Route as MethodRouteImport } from './routes/method'
 import { Route as NoRouteImport } from './routes/no'
 import { Route as PlRouteImport } from './routes/pl'
 import { Route as ProgressRouteImport } from './routes/progress'
 import { Route as NoIndexRouteImport } from './routes/no/index'
 import { Route as NoMembershipRouteImport } from './routes/no/membership'
+import { Route as NoMethodRouteImport } from './routes/no/method'
 import { Route as NoProgressRouteImport } from './routes/no/progress'
 import { Route as PlIndexRouteImport } from './routes/pl/index'
 import { Route as PlMembershipRouteImport } from './routes/pl/membership'
+import { Route as PlMethodRouteImport } from './routes/pl/method'
 import { Route as PlProgressRouteImport } from './routes/pl/progress'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +32,11 @@ const IndexRoute = IndexRouteImport.update({
 const MembershipRoute = MembershipRouteImport.update({
   id: '/membership',
   path: '/membership',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MethodRoute = MethodRouteImport.update({
+  id: '/method',
+  path: '/method',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NoRoute = NoRouteImport.update({
@@ -56,6 +64,11 @@ const NoMembershipRoute = NoMembershipRouteImport.update({
   path: '/membership',
   getParentRoute: () => NoRoute,
 } as any)
+const NoMethodRoute = NoMethodRouteImport.update({
+  id: '/method',
+  path: '/method',
+  getParentRoute: () => NoRoute,
+} as any)
 const NoProgressRoute = NoProgressRouteImport.update({
   id: '/progress',
   path: '/progress',
@@ -71,6 +84,11 @@ const PlMembershipRoute = PlMembershipRouteImport.update({
   path: '/membership',
   getParentRoute: () => PlRoute,
 } as any)
+const PlMethodRoute = PlMethodRouteImport.update({
+  id: '/method',
+  path: '/method',
+  getParentRoute: () => PlRoute,
+} as any)
 const PlProgressRoute = PlProgressRouteImport.update({
   id: '/progress',
   path: '/progress',
@@ -80,12 +98,15 @@ const PlProgressRoute = PlProgressRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/membership': typeof MembershipRoute
+  '/method': typeof MethodRoute
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
   '/no/membership': typeof NoMembershipRoute
+  '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
   '/pl/membership': typeof PlMembershipRoute
+  '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
   '/no/': typeof NoIndexRoute
   '/pl/': typeof PlIndexRoute
@@ -93,10 +114,13 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/membership': typeof MembershipRoute
+  '/method': typeof MethodRoute
   '/progress': typeof ProgressRoute
   '/no/membership': typeof NoMembershipRoute
+  '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
   '/pl/membership': typeof PlMembershipRoute
+  '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
   '/no': typeof NoIndexRoute
   '/pl': typeof PlIndexRoute
@@ -105,12 +129,15 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/membership': typeof MembershipRoute
+  '/method': typeof MethodRoute
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
   '/no/membership': typeof NoMembershipRoute
+  '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
   '/pl/membership': typeof PlMembershipRoute
+  '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
   '/no/': typeof NoIndexRoute
   '/pl/': typeof PlIndexRoute
@@ -120,12 +147,15 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/membership'
+    | '/method'
     | '/no'
     | '/pl'
     | '/progress'
     | '/no/membership'
+    | '/no/method'
     | '/no/progress'
     | '/pl/membership'
+    | '/pl/method'
     | '/pl/progress'
     | '/no/'
     | '/pl/'
@@ -133,10 +163,13 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/membership'
+    | '/method'
     | '/progress'
     | '/no/membership'
+    | '/no/method'
     | '/no/progress'
     | '/pl/membership'
+    | '/pl/method'
     | '/pl/progress'
     | '/no'
     | '/pl'
@@ -144,12 +177,15 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/membership'
+    | '/method'
     | '/no'
     | '/pl'
     | '/progress'
     | '/no/membership'
+    | '/no/method'
     | '/no/progress'
     | '/pl/membership'
+    | '/pl/method'
     | '/pl/progress'
     | '/no/'
     | '/pl/'
@@ -158,6 +194,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   MembershipRoute: typeof MembershipRoute
+  MethodRoute: typeof MethodRoute
   NoRoute: typeof NoRouteWithChildren
   PlRoute: typeof PlRouteWithChildren
   ProgressRoute: typeof ProgressRoute
@@ -177,6 +214,13 @@ declare module '@tanstack/react-router' {
       path: '/membership'
       fullPath: '/membership'
       preLoaderRoute: typeof MembershipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/method': {
+      id: '/method'
+      path: '/method'
+      fullPath: '/method'
+      preLoaderRoute: typeof MethodRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/no': {
@@ -214,6 +258,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NoMembershipRouteImport
       parentRoute: typeof NoRoute
     }
+    '/no/method': {
+      id: '/no/method'
+      path: '/method'
+      fullPath: '/no/method'
+      preLoaderRoute: typeof NoMethodRouteImport
+      parentRoute: typeof NoRoute
+    }
     '/no/progress': {
       id: '/no/progress'
       path: '/progress'
@@ -235,6 +286,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlMembershipRouteImport
       parentRoute: typeof PlRoute
     }
+    '/pl/method': {
+      id: '/pl/method'
+      path: '/method'
+      fullPath: '/pl/method'
+      preLoaderRoute: typeof PlMethodRouteImport
+      parentRoute: typeof PlRoute
+    }
     '/pl/progress': {
       id: '/pl/progress'
       path: '/progress'
@@ -247,12 +305,14 @@ declare module '@tanstack/react-router' {
 
 interface NoRouteChildren {
   NoMembershipRoute: typeof NoMembershipRoute
+  NoMethodRoute: typeof NoMethodRoute
   NoProgressRoute: typeof NoProgressRoute
   NoIndexRoute: typeof NoIndexRoute
 }
 
 const NoRouteChildren: NoRouteChildren = {
   NoMembershipRoute: NoMembershipRoute,
+  NoMethodRoute: NoMethodRoute,
   NoProgressRoute: NoProgressRoute,
   NoIndexRoute: NoIndexRoute,
 }
@@ -261,12 +321,14 @@ const NoRouteWithChildren = NoRoute._addFileChildren(NoRouteChildren)
 
 interface PlRouteChildren {
   PlMembershipRoute: typeof PlMembershipRoute
+  PlMethodRoute: typeof PlMethodRoute
   PlProgressRoute: typeof PlProgressRoute
   PlIndexRoute: typeof PlIndexRoute
 }
 
 const PlRouteChildren: PlRouteChildren = {
   PlMembershipRoute: PlMembershipRoute,
+  PlMethodRoute: PlMethodRoute,
   PlProgressRoute: PlProgressRoute,
   PlIndexRoute: PlIndexRoute,
 }
@@ -276,6 +338,7 @@ const PlRouteWithChildren = PlRoute._addFileChildren(PlRouteChildren)
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   MembershipRoute: MembershipRoute,
+  MethodRoute: MethodRoute,
   NoRoute: NoRouteWithChildren,
   PlRoute: PlRouteWithChildren,
   ProgressRoute: ProgressRoute,

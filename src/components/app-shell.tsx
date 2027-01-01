@@ -28,7 +28,9 @@ export function AppShell({ children }: { children: ReactNode }) {
     ? "progress"
     : path.endsWith("/membership")
       ? "membership"
-      : "today";
+      : path.endsWith("/method")
+        ? "method"
+        : "today";
   const [installEvent, setInstallEvent] = useState<InstallEvent | null>(null);
   const [installHelp, setInstallHelp] = useState(false);
   const [installed, setInstalled] = useState(false);
@@ -62,6 +64,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               <Link
                 key={v}
                 to={routes[lang][v]}
+                activeOptions={{ exact: true }}
                 className={view === v ? "nav-link active" : "nav-link"}
               >
                 <Icon size={18} strokeWidth={1.5} />
@@ -146,11 +149,19 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Leaf size={18} />
           <span>{t.footer}</span>
         </div>
+        <Link className="footer-link" to={routes[lang].method}>
+          {t.method}
+        </Link>
         <span>© {new Date().getFullYear()} MyNeuroAge</span>
       </footer>
       <nav className="mobile-nav" aria-label={t.welcome}>
         {tabs.map(({ view: v, Icon }) => (
-          <Link key={v} to={routes[lang][v]} className={view === v ? "active" : ""}>
+          <Link
+            key={v}
+            to={routes[lang][v]}
+            activeOptions={{ exact: true }}
+            className={view === v ? "active" : ""}
+          >
             <Icon size={22} strokeWidth={1.5} />
             <span>{t[v]}</span>
           </Link>

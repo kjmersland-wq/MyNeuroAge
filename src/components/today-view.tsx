@@ -8,16 +8,15 @@ import {
   Sparkles,
   Sun,
   Timer,
-  Eye,
   Lightbulb,
   ChevronRight,
 } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useCopy, useRitual } from "./ritual-provider";
-import { Botanical } from "./emblems";
+import { GoldenDrift, LifeTree } from "./life-tree";
 import { dateLocales, routes } from "@/lib/i18n";
-import { emptyHabits } from "@/lib/ritual";
+import { emptyHabits, treeGrowth } from "@/lib/ritual";
 import { WeekStrip } from "./week-strip";
 import { TrainingSession } from "./training-session";
 export function TodayView() {
@@ -26,6 +25,15 @@ export function TodayView() {
   const [training, setTraining] = useState(false);
   const habits = state.days[today] ?? emptyHabits();
   const count = Object.values(habits).filter(Boolean).length;
+  const growth = treeGrowth(state);
+  const previousCount = useRef(count);
+  const [celebrations, setCelebrations] = useState(0);
+  useEffect(() => {
+    if (previousCount.current === 3 && count === 4) setCelebrations((n) => n + 1);
+    previousCount.current = count;
+  }, [count]);
+  const hour = today ? new Date().getHours() : 12;
+  const hello = hour < 11 ? t.goodMorning : hour < 18 ? t.goodDay : t.goodEvening;
   const date = today ? new Date(`${today}T12:00:00`) : null;
   const tipIndex = date ? Math.floor(date.getTime() / 86400000) % t.tips.length : 0;
   const pillars = [
@@ -50,25 +58,19 @@ export function TodayView() {
       <section className="greeting">
         <div>
           <div className="eyebrow greeting-label">
-            <Sun size={16} />
-            {t.dailyLabel}
-          </div>
-          <h1>{t.morning}</h1>
-          <p>{t.reflection}</p>
-        </div>
-        <div className="date-display">
-          {date && (
-            <>
-              <span>{date.toLocaleDateString(dateLocales[lang], { weekday: "long" })}</span>
-              <strong>
+            {date && (
+              <>
+                <Sun size={19} />
+                {hello} ·{" "}
                 {date.toLocaleDateString(dateLocales[lang], {
+                  weekday: "long",
                   day: "numeric",
                   month: "long",
-                  year: "numeric",
                 })}
-              </strong>
-            </>
-          )}
+              </>
+            )}
+          </div>
+          <h1>{t.morning}</h1>
         </div>
       </section>
       <section className="hero-card">
@@ -78,7 +80,9 @@ export function TodayView() {
             {t.heroEyebrow}
           </div>
           <h2>{t.heroTitle}</h2>
-          <p>{t.heroDescription}</p>
+          <p className={habits.brain ? "" : "hero-intro"}>
+            {habits.brain ? t.sessionLimit : t.heroDescription}
+          </p>
           <button
             className="gold-button"
             disabled={!ready || habits.brain}
@@ -88,6 +92,10 @@ export function TodayView() {
             <span>{habits.brain ? t.sessionDone : t.start}</span>
             {!habits.brain && <ArrowRight size={21} />}
           </button>
+          <Link className="method-link" to={routes[lang].method}>
+            {t.methodLink}
+            <ChevronRight size={18} />
+          </Link>
           <div className="hero-benefits">
             <span>
               <Leaf size={15} />
@@ -104,12 +112,17 @@ export function TodayView() {
           </div>
         </div>
         <div className="hero-art">
-          <Botanical />
-          <div className="hero-seal">
-            <Eye size={28} strokeWidth={1} />
-            <span>4</span>
-            <small>{t.min}</small>
-          </div>
+          <LifeTree leaves={growth.leaves} blossoms={growth.blossoms} label={t.treeLabel} />
+          <p className="tree-caption">
+            <strong>
+              {growth.leaves.length
+                ? t.treeCount
+                    .replace("{leaves}", String(growth.leaves.length))
+                    .replace("{blossoms}", String(growth.blossoms))
+                : t.treeEmpty}
+            </strong>
+            <span className={growth.leaves.length ? "tree-hint" : ""}>{t.treeHint}</span>
+          </p>
         </div>
       </section>
       <section className={`daily-progress ${count === 4 ? "celebrate" : ""}`}>
@@ -215,6 +228,7 @@ export function TodayView() {
           </span>
         </aside>
       </div>
+      {celebrations > 0 && <GoldenDrift key={celebrations} />}
       {training && <TrainingSession onClose={() => setTraining(false)} />}
     </>
   );

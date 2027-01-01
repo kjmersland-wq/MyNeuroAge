@@ -1,0 +1,36 @@
+{
+  "id": "/",
+  "name": "MyNeuroAge",
+  "short_name": "MyNeuroAge",
+  "description": "Spokojny codzienny rytuał dla bystrzejszego umysłu.",
+  "start_url": "/pl",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F1E8",
+  "theme_color": "#183A32",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "pl",
+  "shortcuts": [
+    {
+      "name": "Postępy",
+      "url": "/pl/progress"
+    },
+    {
+      "name": "Metoda",
+      "url": "/pl/method"
+    }
+  ]
+}

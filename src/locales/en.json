@@ -160,5 +160,64 @@
   "min": "MIN",
   "fourPillars": "FOUR PILLARS OF A BRIGHTER MIND",
   "welcome": "Welcome to your daily ritual",
-  "sessionLimit": "One thoughtful session is enough for today. Come back tomorrow for a fresh start."
+  "sessionLimit": "One thoughtful session is enough for today. Come back tomorrow for a fresh start.",
+  "goodMorning": "Good morning",
+  "goodDay": "Good afternoon",
+  "goodEvening": "Good evening",
+  "treeLabel": "Your tree of life",
+  "treeCount": "Leaves: {leaves} · Blossoms: {blossoms}",
+  "treeHint": "Each habit grows a leaf. A full day opens a blossom.",
+  "treeEmpty": "Your first leaf is waiting for you.",
+  "practice": "Practice round",
+  "practiceStart": "Show me how – one slow try",
+  "practiceIntro": "New here? Try one slow round first. It doesn’t count.",
+  "practiceAgain": "One more try",
+  "practiceReady": "I’m ready – begin",
+  "practiceGood": "That’s it. You’ve got it.",
+  "practiceMiss": "No problem. Here’s what appeared.",
+  "skipPractice": "Go straight to the session",
+  "vehicleLabel": "Vehicle",
+  "signLabel": "Sign",
+  "right": "right",
+  "notThisTime": "not this time",
+  "answerShown": "This is what appeared, and where.",
+  "mask": "And rest.",
+  "method": "The method",
+  "methodLink": "See the method behind it",
+  "methodDescription": "How MyNeuroAge’s adaptive visual training works, what research shows, and what it does not.",
+  "methodTitle": "The method behind the ritual.",
+  "methodSub": "Simple to use. Carefully built. And honest about what research says – and doesn’t.",
+  "methodHow": "How each round works",
+  "methodSteps": [
+    [
+      "Share your attention",
+      "You notice something in the centre and something further out at the same time. That trains divided attention, the kind you use in traffic or a busy shop."
+    ],
+    [
+      "Always the right challenge",
+      "A correct answer makes the next picture a little briefer. A miss gives you more time. Your next session starts near your own level, with a gentle warm-up."
+    ],
+    [
+      "A clear ending",
+      "A pattern covers the picture straight afterwards, so the viewing time is as precise as your screen allows."
+    ]
+  ],
+  "evidenceTitle": "What the research says",
+  "evidence": [
+    [
+      "Speed training, followed for 20 years",
+      "In the ACTIVE study, older adults did adaptive speed training. Those who also took booster sessions were less likely to be diagnosed with dementia over 20 years (hazard ratio 0.75). Without boosters, no such difference was seen."
+    ],
+    [
+      "Researchers still disagree",
+      "A 2026 reanalysis adjusted for the many comparisons made. After that, the finding was no longer statistically certain."
+    ],
+    [
+      "Good habits belong together",
+      "The Lancet Commission points to 14 risk factors we can influence, including inactivity, social isolation, and hearing and vision loss."
+    ]
+  ],
+  "readSource": "Read the source",
+  "caveatTitle": "What we don’t promise",
+  "caveat": "MyNeuroAge is inspired by this kind of training, but the app itself was not tested in these studies. ACTIVE sessions lasted 60–75 minutes; yours take about four. So we don’t promise the same effect."
 }

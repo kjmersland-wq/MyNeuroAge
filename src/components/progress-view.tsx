@@ -57,7 +57,7 @@ export function ProgressView() {
         <p>{t.speedSub}</p>
         {sessions.length ? (
           <>
-            <svg viewBox="0 0 600 225" className="speed-chart" role="img" aria-label={t.speedTitle}>
+            <svg viewBox="0 0 600 235" className="speed-chart" role="img" aria-label={t.speedTitle}>
               <defs>
                 <linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stopColor="currentColor" stopOpacity=".2" />
@@ -77,16 +77,18 @@ export function ProgressView() {
                     r="5"
                     className="chart-point"
                   />
-                  <text
-                    x={sessions.length === 1 ? 300 : 40 + (i / (sessions.length - 1)) * 520}
-                    y="220"
-                    textAnchor="middle"
-                  >
-                    {new Date(`${s.date}T12:00:00`).toLocaleDateString(dateLocales[lang], {
-                      day: "numeric",
-                      month: "short",
-                    })}
-                  </text>
+                  {(i === 0 || i === sessions.length - 1) && (
+                    <text
+                      x={sessions.length === 1 ? 300 : 40 + (i / (sessions.length - 1)) * 520}
+                      y="224"
+                      textAnchor={sessions.length === 1 ? "middle" : i === 0 ? "start" : "end"}
+                    >
+                      {new Date(`${s.date}T12:00:00`).toLocaleDateString(dateLocales[lang], {
+                        day: "numeric",
+                        month: "short",
+                      })}
+                    </text>
+                  )}
                 </g>
               ))}
             </svg>

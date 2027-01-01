@@ -4,8 +4,14 @@
 - [x] Configure guarded offline PWA and home-screen support.
 - [x] Test training rules, language paths, persistence, and mobile layout.
 
-Publication note: offline worker generation is verified; real offline reopening must be checked on the published app after an online visit. Membership checkout intentionally remains a no-payment placeholder.
+Publication note: offline reopening of every page is verified on the production build; recheck on the published app. Membership checkout intentionally remains a no-payment placeholder.
 
 ## Membership pricing
 - [x] Localize monthly membership labels and annual two-month savings message.
 - [x] Display and verify confirmed monthly/annual prices: €2.90 monthly and €29 annually in every language.
+
+## World-class upgrade
+- [x] Tree of life, golden celebration, and immersive emerald training.
+- [x] Practice round, answer reveal, visual mask, balanced rounds, and personal starting level.
+- [x] Readable text sizes and contrast, simpler Today, tablet navigation.
+- [x] Sourced method page in three languages; installed app opens in the chosen language.

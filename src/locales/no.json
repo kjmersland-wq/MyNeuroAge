@@ -160,5 +160,64 @@
   "min": "MIN",
   "fourPillars": "FIRE SØYLER FOR ET KLARERE SINN",
   "welcome": "Velkommen til ditt daglige ritual",
-  "sessionLimit": "Én god økt er nok for i dag. Kom tilbake i morgen for en ny start."
+  "sessionLimit": "Én god økt er nok for i dag. Kom tilbake i morgen for en ny start.",
+  "goodMorning": "God morgen",
+  "goodDay": "God dag",
+  "goodEvening": "God kveld",
+  "treeLabel": "Livstreet ditt",
+  "treeCount": "Blader: {leaves} · Blomster: {blossoms}",
+  "treeHint": "Hver vane gir et blad. En hel dag gir en blomst.",
+  "treeEmpty": "Det første bladet venter på deg.",
+  "practice": "Prøverunde",
+  "practiceStart": "Vis meg – én rolig prøverunde",
+  "practiceIntro": "Ny her? Ta en rolig prøverunde først. Den teller ikke.",
+  "practiceAgain": "Prøv én gang til",
+  "practiceReady": "Jeg er klar – start økten",
+  "practiceGood": "Der satt den. Nå kan du det.",
+  "practiceMiss": "Det gjør ingenting. Her er det som ble vist.",
+  "skipPractice": "Gå rett til økten",
+  "vehicleLabel": "Kjøretøy",
+  "signLabel": "Skilt",
+  "right": "riktig",
+  "notThisTime": "ikke denne gangen",
+  "answerShown": "Dette ble vist, og her var det.",
+  "mask": "Og hvil blikket.",
+  "method": "Metoden",
+  "methodLink": "Se metoden bak",
+  "methodDescription": "Slik virker den tilpassede synstreningen i MyNeuroAge, og dette sier forskningen – og ikke.",
+  "methodTitle": "Metoden bak ritualet.",
+  "methodSub": "Enkel å bruke. Nøye bygget. Og ærlig om hva forskningen sier – og ikke sier.",
+  "methodHow": "Slik virker hver runde",
+  "methodSteps": [
+    [
+      "Del oppmerksomheten",
+      "Du legger merke til noe i midten og noe lenger ute samtidig. Det trener delt oppmerksomhet, den du bruker i trafikken eller i en travel butikk."
+    ],
+    [
+      "Alltid passe krevende",
+      "Svarer du riktig, vises neste bilde litt kortere. Bommer du, får du mer tid. Neste økt starter nær ditt eget nivå, med en rolig oppvarming."
+    ],
+    [
+      "En tydelig slutt",
+      "Et mønster dekker bildet rett etterpå, så visningstiden blir så presis som skjermen din tillater."
+    ]
+  ],
+  "evidenceTitle": "Dette sier forskningen",
+  "evidence": [
+    [
+      "Hurtighetstrening, fulgt i 20 år",
+      "I ACTIVE-studien fikk eldre voksne tilpasset hurtighetstrening. De som også tok oppfriskningsøkter, fikk sjeldnere en demensdiagnose i løpet av 20 år (hasardratio 0,75). Uten oppfriskning så man ingen slik forskjell."
+    ],
+    [
+      "Forskerne er fortsatt uenige",
+      "En ny analyse fra 2026 justerte for at mange sammenligninger var gjort. Da var funnet ikke lenger statistisk sikkert."
+    ],
+    [
+      "Gode vaner hører sammen",
+      "Lancet-kommisjonen peker på 14 risikofaktorer vi kan påvirke, blant annet lite aktivitet, sosial isolasjon og nedsatt hørsel og syn."
+    ]
+  ],
+  "readSource": "Les kilden",
+  "caveatTitle": "Dette lover vi ikke",
+  "caveat": "MyNeuroAge er inspirert av denne typen trening, men selve appen ble ikke testet i studiene. Øktene i ACTIVE varte i 60–75 minutter; dine tar omtrent fire. Derfor lover vi ikke samme effekt."
 }

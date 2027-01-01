@@ -12,15 +12,25 @@ export function languageFromPath(path: string): Language {
 }
 export const dateLocales = { en: "en-GB", no: "nb-NO", pl: "pl-PL" };
 export const routes = {
-  en: { today: "/", progress: "/progress", membership: "/membership" },
-  no: { today: "/no", progress: "/no/progress", membership: "/no/membership" },
-  pl: { today: "/pl", progress: "/pl/progress", membership: "/pl/membership" },
+  en: { today: "/", progress: "/progress", membership: "/membership", method: "/method" },
+  no: {
+    today: "/no",
+    progress: "/no/progress",
+    membership: "/no/membership",
+    method: "/no/method",
+  },
+  pl: {
+    today: "/pl",
+    progress: "/pl/progress",
+    membership: "/pl/membership",
+    method: "/pl/method",
+  },
 } as const;
-export type View = "today" | "progress" | "membership";
+export type View = "today" | "progress" | "membership" | "method";
 export function pageHead(lang: Language, view: View) {
   const t = locales[lang];
   const title = `${t[view]} · MyNeuroAge`;
-  const description = t.tagline;
+  const description = view === "method" ? t.methodDescription : t.tagline;
   return {
     meta: [
       { title },
@@ -29,6 +39,13 @@ export function pageHead(lang: Language, view: View) {
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    // One manifest per language, so the installed app opens in the chosen language.
+    links: [
+      {
+        rel: "manifest",
+        href: lang === "en" ? "/manifest.webmanifest" : `/manifest-${lang}.webmanifest`,
+      },
     ],
   };
 }

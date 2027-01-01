@@ -1,3 +1,4 @@
+import { languageFromPath, routes } from "./i18n";
 export async function registerOffline(): Promise<void> {
   if (!("serviceWorker" in navigator)) return;
   const host = window.location.hostname.toLowerCase();
@@ -32,22 +33,17 @@ export async function registerOffline(): Promise<void> {
     const registration = await navigator.serviceWorker.register("/sw.js");
     void registration.update();
     await navigator.serviceWorker.ready;
-    if (navigator.serviceWorker.controller) {
+    // Refresh every page in the current language, so the whole app opens without internet.
+    const cachePages = async () => {
       const cache = await caches.open(`workbox-runtime-${registration.scope}`);
-      if (!(await cache.match(location.pathname))) await cache.add(location.pathname);
-    } else
+      const pages = Object.values(routes[languageFromPath(location.pathname)]);
+      await Promise.allSettled(pages.map((page) => cache.add(page)));
+    };
+    if (navigator.serviceWorker.controller) await cachePages();
+    else
       navigator.serviceWorker.addEventListener(
         "controllerchange",
-        () => {
-          void (async () => {
-            try {
-              const cache = await caches.open(`workbox-runtime-${registration.scope}`);
-              if (!(await cache.match(location.pathname))) await cache.add(location.pathname);
-            } catch {
-              /* Online app remains usable. */
-            }
-          })();
-        },
+        () => void cachePages().catch(() => undefined),
         { once: true },
       );
   } catch {

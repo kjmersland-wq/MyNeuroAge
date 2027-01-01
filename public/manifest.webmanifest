@@ -21,5 +21,16 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "lang": "en",
+  "shortcuts": [
+    {
+      "name": "Progress",
+      "url": "/progress"
+    },
+    {
+      "name": "The method",
+      "url": "/method"
+    }
   ]
 }

@@ -5,6 +5,9 @@ import {
   initialState,
   emptyHabits,
   parseState,
+  planSession,
+  startExposure,
+  treeGrowth,
   summarize,
   unlockMedals,
   type Session,
@@ -79,6 +82,29 @@ describe("Adaptive visual ritual", () => {
     );
     const s = addSession(initialState(), session());
     expect(parseState(JSON.stringify(s))).toEqual(s);
+  });
+  it("starts the first session at 450 ms and later ones near the last level with a warm-up", () => {
+    const s = initialState();
+    expect(startExposure(s)).toBe(450);
+    s.sessions = [{ ...session(), trials: [{ exposure: 200, correct: true }] }];
+    expect(startExposure(s)).toBe(240);
+    s.sessions = [{ ...session(), trials: [{ exposure: 700, correct: false }] }];
+    expect(startExposure(s)).toBe(700);
+  });
+  it("balances vehicles and covers every position in twelve rounds", () => {
+    for (let n = 0; n < 50; n++) {
+      const plan = planSession();
+      expect(plan).toHaveLength(12);
+      expect(plan.filter((p) => p.vehicle === 0)).toHaveLength(6);
+      expect(new Set(plan.map((p) => p.position)).size).toBe(8);
+    }
+  });
+  it("grows one leaf per habit and one blossom per complete day", () => {
+    const s = initialState();
+    s.days["2027-01-01"] = { brain: true, movement: true, social: true, diet: true };
+    s.days["2027-01-02"] = { ...emptyHabits(), social: true };
+    expect(treeGrowth(s).leaves).toEqual(["brain", "movement", "social", "diet", "social"]);
+    expect(treeGrowth(s).blossoms).toBe(1);
   });
   it("has matching translation keys for every language", () => {
     expect(Object.keys(no).sort()).toEqual(Object.keys(en).sort());
