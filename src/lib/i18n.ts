@@ -18,6 +18,9 @@ export const routes = {
     membership: "/membership",
     method: "/method",
     crossword: "/crossword",
+    movement: "/movement",
+    social: "/social",
+    diet: "/diet",
   },
   no: {
     today: "/no",
@@ -25,6 +28,9 @@ export const routes = {
     membership: "/no/membership",
     method: "/no/method",
     crossword: "/no/crossword",
+    movement: "/no/movement",
+    social: "/no/social",
+    diet: "/no/diet",
   },
   pl: {
     today: "/pl",
@@ -32,18 +38,24 @@ export const routes = {
     membership: "/pl/membership",
     method: "/pl/method",
     crossword: "/pl/crossword",
+    movement: "/pl/movement",
+    social: "/pl/social",
+    diet: "/pl/diet",
   },
 } as const;
-export type View = "today" | "progress" | "membership" | "method" | "crossword";
+export type Guide = "movement" | "social" | "diet";
+export type View = "today" | "progress" | "membership" | "method" | "crossword" | Guide;
 export function pageHead(lang: Language, view: View) {
   const t = locales[lang];
   const title = `${t[view]} · MyNeuroAge`;
   const description =
-    view === "method"
-      ? t.methodDescription
-      : view === "crossword"
-        ? t.crosswordDescription
-        : t.tagline;
+    view === "movement" || view === "social" || view === "diet"
+      ? t.pillarGuides[view].intro
+      : view === "method"
+        ? t.methodDescription
+        : view === "crossword"
+          ? t.crosswordDescription
+          : t.tagline;
   return {
     meta: [
       { title },

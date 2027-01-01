@@ -11,21 +11,30 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CrosswordRouteImport } from './routes/crossword'
+import { Route as DietRouteImport } from './routes/diet'
 import { Route as MembershipRouteImport } from './routes/membership'
 import { Route as MethodRouteImport } from './routes/method'
+import { Route as MovementRouteImport } from './routes/movement'
 import { Route as NoRouteImport } from './routes/no'
 import { Route as PlRouteImport } from './routes/pl'
 import { Route as ProgressRouteImport } from './routes/progress'
+import { Route as SocialRouteImport } from './routes/social'
 import { Route as NoIndexRouteImport } from './routes/no/index'
 import { Route as NoCrosswordRouteImport } from './routes/no/crossword'
+import { Route as NoDietRouteImport } from './routes/no/diet'
 import { Route as NoMembershipRouteImport } from './routes/no/membership'
 import { Route as NoMethodRouteImport } from './routes/no/method'
+import { Route as NoMovementRouteImport } from './routes/no/movement'
 import { Route as NoProgressRouteImport } from './routes/no/progress'
+import { Route as NoSocialRouteImport } from './routes/no/social'
 import { Route as PlIndexRouteImport } from './routes/pl/index'
 import { Route as PlCrosswordRouteImport } from './routes/pl/crossword'
+import { Route as PlDietRouteImport } from './routes/pl/diet'
 import { Route as PlMembershipRouteImport } from './routes/pl/membership'
 import { Route as PlMethodRouteImport } from './routes/pl/method'
+import { Route as PlMovementRouteImport } from './routes/pl/movement'
 import { Route as PlProgressRouteImport } from './routes/pl/progress'
+import { Route as PlSocialRouteImport } from './routes/pl/social'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -37,6 +46,11 @@ const CrosswordRoute = CrosswordRouteImport.update({
   path: '/crossword',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DietRoute = DietRouteImport.update({
+  id: '/diet',
+  path: '/diet',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MembershipRoute = MembershipRouteImport.update({
   id: '/membership',
   path: '/membership',
@@ -45,6 +59,11 @@ const MembershipRoute = MembershipRouteImport.update({
 const MethodRoute = MethodRouteImport.update({
   id: '/method',
   path: '/method',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MovementRoute = MovementRouteImport.update({
+  id: '/movement',
+  path: '/movement',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NoRoute = NoRouteImport.update({
@@ -62,6 +81,11 @@ const ProgressRoute = ProgressRouteImport.update({
   path: '/progress',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SocialRoute = SocialRouteImport.update({
+  id: '/social',
+  path: '/social',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NoIndexRoute = NoIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -70,6 +94,11 @@ const NoIndexRoute = NoIndexRouteImport.update({
 const NoCrosswordRoute = NoCrosswordRouteImport.update({
   id: '/crossword',
   path: '/crossword',
+  getParentRoute: () => NoRoute,
+} as any)
+const NoDietRoute = NoDietRouteImport.update({
+  id: '/diet',
+  path: '/diet',
   getParentRoute: () => NoRoute,
 } as any)
 const NoMembershipRoute = NoMembershipRouteImport.update({
@@ -82,9 +111,19 @@ const NoMethodRoute = NoMethodRouteImport.update({
   path: '/method',
   getParentRoute: () => NoRoute,
 } as any)
+const NoMovementRoute = NoMovementRouteImport.update({
+  id: '/movement',
+  path: '/movement',
+  getParentRoute: () => NoRoute,
+} as any)
 const NoProgressRoute = NoProgressRouteImport.update({
   id: '/progress',
   path: '/progress',
+  getParentRoute: () => NoRoute,
+} as any)
+const NoSocialRoute = NoSocialRouteImport.update({
+  id: '/social',
+  path: '/social',
   getParentRoute: () => NoRoute,
 } as any)
 const PlIndexRoute = PlIndexRouteImport.update({
@@ -97,6 +136,11 @@ const PlCrosswordRoute = PlCrosswordRouteImport.update({
   path: '/crossword',
   getParentRoute: () => PlRoute,
 } as any)
+const PlDietRoute = PlDietRouteImport.update({
+  id: '/diet',
+  path: '/diet',
+  getParentRoute: () => PlRoute,
+} as any)
 const PlMembershipRoute = PlMembershipRouteImport.update({
   id: '/membership',
   path: '/membership',
@@ -107,45 +151,73 @@ const PlMethodRoute = PlMethodRouteImport.update({
   path: '/method',
   getParentRoute: () => PlRoute,
 } as any)
+const PlMovementRoute = PlMovementRouteImport.update({
+  id: '/movement',
+  path: '/movement',
+  getParentRoute: () => PlRoute,
+} as any)
 const PlProgressRoute = PlProgressRouteImport.update({
   id: '/progress',
   path: '/progress',
+  getParentRoute: () => PlRoute,
+} as any)
+const PlSocialRoute = PlSocialRouteImport.update({
+  id: '/social',
+  path: '/social',
   getParentRoute: () => PlRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/crossword': typeof CrosswordRoute
+  '/diet': typeof DietRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
+  '/movement': typeof MovementRoute
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
+  '/social': typeof SocialRoute
   '/no/crossword': typeof NoCrosswordRoute
+  '/no/diet': typeof NoDietRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
+  '/no/movement': typeof NoMovementRoute
   '/no/progress': typeof NoProgressRoute
+  '/no/social': typeof NoSocialRoute
   '/pl/crossword': typeof PlCrosswordRoute
+  '/pl/diet': typeof PlDietRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
+  '/pl/movement': typeof PlMovementRoute
   '/pl/progress': typeof PlProgressRoute
+  '/pl/social': typeof PlSocialRoute
   '/no/': typeof NoIndexRoute
   '/pl/': typeof PlIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/crossword': typeof CrosswordRoute
+  '/diet': typeof DietRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
+  '/movement': typeof MovementRoute
   '/progress': typeof ProgressRoute
+  '/social': typeof SocialRoute
   '/no/crossword': typeof NoCrosswordRoute
+  '/no/diet': typeof NoDietRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
+  '/no/movement': typeof NoMovementRoute
   '/no/progress': typeof NoProgressRoute
+  '/no/social': typeof NoSocialRoute
   '/pl/crossword': typeof PlCrosswordRoute
+  '/pl/diet': typeof PlDietRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
+  '/pl/movement': typeof PlMovementRoute
   '/pl/progress': typeof PlProgressRoute
+  '/pl/social': typeof PlSocialRoute
   '/no': typeof NoIndexRoute
   '/pl': typeof PlIndexRoute
 }
@@ -153,19 +225,28 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/crossword': typeof CrosswordRoute
+  '/diet': typeof DietRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
+  '/movement': typeof MovementRoute
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
+  '/social': typeof SocialRoute
   '/no/crossword': typeof NoCrosswordRoute
+  '/no/diet': typeof NoDietRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
+  '/no/movement': typeof NoMovementRoute
   '/no/progress': typeof NoProgressRoute
+  '/no/social': typeof NoSocialRoute
   '/pl/crossword': typeof PlCrosswordRoute
+  '/pl/diet': typeof PlDietRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
+  '/pl/movement': typeof PlMovementRoute
   '/pl/progress': typeof PlProgressRoute
+  '/pl/social': typeof PlSocialRoute
   '/no/': typeof NoIndexRoute
   '/pl/': typeof PlIndexRoute
 }
@@ -174,55 +255,82 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/crossword'
+    | '/diet'
     | '/membership'
     | '/method'
+    | '/movement'
     | '/no'
     | '/pl'
     | '/progress'
+    | '/social'
     | '/no/crossword'
+    | '/no/diet'
     | '/no/membership'
     | '/no/method'
+    | '/no/movement'
     | '/no/progress'
+    | '/no/social'
     | '/pl/crossword'
+    | '/pl/diet'
     | '/pl/membership'
     | '/pl/method'
+    | '/pl/movement'
     | '/pl/progress'
+    | '/pl/social'
     | '/no/'
     | '/pl/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/crossword'
+    | '/diet'
     | '/membership'
     | '/method'
+    | '/movement'
     | '/progress'
+    | '/social'
     | '/no/crossword'
+    | '/no/diet'
     | '/no/membership'
     | '/no/method'
+    | '/no/movement'
     | '/no/progress'
+    | '/no/social'
     | '/pl/crossword'
+    | '/pl/diet'
     | '/pl/membership'
     | '/pl/method'
+    | '/pl/movement'
     | '/pl/progress'
+    | '/pl/social'
     | '/no'
     | '/pl'
   id:
     | '__root__'
     | '/'
     | '/crossword'
+    | '/diet'
     | '/membership'
     | '/method'
+    | '/movement'
     | '/no'
     | '/pl'
     | '/progress'
+    | '/social'
     | '/no/crossword'
+    | '/no/diet'
     | '/no/membership'
     | '/no/method'
+    | '/no/movement'
     | '/no/progress'
+    | '/no/social'
     | '/pl/crossword'
+    | '/pl/diet'
     | '/pl/membership'
     | '/pl/method'
+    | '/pl/movement'
     | '/pl/progress'
+    | '/pl/social'
     | '/no/'
     | '/pl/'
   fileRoutesById: FileRoutesById
@@ -230,11 +338,14 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CrosswordRoute: typeof CrosswordRoute
+  DietRoute: typeof DietRoute
   MembershipRoute: typeof MembershipRoute
   MethodRoute: typeof MethodRoute
+  MovementRoute: typeof MovementRoute
   NoRoute: typeof NoRouteWithChildren
   PlRoute: typeof PlRouteWithChildren
   ProgressRoute: typeof ProgressRoute
+  SocialRoute: typeof SocialRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -253,6 +364,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CrosswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/diet': {
+      id: '/diet'
+      path: '/diet'
+      fullPath: '/diet'
+      preLoaderRoute: typeof DietRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/membership': {
       id: '/membership'
       path: '/membership'
@@ -265,6 +383,13 @@ declare module '@tanstack/react-router' {
       path: '/method'
       fullPath: '/method'
       preLoaderRoute: typeof MethodRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/movement': {
+      id: '/movement'
+      path: '/movement'
+      fullPath: '/movement'
+      preLoaderRoute: typeof MovementRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/no': {
@@ -288,6 +413,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgressRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/social': {
+      id: '/social'
+      path: '/social'
+      fullPath: '/social'
+      preLoaderRoute: typeof SocialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/no/': {
       id: '/no/'
       path: '/'
@@ -300,6 +432,13 @@ declare module '@tanstack/react-router' {
       path: '/crossword'
       fullPath: '/no/crossword'
       preLoaderRoute: typeof NoCrosswordRouteImport
+      parentRoute: typeof NoRoute
+    }
+    '/no/diet': {
+      id: '/no/diet'
+      path: '/diet'
+      fullPath: '/no/diet'
+      preLoaderRoute: typeof NoDietRouteImport
       parentRoute: typeof NoRoute
     }
     '/no/membership': {
@@ -316,11 +455,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NoMethodRouteImport
       parentRoute: typeof NoRoute
     }
+    '/no/movement': {
+      id: '/no/movement'
+      path: '/movement'
+      fullPath: '/no/movement'
+      preLoaderRoute: typeof NoMovementRouteImport
+      parentRoute: typeof NoRoute
+    }
     '/no/progress': {
       id: '/no/progress'
       path: '/progress'
       fullPath: '/no/progress'
       preLoaderRoute: typeof NoProgressRouteImport
+      parentRoute: typeof NoRoute
+    }
+    '/no/social': {
+      id: '/no/social'
+      path: '/social'
+      fullPath: '/no/social'
+      preLoaderRoute: typeof NoSocialRouteImport
       parentRoute: typeof NoRoute
     }
     '/pl/': {
@@ -337,6 +490,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlCrosswordRouteImport
       parentRoute: typeof PlRoute
     }
+    '/pl/diet': {
+      id: '/pl/diet'
+      path: '/diet'
+      fullPath: '/pl/diet'
+      preLoaderRoute: typeof PlDietRouteImport
+      parentRoute: typeof PlRoute
+    }
     '/pl/membership': {
       id: '/pl/membership'
       path: '/membership'
@@ -351,6 +511,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlMethodRouteImport
       parentRoute: typeof PlRoute
     }
+    '/pl/movement': {
+      id: '/pl/movement'
+      path: '/movement'
+      fullPath: '/pl/movement'
+      preLoaderRoute: typeof PlMovementRouteImport
+      parentRoute: typeof PlRoute
+    }
     '/pl/progress': {
       id: '/pl/progress'
       path: '/progress'
@@ -358,22 +525,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlProgressRouteImport
       parentRoute: typeof PlRoute
     }
+    '/pl/social': {
+      id: '/pl/social'
+      path: '/social'
+      fullPath: '/pl/social'
+      preLoaderRoute: typeof PlSocialRouteImport
+      parentRoute: typeof PlRoute
+    }
   }
 }
 
 interface NoRouteChildren {
   NoCrosswordRoute: typeof NoCrosswordRoute
+  NoDietRoute: typeof NoDietRoute
   NoMembershipRoute: typeof NoMembershipRoute
   NoMethodRoute: typeof NoMethodRoute
+  NoMovementRoute: typeof NoMovementRoute
   NoProgressRoute: typeof NoProgressRoute
+  NoSocialRoute: typeof NoSocialRoute
   NoIndexRoute: typeof NoIndexRoute
 }
 
 const NoRouteChildren: NoRouteChildren = {
   NoCrosswordRoute: NoCrosswordRoute,
+  NoDietRoute: NoDietRoute,
   NoMembershipRoute: NoMembershipRoute,
   NoMethodRoute: NoMethodRoute,
+  NoMovementRoute: NoMovementRoute,
   NoProgressRoute: NoProgressRoute,
+  NoSocialRoute: NoSocialRoute,
   NoIndexRoute: NoIndexRoute,
 }
 
@@ -381,17 +561,23 @@ const NoRouteWithChildren = NoRoute._addFileChildren(NoRouteChildren)
 
 interface PlRouteChildren {
   PlCrosswordRoute: typeof PlCrosswordRoute
+  PlDietRoute: typeof PlDietRoute
   PlMembershipRoute: typeof PlMembershipRoute
   PlMethodRoute: typeof PlMethodRoute
+  PlMovementRoute: typeof PlMovementRoute
   PlProgressRoute: typeof PlProgressRoute
+  PlSocialRoute: typeof PlSocialRoute
   PlIndexRoute: typeof PlIndexRoute
 }
 
 const PlRouteChildren: PlRouteChildren = {
   PlCrosswordRoute: PlCrosswordRoute,
+  PlDietRoute: PlDietRoute,
   PlMembershipRoute: PlMembershipRoute,
   PlMethodRoute: PlMethodRoute,
+  PlMovementRoute: PlMovementRoute,
   PlProgressRoute: PlProgressRoute,
+  PlSocialRoute: PlSocialRoute,
   PlIndexRoute: PlIndexRoute,
 }
 
@@ -400,11 +586,14 @@ const PlRouteWithChildren = PlRoute._addFileChildren(PlRouteChildren)
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CrosswordRoute: CrosswordRoute,
+  DietRoute: DietRoute,
   MembershipRoute: MembershipRoute,
   MethodRoute: MethodRoute,
+  MovementRoute: MovementRoute,
   NoRoute: NoRouteWithChildren,
   PlRoute: PlRouteWithChildren,
   ProgressRoute: ProgressRoute,
+  SocialRoute: SocialRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

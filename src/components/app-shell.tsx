@@ -24,15 +24,21 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { t, lang } = useCopy();
   const { state, ready, update, storageError } = useRitual();
   const path = useLocation({ select: (l) => l.pathname });
-  const view: View = path.endsWith("/progress")
-    ? "progress"
-    : path.endsWith("/membership")
-      ? "membership"
-      : path.endsWith("/method")
-        ? "method"
-        : path.endsWith("/crossword")
-          ? "crossword"
-          : "today";
+  const view: View = path.endsWith("/movement")
+    ? "movement"
+    : path.endsWith("/social")
+      ? "social"
+      : path.endsWith("/diet")
+        ? "diet"
+        : path.endsWith("/progress")
+          ? "progress"
+          : path.endsWith("/membership")
+            ? "membership"
+            : path.endsWith("/method")
+              ? "method"
+              : path.endsWith("/crossword")
+                ? "crossword"
+                : "today";
   const [installEvent, setInstallEvent] = useState<InstallEvent | null>(null);
   const [installHelp, setInstallHelp] = useState(false);
   const [installed, setInstalled] = useState(false);

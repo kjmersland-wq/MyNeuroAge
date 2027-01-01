@@ -25,3 +25,8 @@ Publication note: offline reopening of every page is verified on the production 
 - [x] Add English and Polish puzzle collections and translated controls.
 - [x] Preserve Norwegian progress and separate language-level preferences.
 - [x] Check crossings, special letters, language switching, persistence and mobile layouts.
+
+## Pillar explanation pages
+- [x] Add sourced, practical guides for movement, social contact, and diet and senses in all three languages.
+- [x] Link titles and clear reading links from the daily cards; retain separate check-ins and language-aware navigation.
+- [x] Verify all nine pages, navigation, language switching and mobile layout; all 31 existing tests pass.

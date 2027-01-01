@@ -235,7 +235,11 @@
     "open": "Otwórz krzyżówki",
     "title": "Jedno słowo. Mały sukces.",
     "description": "Dziewięć starannie ułożonych polskich krzyżówek. Bez zegara i pośpiechu — Ty wybierasz poziom.",
-    "levels": ["Łatwy", "Średni", "Trudny"],
+    "levels": [
+      "Łatwy",
+      "Średni",
+      "Trudny"
+    ],
     "chooseLevel": "Wybierz poziom trudności",
     "choosePuzzle": "Wybierz krzyżówkę",
     "across": "Poziomo",
@@ -266,5 +270,90 @@
     "solved": "Rozwiązana",
     "wordLength": "Liczba liter: {count}",
     "specialLetters": "Polskie litery"
+  },
+  "pillarGuides": {
+    "learn": "Dlaczego to ważne?",
+    "eyebrow": "MAŁE WYBORY. DUŻE ZNACZENIE.",
+    "why": "Dlaczego warto o tym pamiętać",
+    "try": "Prosty początek na dziś",
+    "sources": "Na czym opierają się te wskazówki?",
+    "noteTitle": "Troska, nie rywalizacja",
+    "note": "Te wskazówki wspierają ogólne zdrowie i dobre samopoczucie. Nie gwarantują ochrony przed demencją, a MyNeuroAge nie został przebadany jako metoda leczenia ani profilaktyki. Dopasuj nawyki do swojej sytuacji; znaczenie mają również zdrowie, warunki życia i dostęp do wsparcia.",
+    "related": "Poznaj pozostałe filary",
+    "movement": {
+      "title": "Ruch daje więcej niż silniejsze ciało.",
+      "intro": "Za każdym razem, gdy się ruszasz, dbasz o ciało, którego częścią jest mózg. Krótki spacer, łagodne ćwiczenia czy taniec w kuchni mogą być dobrym początkiem – nawet po dłuższej przerwie.",
+      "reasons": [
+        [
+          "Serce i mózg są ze sobą związane",
+          "Regularna aktywność wspiera serce i naczynia krwionośne oraz może pomagać w kontrolowaniu nadciśnienia i cukrzycy. Zdrowie fizyczne jest ważną częścią dbania o mózg."
+        ],
+        [
+          "Więcej energii na co dzień",
+          "Ruch może poprawiać nastrój i łagodzić objawy lęku oraz depresji. Spacer daje też chwilę wytchnienia i okazję do spotkania innych osób."
+        ],
+        [
+          "Pewniejszy krok, większa swoboda",
+          "Siła i równowaga pomagają w codziennych czynnościach – od wstawania z krzesła po bezpieczne chodzenie. Ich ćwiczenie wspiera samodzielność i pomaga zapobiegać upadkom."
+        ]
+      ],
+      "steps": [
+        "Zacznij od 5–10 minut spaceru lub aktywności, którą lubisz. Trochę ruchu jest lepsze niż jego brak.",
+        "Przerywaj długie siedzenie krótkimi chwilami ruchu.",
+        "Zwiększaj aktywność stopniowo. WHO zaleca dorosłym 150–300 minut umiarkowanej aktywności tygodniowo; u starszych osób ważne są też siła i równowaga."
+      ],
+      "gentle": "20–30 minut na karcie to propozycja, nie obowiązek. Wybierz bezpieczny ruch dostosowany do swoich możliwości. Poproś o poradę, jeśli choroba, ból lub ryzyko upadku budzą obawy.",
+      "evidence": "WHO zaleca regularną aktywność dla zdrowia fizycznego i psychicznego. NIA opisuje zdrowie fizyczne i ruch jako ważne elementy zdrowia mózgu. Nie oznacza to, że konkretny spacer lub sesja w aplikacji zapobiegną demencji."
+    },
+    "social": {
+      "title": "Dobra relacja wzbogaca dzień.",
+      "intro": "Bycie zauważonym, wysłuchanym i włączonym do wspólnego życia ma wartość samo w sobie. Kontakt nie musi oznaczać dużego spotkania: dobra rozmowa, kawa czy telefon mogą wnieść w dzień ciepło i poczucie sensu.",
+      "reasons": [
+        [
+          "Rozmowa angażuje umysł",
+          "Słuchanie, dobieranie słów i śledzenie opowieści angażują uwagę, język i pamięć w ważnym dla nas kontekście. Relacje dają naturalne okazje do aktywności umysłowej."
+        ],
+        [
+          "Poczucie przynależności ma znaczenie",
+          "Bezpieczne relacje mogą dawać wsparcie, radość i poczucie przynależności. Liczy się jakość kontaktu, nie liczba znajomych."
+        ],
+        [
+          "Izolacja wymaga uwagi",
+          "Badania wiążą izolację społeczną z większym ryzykiem pogorszenia funkcji poznawczych i demencji. Nie dowodzi to, że codzienny telefon sam w sobie zapobiega chorobie, ale pokazuje, dlaczego warto dbać o kontakt."
+        ]
+      ],
+      "steps": [
+        "Wyślij pozdrowienie lub zadzwoń do kogoś, od kogo chcesz usłyszeć wieści.",
+        "Jeśli możesz, zaproś kogoś na krótki spacer albo kawę.",
+        "Poszukaj zajęcia, które lubisz: spotkań w bibliotece, wolontariatu, chóru, grupy spacerowej lub lokalnego klubu."
+      ],
+      "gentle": "Nie musisz być osobą towarzyską. Wybierz kontakt, w którym czujesz się bezpiecznie. Jeśli samotność utrzymuje się lub przytłacza, lekarz albo lokalna organizacja mogą pomóc znaleźć wsparcie.",
+      "evidence": "NIA zaleca zaangażowanie społeczne. Komisja czasopisma Lancet wskazuje izolację społeczną jako modyfikowalny czynnik ryzyka demencji. To wiedza o populacjach, nie prognoza dotycząca Twojego zdrowia."
+    },
+    "diet": {
+      "title": "Dobre odżywianie. Zmysły, które łączą z życiem.",
+      "intro": "Urozmaicony posiłek odżywia ciało. Dobry wzrok i słuch ułatwiają uczestnictwo, poruszanie się i rozmowy. Ten filar dotyczy zarówno jedzenia na talerzu, jak i poważnego traktowania potrzeb zmysłów.",
+      "reasons": [
+        [
+          "Odżywianie całego organizmu",
+          "Urozmaicone posiłki z warzywami, owocami, pełnymi ziarnami i dobrymi źródłami białka wspierają ogólne zdrowie. Jedzenie korzystne dla serca i naczyń ma znaczenie także dla zdrowia mózgu."
+        ],
+        [
+          "Słuch i wzrok otwierają drzwi",
+          "Lepszy słuch i wzrok ułatwiają rozmowy i udział w zajęciach. Trwałe zmiany warto zbadać, zamiast uznawać je za coś, z czym trzeba się pogodzić."
+        ],
+        [
+          "Małe wybory łatwiej powtarzać",
+          "Dodatkowe warzywo, pełny posiłek czy umówienie badania wzroku lub słuchu to konkretne kroki. Regularne nawyki są lepsze niż szukanie cudownych produktów lub suplementów."
+        ]
+      ],
+      "steps": [
+        "Dodaj warzywo, owoc lub produkt pełnoziarnisty do posiłku, który już lubisz.",
+        "Znajdź czas na posiłek, najlepiej w towarzystwie.",
+        "Jeśli zauważasz zmiany, umów badanie wzroku lub słuchu; korzystaj z dobranych dla Ciebie pomocy."
+      ],
+      "gentle": "Stosuj indywidualne zalecenia przy chorobach, alergiach i szczególnych potrzebach żywieniowych. Przy braku apetytu lub niezamierzonej utracie masy ciała porozmawiaj z lekarzem. Sama stymulacja zmysłów nie jest potwierdzoną metodą zapobiegania demencji.",
+      "evidence": "NIA zaleca zdrowe odżywianie oraz dbanie o wzrok i słuch. Komisja Lancet wskazuje utratę słuchu i nieleczoną utratę wzroku jako czynniki ryzyka. Dowody, że konkretne diety zapobiegają demencji, pozostają niepewne."
+    }
   }
 }

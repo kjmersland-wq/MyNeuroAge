@@ -191,9 +191,21 @@ export function TodayView() {
                 </span>
                 <span className="pillar-number">0{i + 2}</span>
               </div>
-              <h3>{title}</h3>
+              <h3>
+                <Link className="pillar-title-link" to={routes[lang][id]}>
+                  {title}
+                </Link>
+              </h3>
               <p>{question}</p>
               <div className="pillar-meta">{meta}</div>
+              <Link
+                className="pillar-learn-link"
+                to={routes[lang][id]}
+                aria-label={`${t.pillarGuides.learn}: ${title}`}
+              >
+                {t.pillarGuides.learn}
+                <ArrowRight size={18} />
+              </Link>
               <button
                 className={`habit-button ${habits[id] ? "completed" : ""}`}
                 aria-pressed={habits[id]}

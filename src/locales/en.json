@@ -48,7 +48,13 @@
   "weekEmpty": "Your next chapter starts today.",
   "keepsakes": "Keepsake medals",
   "keepsakeSub": "Quiet celebrations of showing up for yourself.",
-  "medalNames": ["First Spark", "Steady Rhythm", "Four Pillars", "Sharp Eye", "Weekend Ritual"],
+  "medalNames": [
+    "First Spark",
+    "Steady Rhythm",
+    "Four Pillars",
+    "Sharp Eye",
+    "Weekend Ritual"
+  ],
   "medalDescriptions": [
     "Complete your first session",
     "Train on 3 consecutive days",
@@ -229,7 +235,11 @@
     "open": "Open crosswords",
     "title": "One word. One small win.",
     "description": "Nine handcrafted English crosswords. No clock, no rush — you choose the level.",
-    "levels": ["Easy", "Medium", "Challenging"],
+    "levels": [
+      "Easy",
+      "Medium",
+      "Challenging"
+    ],
     "chooseLevel": "Choose difficulty",
     "choosePuzzle": "Choose crossword",
     "across": "Across",
@@ -260,5 +270,90 @@
     "solved": "Solved",
     "wordLength": "{count} letters",
     "specialLetters": "Extra letters"
+  },
+  "pillarGuides": {
+    "learn": "Why does this matter?",
+    "eyebrow": "SMALL CHOICES. REAL MEANING.",
+    "why": "Why it deserves your attention",
+    "try": "A simple start today",
+    "sources": "What are these suggestions based on?",
+    "noteTitle": "Care, not competition",
+    "note": "These suggestions support general health and wellbeing. They do not guarantee protection against dementia, and MyNeuroAge has not been tested as a treatment or prevention programme. Adapt habits to your circumstances; health, living conditions and access to support matter too.",
+    "related": "Explore the other pillars",
+    "movement": {
+      "title": "Movement offers more than a stronger body.",
+      "intro": "Every time you move, you care for the body your brain belongs to. A short walk, gentle exercises or a dance in the kitchen can be a welcome beginning – even if you have not been active for a while.",
+      "reasons": [
+        [
+          "Heart and brain are connected",
+          "Regular activity supports your heart and blood vessels and can help manage high blood pressure and diabetes. Looking after physical health is an important part of looking after your brain."
+        ],
+        [
+          "More energy for everyday life",
+          "Movement can improve mood and reduce symptoms of anxiety and depression. A walk also offers a natural break and a chance to meet other people."
+        ],
+        [
+          "Steadier steps, greater freedom",
+          "Strength and balance help with everyday tasks, from getting out of a chair to walking safely outdoors. Practising these skills supports independence and helps prevent falls."
+        ]
+      ],
+      "steps": [
+        "Begin with 5–10 minutes of walking or an activity you enjoy. Some movement is better than none.",
+        "Break up long periods of sitting with short movement breaks.",
+        "Build up gradually. WHO recommends 150–300 minutes of moderate activity a week for adults; strength and balance also matter for older adults."
+      ],
+      "gentle": "The 20–30 minutes on the card is a suggestion, not a requirement. Choose safe activity suited to your abilities. Seek advice if illness, pain or a risk of falling makes you uncertain.",
+      "evidence": "WHO recommends regular activity for physical and mental health. NIA describes physical health and activity as important parts of brain health. This does not mean a particular walk or app session can prevent dementia."
+    },
+    "social": {
+      "title": "A meaningful connection enriches your day.",
+      "intro": "Being seen, heard and included matters in its own right. Social contact does not need to mean a large gathering: one good conversation, a cup of coffee or a phone call can bring warmth and purpose to your day.",
+      "reasons": [
+        [
+          "Conversation engages your mind",
+          "Listening, finding words and following a story use attention, language and memory in a meaningful setting. Connection creates natural opportunities for mental activity."
+        ],
+        [
+          "Belonging matters",
+          "Trusted relationships can bring support, joy and a sense of belonging. The quality of contact matters more than the number of people you know."
+        ],
+        [
+          "Isolation deserves attention",
+          "Research links social isolation with a higher risk of cognitive decline and dementia. This association does not prove that a daily phone call alone prevents disease, but it shows why connection deserves attention."
+        ]
+      ],
+      "steps": [
+        "Send a greeting or call someone you would like to hear from.",
+        "Invite someone for a short walk or a coffee, if you can.",
+        "Look for something you enjoy: a library group, volunteering, a choir, a walking group or a local meeting place."
+      ],
+      "gentle": "You do not need to be outgoing. Choose a way of connecting that feels safe. If loneliness persists or feels overwhelming, a health professional or local organisation can help you find support.",
+      "evidence": "NIA recommends staying socially engaged. The Lancet Commission identifies social isolation as a modifiable dementia risk factor. This is evidence about populations, not a prediction about your own health."
+    },
+    "diet": {
+      "title": "Good nourishment. Senses that connect you to life.",
+      "intro": "A varied meal nourishes your body. Seeing and hearing well make it easier to join in, move around and talk with others. This pillar is about both the food on your plate and taking your senses seriously.",
+      "reasons": [
+        [
+          "Nourishment for your whole body",
+          "Varied meals with vegetables, fruit, whole grains and good sources of protein support general health. Food that supports the heart and blood vessels is also relevant to brain health."
+        ],
+        [
+          "Hearing and vision open doors",
+          "Seeing and hearing better make conversations and activities easier to follow. Persistent changes deserve assessment, rather than simply being accepted as something you must live with."
+        ],
+        [
+          "Small choices are easier to repeat",
+          "An extra vegetable, a proper meal or arranging a vision or hearing check are practical steps. Consistent habits are more useful than chasing miracle foods or supplements."
+        ]
+      ],
+      "steps": [
+        "Add a vegetable, fruit or whole grains to a meal you already enjoy.",
+        "Make time for a meal, with someone else if possible.",
+        "Arrange a vision or hearing check if you notice changes; use aids that have been fitted for you."
+      ],
+      "gentle": "Follow individual advice for health conditions, allergies or dietary needs. Speak with a health professional about poor appetite or unintended weight loss. Sensory stimulation itself is not established as dementia prevention.",
+      "evidence": "NIA recommends a healthy diet and caring for vision and hearing. The Lancet Commission identifies hearing loss and untreated vision loss as risk factors. Evidence for specific diets preventing dementia remains uncertain."
+    }
   }
 }

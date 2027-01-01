@@ -48,7 +48,13 @@
   "weekEmpty": "Neste kapittel begynner i dag.",
   "keepsakes": "Minner å ta vare på",
   "keepsakeSub": "Små utmerkelser for tiden du gir deg selv.",
-  "medalNames": ["Første gnist", "God rytme", "Fire søyler", "Skarpt blikk", "Helgeritual"],
+  "medalNames": [
+    "Første gnist",
+    "God rytme",
+    "Fire søyler",
+    "Skarpt blikk",
+    "Helgeritual"
+  ],
   "medalDescriptions": [
     "Fullfør din første økt",
     "Tren tre dager på rad",
@@ -229,7 +235,11 @@
     "open": "Åpne kryssord",
     "title": "Ett ord. En liten seier.",
     "description": "Ni håndlagde norske kryssord. Ingen klokke, ingen hast – og du bestemmer nivået.",
-    "levels": ["Lett", "Middels", "Utfordrende"],
+    "levels": [
+      "Lett",
+      "Middels",
+      "Utfordrende"
+    ],
     "chooseLevel": "Velg vanskelighetsgrad",
     "choosePuzzle": "Velg kryssord",
     "across": "Vannrett",
@@ -260,5 +270,90 @@
     "solved": "Løst",
     "wordLength": "{count} bokstaver",
     "specialLetters": "Ekstra bokstaver"
+  },
+  "pillarGuides": {
+    "learn": "Hvorfor er dette viktig?",
+    "eyebrow": "SMÅ VALG. STOR BETYDNING.",
+    "why": "Derfor er det verdt å prioritere",
+    "try": "En enkel start i dag",
+    "sources": "Hva bygger rådene på?",
+    "noteTitle": "Omtanke, ikke prestasjon",
+    "note": "Disse rådene støtter generell helse og trivsel. De er ingen garanti mot demens, og MyNeuroAge er ikke testet som behandling eller forebygging. Tilpass vanene til din situasjon; helse, livsvilkår og tilgang til hjelp er også viktige.",
+    "related": "Utforsk de andre søylene",
+    "movement": {
+      "title": "Bevegelse gir mer enn en sterkere kropp.",
+      "intro": "Hver gang du beveger deg, tar du vare på kroppen som hjernen er en del av. En liten tur, noen rolige øvelser eller en dans på kjøkkenet kan være en god begynnelse – også om du ikke har vært aktiv på lenge.",
+      "reasons": [
+        [
+          "Hjerte og hjerne hører sammen",
+          "Regelmessig aktivitet støtter hjertet og blodårene og kan bidra til å håndtere høyt blodtrykk og diabetes. God fysisk helse er en viktig del av å ta vare på hjernen."
+        ],
+        [
+          "Mer overskudd i hverdagen",
+          "Bevegelse kan bedre humøret og redusere symptomer på angst og depresjon. En tur gir også et naturlig avbrekk og en anledning til å møte andre."
+        ],
+        [
+          "Tryggere steg, større frihet",
+          "Styrke og balanse hjelper deg i hverdagen – fra å reise deg fra en stol til å gå trygt ute. Å øve på dette støtter selvstendighet og forebygger fall."
+        ]
+      ],
+      "steps": [
+        "Begynn med 5–10 minutters gange eller en aktivitet du liker. Litt er bedre enn ingenting.",
+        "Bryt opp lange perioder i stolen med små bevegelsespauser.",
+        "Bygg gradvis videre. WHO anbefaler voksne 150–300 minutter moderat aktivitet i uken; for eldre er styrke og balanse også viktig."
+      ],
+      "gentle": "20–30 minutter på kortet er et forslag, ikke et krav. Velg trygg aktivitet etter funksjon og form. Be om råd hvis sykdom, smerter eller fallfare gjør deg usikker.",
+      "evidence": "WHO anbefaler regelmessig aktivitet for fysisk og psykisk helse. NIA beskriver fysisk helse og aktivitet som viktige deler av hjernehelse. Dette betyr ikke at en bestemt tur eller appøkt kan forhindre demens."
+    },
+    "social": {
+      "title": "En god forbindelse gjør dagen rikere.",
+      "intro": "Å bli sett, hørt og inkludert er verdifullt i seg selv. Sosial kontakt trenger ikke være et stort selskap: én god samtale, en kaffekopp eller en telefon kan gi dagen både varme og mening.",
+      "reasons": [
+        [
+          "Samtaler engasjerer sinnet",
+          "Når du lytter, finner ord og følger en historie, bruker du oppmerksomhet, språk og hukommelse i en meningsfull sammenheng. Kontakt gir naturlige anledninger til mental aktivitet."
+        ],
+        [
+          "Tilhørighet betyr noe",
+          "Trygge relasjoner kan gi støtte, glede og en følelse av å høre til. Det er kvaliteten på kontakten som teller – ikke hvor mange mennesker du kjenner."
+        ],
+        [
+          "Isolasjon fortjener oppmerksomhet",
+          "Forskning knytter sosial isolasjon til høyere risiko for kognitiv svikt og demens. En slik sammenheng er ikke et bevis for at en daglig telefon alene forebygger sykdom, men den viser hvorfor kontakt bør tas på alvor."
+        ]
+      ],
+      "steps": [
+        "Send en hilsen eller ring noen du gjerne vil høre fra.",
+        "Inviter til en liten tur eller en kopp kaffe, hvis du har anledning.",
+        "Se etter en aktivitet du liker: bibliotek, frivillighet, kor, turgruppe eller et lokalt møtested."
+      ],
+      "gentle": "Du trenger ikke være utadvendt. Velg en kontaktform som kjennes trygg. Hvis ensomhet varer eller tynger, kan fastlegen eller et lokalt tilbud hjelpe deg å finne støtte.",
+      "evidence": "NIA anbefaler å holde seg sosialt engasjert. Lancet-kommisjonen omtaler sosial isolasjon som en påvirkbar risikofaktor for demens. Dette er kunnskap om grupper, ikke en spådom om din egen helse."
+    },
+    "diet": {
+      "title": "God næring. Sanser som knytter deg til livet.",
+      "intro": "Et variert måltid gir kroppen næring. Å se og høre godt gjør det lettere å delta, bevege seg og snakke med andre. Derfor handler denne søylen både om mat på tallerkenen og om å ta sansene på alvor.",
+      "reasons": [
+        [
+          "Næring for hele kroppen",
+          "Variert mat med grønnsaker, frukt, fullkorn og gode proteinkilder støtter generell helse. Mat som er god for hjerte og blodårer er også relevant for hjernehelse."
+        ],
+        [
+          "Hørsel og syn åpner dører",
+          "Når du ser og hører bedre, blir det enklere å følge samtaler og delta i aktiviteter. Vedvarende endringer bør undersøkes – ikke bare aksepteres som noe du må leve med."
+        ],
+        [
+          "Små valg er lettere å gjenta",
+          "En ekstra grønnsak, et ordentlig måltid eller å bestille en syns- eller hørselskontroll er konkrete handlinger. Jevne vaner er mer nyttige enn jakt på mirakelmat eller kosttilskudd."
+        ]
+      ],
+      "steps": [
+        "Legg til en grønnsak, frukt eller fullkorn i et måltid du allerede liker.",
+        "Ta deg tid til et måltid, gjerne sammen med noen.",
+        "Bestill syns- eller hørselskontroll hvis du merker endringer; bruk hjelpemidler du har fått tilpasset."
+      ],
+      "gentle": "Følg individuelle råd ved sykdom, allergi eller behov for tilpasset kosthold. Ved dårlig matlyst eller ufrivillig vekttap: snakk med helsepersonell. Sansestimulering i seg selv er ikke dokumentert som demensforebygging.",
+      "evidence": "NIA anbefaler et sunt kosthold og å ta vare på syn og hørsel. Lancet-kommisjonen peker på hørselstap og ubehandlet synstap som risikofaktorer. Dokumentasjonen for bestemte kosthold som demensforebygging er fortsatt usikker."
+    }
   }
 }
