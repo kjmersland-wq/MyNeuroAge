@@ -408,7 +408,9 @@
     "failTitle": "Wiadomość nie została wysłana.",
     "failText": "Treść nadal tu jest. Spróbuj ponownie albo napisz bezpośrednio na adres",
     "who": "Kto stoi za MyNeuroAge?",
-    "whoText": "Nazywam się Kjell Mersland. Stworzyłem MyNeuroAge i prowadzę tę usługę jako osoba prywatna z Polski, gdzie mieszkam.",
-    "direct": "Wolisz napisać bezpośrednio?"
+    "whoText": "Twórca i osoba odpowiedzialna za MyNeuroAge: Kjell Mersland. Prowadzę tę usługę jako osoba prywatna mieszkająca w Polsce.",
+    "direct": "Wolisz napisać bezpośrednio?",
+    "postalAddress": "Adres pocztowy",
+    "country": "Polska"
   }
 }

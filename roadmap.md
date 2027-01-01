@@ -43,6 +43,7 @@ Sharing publication note: public social previews require republishing. Actual po
 - [x] Contact form in three languages, delivered through Brevo to the operator, nothing stored.
 - [x] Privacy policy, terms and operator details for EU, GDPR and Poland.
 - [x] Python generator that builds and checks extra crosswords.
-- [x] Show support@myneuroage.com as the public contact address; the user chose no postal address.
+- [x] Show support@myneuroage.com as the public email address.
+- [x] Display and verify the approved developer role and postal address on contact, privacy and terms pages in all three languages, on desktop and mobile.
 - [x] Present Kjell Mersland as a private individual (no registered company).
 - [ ] Waiting on user: connect Brevo, then send and confirm one real test message.

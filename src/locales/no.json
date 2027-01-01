@@ -402,7 +402,9 @@
     "failTitle": "Meldingen ble ikke sendt.",
     "failText": "Teksten din står her fortsatt. Prøv igjen, eller skriv direkte til",
     "who": "Hvem står bak MyNeuroAge?",
-    "whoText": "Jeg heter Kjell Mersland. Jeg har utviklet MyNeuroAge og driver tjenesten som privatperson fra Polen, der jeg bor.",
-    "direct": "Vil du heller skrive direkte?"
+    "whoText": "Utvikler og ansvarlig for MyNeuroAge: Kjell Mersland. Jeg driver tjenesten som privatperson bosatt i Polen.",
+    "direct": "Vil du heller skrive direkte?",
+    "postalAddress": "Postadresse",
+    "country": "Polen"
   }
 }

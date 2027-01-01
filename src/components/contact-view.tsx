@@ -138,6 +138,16 @@ export function ContactView() {
         <aside className="contact-who">
           <h2>{c.who}</h2>
           <p>{c.whoText}</p>
+          <h3>{c.postalAddress}</h3>
+          <p>
+            Kjell Mersland
+            <br />
+            Kościuszki 2 m. 6
+            <br />
+            09-530 Gąbin
+            <br />
+            {c.country}
+          </p>
           <h3>{c.direct}</h3>
           <a href={`mailto:${SUPPORT_EMAIL}`}>
             <Mail size={19} />
