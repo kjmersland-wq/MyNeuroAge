@@ -38,3 +38,11 @@ Publication note: offline reopening of every page is verified on the production 
 - [x] Verify metadata on all 24 routes, nine image downloads, share destinations, clipboard fallbacks and mobile layout; all 37 tests pass.
 
 Sharing publication note: public social previews require republishing. Actual posts and device share sheets were not sent/tested on users' social accounts; platforms control preview caching and presentation.
+
+## Contact, legal information and Python
+- [x] Contact form in three languages, delivered through Brevo to the operator, nothing stored.
+- [x] Privacy policy, terms and operator details for EU, GDPR and Poland.
+- [x] Python generator that builds and checks extra crosswords.
+- [x] Show support@myneuroage.com as the public contact address; the user chose no postal address.
+- [x] Present Kjell Mersland as a private individual (no registered company).
+- [ ] Waiting on user: connect Brevo, then send and confirm one real test message.

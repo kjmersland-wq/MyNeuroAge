@@ -22,6 +22,9 @@ export const routes = {
     movement: "/movement",
     social: "/social",
     diet: "/diet",
+    contact: "/contact",
+    privacyPolicy: "/privacy",
+    terms: "/terms",
   },
   no: {
     today: "/no",
@@ -32,6 +35,9 @@ export const routes = {
     movement: "/no/movement",
     social: "/no/social",
     diet: "/no/diet",
+    contact: "/no/contact",
+    privacyPolicy: "/no/privacy",
+    terms: "/no/terms",
   },
   pl: {
     today: "/pl",
@@ -42,21 +48,36 @@ export const routes = {
     movement: "/pl/movement",
     social: "/pl/social",
     diet: "/pl/diet",
+    contact: "/pl/contact",
+    privacyPolicy: "/pl/privacy",
+    terms: "/pl/terms",
   },
 } as const;
 export type Guide = "movement" | "social" | "diet";
-export type View = "today" | "progress" | "membership" | "method" | "crossword" | Guide;
-export function pageHead(lang: Language, view: View) {
+export type View =
+  | "today"
+  | "progress"
+  | "membership"
+  | "method"
+  | "crossword"
+  | "contact"
+  | "privacyPolicy"
+  | "terms"
+  | Guide;
+export function pageHead(lang: Language, view: View, pageDescription?: string) {
   const t = locales[lang];
   const title = `${t[view]} · MyNeuroAge`;
   const description =
-    view === "movement" || view === "social" || view === "diet"
+    pageDescription ??
+    (view === "movement" || view === "social" || view === "diet"
       ? t.pillarGuides[view].intro
       : view === "method"
         ? t.methodDescription
         : view === "crossword"
           ? t.crosswordDescription
-          : t.share.ogDescription;
+          : view === "contact"
+            ? t.contactPage.description
+            : t.share.ogDescription);
   return {
     meta: [
       { title },
@@ -88,4 +109,10 @@ export function pageHead(lang: Language, view: View) {
       },
     ],
   };
+}
+/** The page a path belongs to, so language and sharing links stay on the same page. */
+export function viewFromPath(path: string): View {
+  const pages = routes[languageFromPath(path)];
+  const clean = path.replace(/\/+$/, "") || "/";
+  return (Object.keys(pages) as View[]).find((view) => pages[view] === clean) ?? "today";
 }

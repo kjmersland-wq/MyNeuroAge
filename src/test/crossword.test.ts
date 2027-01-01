@@ -12,10 +12,10 @@ import {
 } from "@/lib/crossword";
 import { initialState, parseState, treeGrowth } from "@/lib/ritual";
 describe("Localized crosswords", () => {
-  it("has three authored puzzles at each level, with matching crossings and no adjacent accidental words", () => {
+  it("has three authored puzzles and three word mixes at each level, with matching crossings and no adjacent accidental words", () => {
     for (const level of [1, 2, 3])
       for (const lang of ["no", "en", "pl"] as const)
-        expect(puzzlesForLanguage(lang).filter((p) => p.level === level)).toHaveLength(3);
+        expect(puzzlesForLanguage(lang).filter((p) => p.level === level)).toHaveLength(6);
     for (const p of crosswords) {
       const cells: Record<string, string> = {};
       for (const word of p.words)
@@ -32,6 +32,12 @@ describe("Localized crosswords", () => {
             ).toBe(true);
       }
     }
+  });
+  it("starts every language with an authored puzzle and keeps puzzle ids unique", () => {
+    for (const lang of ["no", "en", "pl"] as const)
+      for (const level of [1, 2, 3])
+        expect(puzzlesForLanguage(lang).find((p) => p.level === level)?.id).not.toMatch(/^mix-/);
+    expect(new Set(crosswords.map((p) => p.id)).size).toBe(crosswords.length);
   });
   it("starts easy and never forces a higher level", () => {
     expect(initialCrossword().level).toBe(1);

@@ -1,0 +1,656 @@
+{
+  "no": {
+    "1": [
+      {
+        "answer": "SOLEN",
+        "clue": "Den lyser på himmelen om dagen (bestemt form).",
+        "hint": "Den gir oss lys og varme.",
+        "wasSpine": true
+      },
+      {
+        "answer": "SOL",
+        "clue": "Den kan varme ansiktet på en fin dag.",
+        "hint": "En stjerne vi ser om dagen.",
+        "wasSpine": false
+      },
+      {
+        "answer": "BLOMST",
+        "clue": "Den har kronblader og kan stå i en vase.",
+        "hint": "En rose er en slik.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NESE",
+        "clue": "Den bruker du til å lukte med.",
+        "hint": "Den sitter midt i ansiktet.",
+        "wasSpine": false
+      },
+      {
+        "answer": "HAGEN",
+        "clue": "Der kan du plante og luke (bestemt form).",
+        "hint": "Et grønt område ved huset.",
+        "wasSpine": true
+      },
+      {
+        "answer": "HUS",
+        "clue": "En bygning man kan bo i.",
+        "hint": "Har gjerne tak, vegger og vinduer.",
+        "wasSpine": false
+      },
+      {
+        "answer": "FUGL",
+        "clue": "Et dyr med fjær og vinger.",
+        "hint": "En spurv er en slik.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NATT",
+        "clue": "Tiden mellom kveld og morgen.",
+        "hint": "Da sover de fleste.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SOMMER",
+        "clue": "Årstiden etter våren.",
+        "hint": "Da er dagene lange og ofte varme.",
+        "wasSpine": true
+      },
+      {
+        "answer": "MAT",
+        "clue": "Det du spiser til frokost og middag.",
+        "hint": "Gir kroppen næring.",
+        "wasSpine": false
+      },
+      {
+        "answer": "REGN",
+        "clue": "Vanndråper som faller fra skyene.",
+        "hint": "Da kan paraplyen være god å ha.",
+        "wasSpine": false
+      }
+    ],
+    "2": [
+      {
+        "answer": "TURSTI",
+        "clue": "En smal vei for vandrere i naturen.",
+        "hint": "Et sammensatt ord: en utflukt og en liten vei.",
+        "wasSpine": true
+      },
+      {
+        "answer": "BÅT",
+        "clue": "Et fremkomstmiddel på vannet.",
+        "hint": "Du kan ro eller seile i den.",
+        "wasSpine": false
+      },
+      {
+        "answer": "REGN",
+        "clue": "Nedbør som ikke er snø.",
+        "hint": "Kan tromme mot vinduet.",
+        "wasSpine": false
+      },
+      {
+        "answer": "TAK",
+        "clue": "Husets beskyttelse mot vær ovenfra.",
+        "hint": "Ligger over veggene.",
+        "wasSpine": false
+      },
+      {
+        "answer": "VENNER",
+        "clue": "Mennesker du liker å være sammen med.",
+        "hint": "Flertall av en person du har et vennskap med.",
+        "wasSpine": true
+      },
+      {
+        "answer": "ELV",
+        "clue": "Vann som strømmer gjennom landskapet.",
+        "hint": "Større enn en bekk.",
+        "wasSpine": false
+      },
+      {
+        "answer": "BARN",
+        "clue": "Et ungt menneske.",
+        "hint": "Ikke voksen ennå.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ROSE",
+        "clue": "En blomst som ofte har torner.",
+        "hint": "Kan gis som tegn på kjærlighet.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SKOGEN",
+        "clue": "Et område med mange trær (bestemt form).",
+        "hint": "Der finner du gran og furu.",
+        "wasSpine": true
+      },
+      {
+        "answer": "OST",
+        "clue": "Et pålegg laget av melk.",
+        "hint": "Kan skjæres med ostehøvel.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SOL",
+        "clue": "Vår nærmeste stjerne.",
+        "hint": "Lyskilden om dagen.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NESE",
+        "clue": "Luktesansens organ.",
+        "hint": "Brukes til å kjenne duften av skogen.",
+        "wasSpine": false
+      }
+    ],
+    "3": [
+      {
+        "answer": "BALANSE",
+        "clue": "Likevekt, både bokstavelig og i overført betydning.",
+        "hint": "Det du prøver å holde når du står på ett ben.",
+        "wasSpine": true
+      },
+      {
+        "answer": "BEHOV",
+        "clue": "Noe du trenger, ikke bare ønsker.",
+        "hint": "Mat og søvn dekker grunnleggende slike.",
+        "wasSpine": false
+      },
+      {
+        "answer": "HVILE",
+        "clue": "Et avbrekk fra anstrengelse.",
+        "hint": "Å la kroppen få en pause.",
+        "wasSpine": false
+      },
+      {
+        "answer": "MINNE",
+        "clue": "Et spor fra noe du har opplevd.",
+        "hint": "Kan vekkes av et gammelt fotografi.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ENERGI",
+        "clue": "Evne til å utføre arbeid; også overskudd i hverdagen.",
+        "hint": "Du kan føle at batteriene dine er fulle av dette.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SAMTALE",
+        "clue": "En utveksling der man både lytter og uttrykker seg.",
+        "hint": "To mennesker kan ha en god slik over en kopp kaffe.",
+        "wasSpine": true
+      },
+      {
+        "answer": "OMSORG",
+        "clue": "Omtanke som vises gjennom handling.",
+        "hint": "Å ta vare på noen.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ANKER",
+        "clue": "Det holder et fartøy på plass.",
+        "hint": "Senkes ned til sjøbunnen.",
+        "wasSpine": false
+      },
+      {
+        "answer": "VERDI",
+        "clue": "Betydning eller nytte; kan også uttrykkes i penger.",
+        "hint": "Noe dyrebart har stor slik.",
+        "wasSpine": false
+      },
+      {
+        "answer": "HARMONI",
+        "clue": "En tilstand der delene passer godt sammen.",
+        "hint": "Brukes både om musikk og fredelig samspill.",
+        "wasSpine": true
+      },
+      {
+        "answer": "HÅP",
+        "clue": "Forventningen om at noe godt kan skje.",
+        "hint": "Noe man kan holde fast ved i en vanskelig tid.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RO",
+        "clue": "Fravær av uro.",
+        "hint": "To bokstaver for stillhet og fred.",
+        "wasSpine": false
+      }
+    ]
+  },
+  "en": {
+    "1": [
+      {
+        "answer": "SUNNY",
+        "clue": "Full of sunshine.",
+        "hint": "A clear day often feels this way.",
+        "wasSpine": true
+      },
+      {
+        "answer": "SUN",
+        "clue": "The star that lights our days.",
+        "hint": "It rises in the morning.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NEST",
+        "clue": "A bird's home for its eggs.",
+        "hint": "Often built from twigs.",
+        "wasSpine": false
+      },
+      {
+        "answer": "YARN",
+        "clue": "Thread used for knitting.",
+        "hint": "You can wind it into a ball.",
+        "wasSpine": false
+      },
+      {
+        "answer": "GARDEN",
+        "clue": "A place to grow flowers and vegetables.",
+        "hint": "You might weed it or plant seeds there.",
+        "wasSpine": true
+      },
+      {
+        "answer": "GATE",
+        "clue": "An opening in a fence that you can close.",
+        "hint": "A garden entrance.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RAIN",
+        "clue": "Water falling from clouds.",
+        "hint": "An umbrella keeps it off you.",
+        "wasSpine": false
+      },
+      {
+        "answer": "EGG",
+        "clue": "A hen lays this.",
+        "hint": "It has a shell and a yolk.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SUMMER",
+        "clue": "The season after spring.",
+        "hint": "Often the warmest time of year.",
+        "wasSpine": true
+      },
+      {
+        "answer": "MAP",
+        "clue": "A drawing that helps you find your way.",
+        "hint": "It shows roads and places.",
+        "wasSpine": false
+      }
+    ],
+    "2": [
+      {
+        "answer": "FOREST",
+        "clue": "A large area covered in trees.",
+        "hint": "Woodland on a larger scale.",
+        "wasSpine": true
+      },
+      {
+        "answer": "LEAF",
+        "clue": "A flat green part of a plant.",
+        "hint": "Many turn golden in autumn.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RIVER",
+        "clue": "A natural stream larger than a brook.",
+        "hint": "It flows towards a lake or the sea.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SEED",
+        "clue": "A plant's small beginning.",
+        "hint": "You can sow one in soil.",
+        "wasSpine": false
+      },
+      {
+        "answer": "FRIEND",
+        "clue": "Someone you share affection and trust with.",
+        "hint": "A person whose company you enjoy.",
+        "wasSpine": true
+      },
+      {
+        "answer": "ROOF",
+        "clue": "The upper covering of a building.",
+        "hint": "It protects a home from rain.",
+        "wasSpine": false
+      },
+      {
+        "answer": "BIRD",
+        "clue": "A feathered animal.",
+        "hint": "A robin is one.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NEST",
+        "clue": "A place where birds raise their young.",
+        "hint": "A small home among branches.",
+        "wasSpine": false
+      },
+      {
+        "answer": "GENTLE",
+        "clue": "Kind and careful rather than rough.",
+        "hint": "A light touch can be described this way.",
+        "wasSpine": true
+      },
+      {
+        "answer": "SONG",
+        "clue": "Words and music meant to be sung.",
+        "hint": "A melody with lyrics.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RAIN",
+        "clue": "Liquid precipitation.",
+        "hint": "It may patter against the window.",
+        "wasSpine": false
+      }
+    ],
+    "3": [
+      {
+        "answer": "BALANCE",
+        "clue": "A state in which opposing forces are equal.",
+        "hint": "You need it to stand on one leg.",
+        "wasSpine": true
+      },
+      {
+        "answer": "BRIDGE",
+        "clue": "A structure spanning an obstacle.",
+        "hint": "It may carry you over a river.",
+        "wasSpine": false
+      },
+      {
+        "answer": "CALM",
+        "clue": "Free from agitation or disturbance.",
+        "hint": "The sea can be this on a still day.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ANCHOR",
+        "clue": "A device that keeps a vessel in place.",
+        "hint": "It is lowered to the seabed.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ENERGY",
+        "clue": "The capacity to do work.",
+        "hint": "Also a word for everyday vitality.",
+        "wasSpine": false
+      },
+      {
+        "answer": "HARMONY",
+        "clue": "Agreement between parts that fit well together.",
+        "hint": "It describes both music and peaceful cooperation.",
+        "wasSpine": true
+      },
+      {
+        "answer": "HOPE",
+        "clue": "An expectation that something good may happen.",
+        "hint": "Something to hold on to in difficult times.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RIVER",
+        "clue": "A watercourse with a current.",
+        "hint": "It flows through the landscape.",
+        "wasSpine": false
+      },
+      {
+        "answer": "HOME",
+        "clue": "A place where you feel you belong.",
+        "hint": "More than simply a house.",
+        "wasSpine": false
+      },
+      {
+        "answer": "YEAR",
+        "clue": "A period of twelve months.",
+        "hint": "One full cycle of the seasons.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RESPECT",
+        "clue": "Consideration for another person's worth or wishes.",
+        "hint": "It is shown by listening and treating others well.",
+        "wasSpine": true
+      },
+      {
+        "answer": "CARE",
+        "clue": "Attention given to someone's wellbeing.",
+        "hint": "It can be expressed through a helpful act.",
+        "wasSpine": false
+      },
+      {
+        "answer": "REST",
+        "clue": "A pause from exertion.",
+        "hint": "Time to recover your strength.",
+        "wasSpine": false
+      },
+      {
+        "answer": "MEMORY",
+        "clue": "The faculty of retaining past experiences.",
+        "hint": "An old photograph may bring one back.",
+        "wasSpine": false
+      },
+      {
+        "answer": "TRUST",
+        "clue": "Confidence in someone's reliability.",
+        "hint": "It grows when promises are kept.",
+        "wasSpine": false
+      }
+    ]
+  },
+  "pl": {
+    "1": [
+      {
+        "answer": "KWIAT",
+        "clue": "Roślina z płatkami, którą można włożyć do wazonu.",
+        "hint": "Róża jest jednym z nich.",
+        "wasSpine": true
+      },
+      {
+        "answer": "KOT",
+        "clue": "Domowe zwierzę, które miauczy.",
+        "hint": "Lubi mruczeć.",
+        "wasSpine": false
+      },
+      {
+        "answer": "IGŁA",
+        "clue": "Cienki przedmiot do szycia.",
+        "hint": "Przewleka się przez nią nitkę.",
+        "wasSpine": false
+      },
+      {
+        "answer": "TATA",
+        "clue": "Tak dziecko mówi do ojca.",
+        "hint": "Drugi rodzic obok mamy.",
+        "wasSpine": false
+      },
+      {
+        "answer": "DOM",
+        "clue": "Budynek, w którym można mieszkać.",
+        "hint": "Ma ściany, dach i okna.",
+        "wasSpine": true
+      },
+      {
+        "answer": "DACH",
+        "clue": "Osłania budynek od góry.",
+        "hint": "Chroni przed deszczem.",
+        "wasSpine": false
+      },
+      {
+        "answer": "MAMA",
+        "clue": "Tak dziecko mówi do matki.",
+        "hint": "Drugi rodzic obok taty.",
+        "wasSpine": false
+      },
+      {
+        "answer": "WIOSNA",
+        "clue": "Pora roku po zimie.",
+        "hint": "Wtedy przyroda budzi się do życia.",
+        "wasSpine": true
+      },
+      {
+        "answer": "WODA",
+        "clue": "Pijemy ją, gdy chce nam się pić.",
+        "hint": "Płynie też w rzekach.",
+        "wasSpine": false
+      },
+      {
+        "answer": "OKO",
+        "clue": "Narząd, którym widzimy.",
+        "hint": "Mamy dwoje.",
+        "wasSpine": false
+      },
+      {
+        "answer": "NOC",
+        "clue": "Czas między wieczorem a porankiem.",
+        "hint": "Zwykle wtedy śpimy.",
+        "wasSpine": false
+      }
+    ],
+    "2": [
+      {
+        "answer": "OGRÓD",
+        "clue": "Miejsce uprawy kwiatów i warzyw.",
+        "hint": "Można w nim sadzić i pielić.",
+        "wasSpine": true
+      },
+      {
+        "answer": "OKNO",
+        "clue": "Otwór ze szkłem, przez który wpada światło.",
+        "hint": "Można przez nie wyglądać na zewnątrz.",
+        "wasSpine": false
+      },
+      {
+        "answer": "RZEKA",
+        "clue": "Naturalny ciek większy od strumienia.",
+        "hint": "Płynie do jeziora lub morza.",
+        "wasSpine": false
+      },
+      {
+        "answer": "DACH",
+        "clue": "Górne pokrycie budynku.",
+        "hint": "Zatrzymuje deszcz nad głową.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SPACER",
+        "clue": "Przechadzka dla przyjemności lub odpoczynku.",
+        "hint": "Można wybrać się na niego do parku.",
+        "wasSpine": true
+      },
+      {
+        "answer": "LAS",
+        "clue": "Rozległy teren porośnięty drzewami.",
+        "hint": "Rosną w nim sosny i świerki.",
+        "wasSpine": false
+      },
+      {
+        "answer": "PTAK",
+        "clue": "Zwierzę z piórami i skrzydłami.",
+        "hint": "Wróbel jest jednym z nich.",
+        "wasSpine": false
+      },
+      {
+        "answer": "CHLEB",
+        "clue": "Podstawowy wypiek na kanapki.",
+        "hint": "Kroi się go na kromki.",
+        "wasSpine": false
+      },
+      {
+        "answer": "CISZA",
+        "clue": "Brak słyszalnych dźwięków.",
+        "hint": "Przeciwieństwo hałasu.",
+        "wasSpine": true
+      },
+      {
+        "answer": "NOC",
+        "clue": "Ciemna część doby.",
+        "hint": "Następuje po wieczorze.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SEN",
+        "clue": "Stan odpoczynku, w którym zwykle śnimy.",
+        "hint": "Potrzebujemy go każdej nocy.",
+        "wasSpine": false
+      },
+      {
+        "answer": "MAPA",
+        "clue": "Przedstawienie terenu pomagające w orientacji.",
+        "hint": "Pokazuje drogi i miejscowości.",
+        "wasSpine": false
+      }
+    ],
+    "3": [
+      {
+        "answer": "RADOŚĆ",
+        "clue": "Uczucie zadowolenia i szczęścia.",
+        "hint": "Może je wywołać spotkanie z bliską osobą.",
+        "wasSpine": true
+      },
+      {
+        "answer": "SERCE",
+        "clue": "Symbol uczuć, a zarazem narząd pompujący krew.",
+        "hint": "Mówi się, że można mieć je na dłoni.",
+        "wasSpine": false
+      },
+      {
+        "answer": "DOM",
+        "clue": "Miejsce zamieszkania, ale też poczucie przynależności.",
+        "hint": "Nie zawsze oznacza tylko budynek.",
+        "wasSpine": false
+      },
+      {
+        "answer": "ŚWIAT",
+        "clue": "Ogół tego, co nas otacza.",
+        "hint": "Można go poznawać podczas podróży.",
+        "wasSpine": false
+      },
+      {
+        "answer": "PAMIĘĆ",
+        "clue": "Zdolność przechowywania i przywoływania doświadczeń.",
+        "hint": "To dzięki niej wracamy do dawnych chwil.",
+        "wasSpine": true
+      },
+      {
+        "answer": "OPIEKA",
+        "clue": "Dbanie o czyjeś potrzeby i bezpieczeństwo.",
+        "hint": "Można otoczyć nią bliską osobę.",
+        "wasSpine": false
+      },
+      {
+        "answer": "MYŚL",
+        "clue": "Treść pojawiająca się w umyśle.",
+        "hint": "Może być początkiem pomysłu.",
+        "wasSpine": false
+      },
+      {
+        "answer": "WIĘŹ",
+        "clue": "Relacja łącząca ludzi.",
+        "hint": "Może zacieśniać się dzięki rozmowom.",
+        "wasSpine": false
+      },
+      {
+        "answer": "SPOKÓJ",
+        "clue": "Stan wolny od niepokoju i napięcia.",
+        "hint": "Można go odnaleźć w cichym miejscu.",
+        "wasSpine": true
+      },
+      {
+        "answer": "SENS",
+        "clue": "Znaczenie lub cel czegoś.",
+        "hint": "Szukamy go w tym, co robimy.",
+        "wasSpine": false
+      },
+      {
+        "answer": "GÓRA",
+        "clue": "Wzniesienie wyższe od wzgórza.",
+        "hint": "Na jej szczyt prowadzi szlak.",
+        "wasSpine": false
+      }
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 import type { Language } from "./i18n";
+import wordMixes from "@/data/word-mixes.json";
 export type CrosswordLevel = 1 | 2 | 3;
 export interface CrosswordWord {
   answer: string;
@@ -44,7 +45,7 @@ function puzzle(
     ],
   };
 }
-// A fixed, authored starter collection. No generated or remotely fetched clues.
+// Authored puzzles come first. The word mixes reuse these words in layouts built by python/.
 export const crosswords: CrosswordPuzzle[] = [
   puzzle(
     "lett-1",
@@ -489,6 +490,7 @@ crosswords.push(
     ],
   ),
 );
+crosswords.push(...(wordMixes as CrosswordPuzzle[]));
 export function puzzlesForLanguage(language: Language): CrosswordPuzzle[] {
   return crosswords.filter((p) => p.language === language);
 }

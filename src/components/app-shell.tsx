@@ -12,7 +12,7 @@ import {
   Leaf,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
-import { routes, type View, type Language } from "@/lib/i18n";
+import { routes, viewFromPath, type Language } from "@/lib/i18n";
 import { BrandMark } from "./emblems";
 import { ShareJoy } from "./share-joy";
 import { useCopy, useRitual } from "./ritual-provider";
@@ -21,25 +21,12 @@ interface InstallEvent extends Event {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: string }>;
 }
+const infoPages = ["contact", "privacyPolicy", "terms"] as const;
 export function AppShell({ children }: { children: ReactNode }) {
   const { t, lang } = useCopy();
   const { state, ready, update, storageError } = useRitual();
   const path = useLocation({ select: (l) => l.pathname });
-  const view: View = path.endsWith("/movement")
-    ? "movement"
-    : path.endsWith("/social")
-      ? "social"
-      : path.endsWith("/diet")
-        ? "diet"
-        : path.endsWith("/progress")
-          ? "progress"
-          : path.endsWith("/membership")
-            ? "membership"
-            : path.endsWith("/method")
-              ? "method"
-              : path.endsWith("/crossword")
-                ? "crossword"
-                : "today";
+  const view = viewFromPath(path);
   const [installEvent, setInstallEvent] = useState<InstallEvent | null>(null);
   const [installHelp, setInstallHelp] = useState(false);
   const [installed, setInstalled] = useState(false);
@@ -116,7 +103,9 @@ export function AppShell({ children }: { children: ReactNode }) {
           </p>
         )}
         {children}
-        <ShareJoy key={`${lang}-${view}`} view={view} />
+        {!infoPages.some((page) => page === view) && (
+          <ShareJoy key={`${lang}-${view}`} view={view} />
+        )}
         {ready && !state.installDismissed && !installed && (
           <div className="install-banner">
             <Smartphone size={25} />
@@ -159,10 +148,16 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Leaf size={18} />
           <span>{t.footer}</span>
         </div>
-        <Link className="footer-link" to={routes[lang].method}>
-          {t.method}
-        </Link>
-        <span>© {new Date().getFullYear()} MyNeuroAge</span>
+        <nav className="footer-links" aria-label={t.legalNav}>
+          {(["method", ...infoPages] as const).map((page) => (
+            <Link key={page} className="footer-link" to={routes[lang][page]}>
+              {t[page]}
+            </Link>
+          ))}
+        </nav>
+        <span>
+          © {new Date().getFullYear()} MyNeuroAge. {t.operatedBy}.
+        </span>
       </footer>
       <nav className="mobile-nav" aria-label={t.welcome}>
         {tabs.map(({ view: v, Icon }) => (

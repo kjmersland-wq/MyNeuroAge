@@ -1,0 +1,946 @@
+[
+  {
+    "id": "mix-no-1-1",
+    "language": "no",
+    "level": 1,
+    "title": "Ordmiks 1",
+    "words": [
+      {
+        "answer": "BLOMST",
+        "clue": "Den har kronblader og kan stå i en vase.",
+        "hint": "En rose er en slik.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "SOL",
+        "clue": "Den kan varme ansiktet på en fin dag.",
+        "hint": "En stjerne vi ser om dagen.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "MAT",
+        "clue": "Det du spiser til frokost og middag.",
+        "hint": "Gir kroppen næring.",
+        "row": 2,
+        "col": 3,
+        "direction": "down"
+      },
+      {
+        "answer": "NATT",
+        "clue": "Tiden mellom kveld og morgen.",
+        "hint": "Da sover de fleste.",
+        "row": 0,
+        "col": 5,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-1-2",
+    "language": "no",
+    "level": 1,
+    "title": "Ordmiks 2",
+    "words": [
+      {
+        "answer": "NESE",
+        "clue": "Den bruker du til å lukte med.",
+        "hint": "Den sitter midt i ansiktet.",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "REGN",
+        "clue": "Vanndråper som faller fra skyene.",
+        "hint": "Da kan paraplyen være god å ha.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "HUS",
+        "clue": "En bygning man kan bo i.",
+        "hint": "Har gjerne tak, vegger og vinduer.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-1-3",
+    "language": "no",
+    "level": 1,
+    "title": "Ordmiks 3",
+    "words": [
+      {
+        "answer": "SOLEN",
+        "clue": "Den lyser på himmelen om dagen (bestemt form).",
+        "hint": "Den gir oss lys og varme.",
+        "row": 4,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "SOMMER",
+        "clue": "Årstiden etter våren.",
+        "hint": "Da er dagene lange og ofte varme.",
+        "row": 4,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "FUGL",
+        "clue": "Et dyr med fjær og vinger.",
+        "hint": "En spurv er en slik.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "HAGEN",
+        "clue": "Der kan du plante og luke (bestemt form).",
+        "hint": "Et grønt område ved huset.",
+        "row": 0,
+        "col": 4,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-2-1",
+    "language": "no",
+    "level": 2,
+    "title": "Ordmiks 1",
+    "words": [
+      {
+        "answer": "ROSE",
+        "clue": "En blomst som ofte har torner.",
+        "hint": "Kan gis som tegn på kjærlighet.",
+        "row": 0,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "OST",
+        "clue": "Et pålegg laget av melk.",
+        "hint": "Kan skjæres med ostehøvel.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "ELV",
+        "clue": "Vann som strømmer gjennom landskapet.",
+        "hint": "Større enn en bekk.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-2-2",
+    "language": "no",
+    "level": 2,
+    "title": "Ordmiks 2",
+    "words": [
+      {
+        "answer": "BARN",
+        "clue": "Et ungt menneske.",
+        "hint": "Ikke voksen ennå.",
+        "row": 0,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "BÅT",
+        "clue": "Et fremkomstmiddel på vannet.",
+        "hint": "Du kan ro eller seile i den.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "NESE",
+        "clue": "Luktesansens organ.",
+        "hint": "Brukes til å kjenne duften av skogen.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-2-3",
+    "language": "no",
+    "level": 2,
+    "title": "Ordmiks 3",
+    "words": [
+      {
+        "answer": "REGN",
+        "clue": "Nedbør som ikke er snø.",
+        "hint": "Kan tromme mot vinduet.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "TURSTI",
+        "clue": "En smal vei for vandrere i naturen.",
+        "hint": "Et sammensatt ord: en utflukt og en liten vei.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "VENNER",
+        "clue": "Mennesker du liker å være sammen med.",
+        "hint": "Flertall av en person du har et vennskap med.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-3-1",
+    "language": "no",
+    "level": 3,
+    "title": "Ordmiks 1",
+    "words": [
+      {
+        "answer": "ENERGI",
+        "clue": "Evne til å utføre arbeid; også overskudd i hverdagen.",
+        "hint": "Du kan føle at batteriene dine er fulle av dette.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "ANKER",
+        "clue": "Det holder et fartøy på plass.",
+        "hint": "Senkes ned til sjøbunnen.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "RO",
+        "clue": "Fravær av uro.",
+        "hint": "To bokstaver for stillhet og fred.",
+        "row": 1,
+        "col": 3,
+        "direction": "down"
+      },
+      {
+        "answer": "MINNE",
+        "clue": "Et spor fra noe du har opplevd.",
+        "hint": "Kan vekkes av et gammelt fotografi.",
+        "row": 0,
+        "col": 5,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-3-2",
+    "language": "no",
+    "level": 3,
+    "title": "Ordmiks 2",
+    "words": [
+      {
+        "answer": "BEHOV",
+        "clue": "Noe du trenger, ikke bare ønsker.",
+        "hint": "Mat og søvn dekker grunnleggende slike.",
+        "row": 0,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "BALANSE",
+        "clue": "Likevekt, både bokstavelig og i overført betydning.",
+        "hint": "Det du prøver å holde når du står på ett ben.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "HARMONI",
+        "clue": "En tilstand der delene passer godt sammen.",
+        "hint": "Brukes både om musikk og fredelig samspill.",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "VERDI",
+        "clue": "Betydning eller nytte; kan også uttrykkes i penger.",
+        "hint": "Noe dyrebart har stor slik.",
+        "row": 0,
+        "col": 4,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-no-3-3",
+    "language": "no",
+    "level": 3,
+    "title": "Ordmiks 3",
+    "words": [
+      {
+        "answer": "HVILE",
+        "clue": "Et avbrekk fra anstrengelse.",
+        "hint": "Å la kroppen få en pause.",
+        "row": 5,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "HÅP",
+        "clue": "Forventningen om at noe godt kan skje.",
+        "hint": "Noe man kan holde fast ved i en vanskelig tid.",
+        "row": 5,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "SAMTALE",
+        "clue": "En utveksling der man både lytter og uttrykker seg.",
+        "hint": "To mennesker kan ha en god slik over en kopp kaffe.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-1-1",
+    "language": "en",
+    "level": 1,
+    "title": "Word mix 1",
+    "words": [
+      {
+        "answer": "GATE",
+        "clue": "An opening in a fence that you can close.",
+        "hint": "A garden entrance.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "EGG",
+        "clue": "A hen lays this.",
+        "hint": "It has a shell and a yolk.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "NEST",
+        "clue": "A bird's home for its eggs.",
+        "hint": "Often built from twigs.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-1-2",
+    "language": "en",
+    "level": 1,
+    "title": "Word mix 2",
+    "words": [
+      {
+        "answer": "RAIN",
+        "clue": "Water falling from clouds.",
+        "hint": "An umbrella keeps it off you.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "MAP",
+        "clue": "A drawing that helps you find your way.",
+        "hint": "It shows roads and places.",
+        "row": 1,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "SUN",
+        "clue": "The star that lights our days.",
+        "hint": "It rises in the morning.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-1-3",
+    "language": "en",
+    "level": 1,
+    "title": "Word mix 3",
+    "words": [
+      {
+        "answer": "YARN",
+        "clue": "Thread used for knitting.",
+        "hint": "You can wind it into a ball.",
+        "row": 5,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "SUNNY",
+        "clue": "Full of sunshine.",
+        "hint": "A clear day often feels this way.",
+        "row": 1,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "GARDEN",
+        "clue": "A place to grow flowers and vegetables.",
+        "hint": "You might weed it or plant seeds there.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-2-1",
+    "language": "en",
+    "level": 2,
+    "title": "Word mix 1",
+    "words": [
+      {
+        "answer": "RAIN",
+        "clue": "Liquid precipitation.",
+        "hint": "It may patter against the window.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "BIRD",
+        "clue": "A feathered animal.",
+        "hint": "A robin is one.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "SONG",
+        "clue": "Words and music meant to be sung.",
+        "hint": "A melody with lyrics.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-2-2",
+    "language": "en",
+    "level": 2,
+    "title": "Word mix 2",
+    "words": [
+      {
+        "answer": "LEAF",
+        "clue": "A flat green part of a plant.",
+        "hint": "Many turn golden in autumn.",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "RIVER",
+        "clue": "A natural stream larger than a brook.",
+        "hint": "It flows towards a lake or the sea.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "ROOF",
+        "clue": "The upper covering of a building.",
+        "hint": "It protects a home from rain.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-2-3",
+    "language": "en",
+    "level": 2,
+    "title": "Word mix 3",
+    "words": [
+      {
+        "answer": "NEST",
+        "clue": "A place where birds raise their young.",
+        "hint": "A small home among branches.",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "FOREST",
+        "clue": "A large area covered in trees.",
+        "hint": "Woodland on a larger scale.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "GENTLE",
+        "clue": "Kind and careful rather than rough.",
+        "hint": "A light touch can be described this way.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-3-1",
+    "language": "en",
+    "level": 3,
+    "title": "Word mix 1",
+    "words": [
+      {
+        "answer": "ANCHOR",
+        "clue": "A device that keeps a vessel in place.",
+        "hint": "It is lowered to the seabed.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "CALM",
+        "clue": "Free from agitation or disturbance.",
+        "hint": "The sea can be this on a still day.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "CARE",
+        "clue": "Attention given to someone's wellbeing.",
+        "hint": "It can be expressed through a helpful act.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "HOME",
+        "clue": "A place where you feel you belong.",
+        "hint": "More than simply a house.",
+        "row": 0,
+        "col": 4,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-3-2",
+    "language": "en",
+    "level": 3,
+    "title": "Word mix 2",
+    "words": [
+      {
+        "answer": "ENERGY",
+        "clue": "The capacity to do work.",
+        "hint": "Also a word for everyday vitality.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "REST",
+        "clue": "A pause from exertion.",
+        "hint": "Time to recover your strength.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "TRUST",
+        "clue": "Confidence in someone's reliability.",
+        "hint": "It grows when promises are kept.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      },
+      {
+        "answer": "YEAR",
+        "clue": "A period of twelve months.",
+        "hint": "One full cycle of the seasons.",
+        "row": 1,
+        "col": 5,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-en-3-3",
+    "language": "en",
+    "level": 3,
+    "title": "Word mix 3",
+    "words": [
+      {
+        "answer": "BRIDGE",
+        "clue": "A structure spanning an obstacle.",
+        "hint": "It may carry you over a river.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "BALANCE",
+        "clue": "A state in which opposing forces are equal.",
+        "hint": "You need it to stand on one leg.",
+        "row": 1,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "RIVER",
+        "clue": "A watercourse with a current.",
+        "hint": "It flows through the landscape.",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "MEMORY",
+        "clue": "The faculty of retaining past experiences.",
+        "hint": "An old photograph may bring one back.",
+        "row": 0,
+        "col": 5,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-1-1",
+    "language": "pl",
+    "level": 1,
+    "title": "Miks słów 1",
+    "words": [
+      {
+        "answer": "OKO",
+        "clue": "Narząd, którym widzimy.",
+        "hint": "Mamy dwoje.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "DOM",
+        "clue": "Budynek, w którym można mieszkać.",
+        "hint": "Ma ściany, dach i okna.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "KOT",
+        "clue": "Domowe zwierzę, które miauczy.",
+        "hint": "Lubi mruczeć.",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-1-2",
+    "language": "pl",
+    "level": 1,
+    "title": "Miks słów 2",
+    "words": [
+      {
+        "answer": "DACH",
+        "clue": "Osłania budynek od góry.",
+        "hint": "Chroni przed deszczem.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "WODA",
+        "clue": "Pijemy ją, gdy chce nam się pić.",
+        "hint": "Płynie też w rzekach.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "NOC",
+        "clue": "Czas między wieczorem a porankiem.",
+        "hint": "Zwykle wtedy śpimy.",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-1-3",
+    "language": "pl",
+    "level": 1,
+    "title": "Miks słów 3",
+    "words": [
+      {
+        "answer": "MAMA",
+        "clue": "Tak dziecko mówi do matki.",
+        "hint": "Drugi rodzic obok taty.",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "IGŁA",
+        "clue": "Cienki przedmiot do szycia.",
+        "hint": "Przewleka się przez nią nitkę.",
+        "row": 0,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "TATA",
+        "clue": "Tak dziecko mówi do ojca.",
+        "hint": "Drugi rodzic obok mamy.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-2-1",
+    "language": "pl",
+    "level": 2,
+    "title": "Miks słów 1",
+    "words": [
+      {
+        "answer": "RZEKA",
+        "clue": "Naturalny ciek większy od strumienia.",
+        "hint": "Płynie do jeziora lub morza.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "OGRÓD",
+        "clue": "Miejsce uprawy kwiatów i warzyw.",
+        "hint": "Można w nim sadzić i pielić.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "SEN",
+        "clue": "Stan odpoczynku, w którym zwykle śnimy.",
+        "hint": "Potrzebujemy go każdej nocy.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "DACH",
+        "clue": "Górne pokrycie budynku.",
+        "hint": "Zatrzymuje deszcz nad głową.",
+        "row": 1,
+        "col": 4,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-2-2",
+    "language": "pl",
+    "level": 2,
+    "title": "Miks słów 2",
+    "words": [
+      {
+        "answer": "MAPA",
+        "clue": "Przedstawienie terenu pomagające w orientacji.",
+        "hint": "Pokazuje drogi i miejscowości.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "LAS",
+        "clue": "Rozległy teren porośnięty drzewami.",
+        "hint": "Rosną w nim sosny i świerki.",
+        "row": 1,
+        "col": 1,
+        "direction": "down"
+      },
+      {
+        "answer": "PTAK",
+        "clue": "Zwierzę z piórami i skrzydłami.",
+        "hint": "Wróbel jest jednym z nich.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-2-3",
+    "language": "pl",
+    "level": 2,
+    "title": "Miks słów 3",
+    "words": [
+      {
+        "answer": "CHLEB",
+        "clue": "Podstawowy wypiek na kanapki.",
+        "hint": "Kroi się go na kromki.",
+        "row": 4,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "NOC",
+        "clue": "Ciemna część doby.",
+        "hint": "Następuje po wieczorze.",
+        "row": 2,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "SPACER",
+        "clue": "Przechadzka dla przyjemności lub odpoczynku.",
+        "hint": "Można wybrać się na niego do parku.",
+        "row": 0,
+        "col": 3,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-3-1",
+    "language": "pl",
+    "level": 3,
+    "title": "Miks słów 1",
+    "words": [
+      {
+        "answer": "OPIEKA",
+        "clue": "Dbanie o czyjeś potrzeby i bezpieczeństwo.",
+        "hint": "Można otoczyć nią bliską osobę.",
+        "row": 3,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "DOM",
+        "clue": "Miejsce zamieszkania, ale też poczucie przynależności.",
+        "hint": "Nie zawsze oznacza tylko budynek.",
+        "row": 2,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "PAMIĘĆ",
+        "clue": "Zdolność przechowywania i przywoływania doświadczeń.",
+        "hint": "To dzięki niej wracamy do dawnych chwil.",
+        "row": 0,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "GÓRA",
+        "clue": "Wzniesienie wyższe od wzgórza.",
+        "hint": "Na jej szczyt prowadzi szlak.",
+        "row": 0,
+        "col": 5,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-3-2",
+    "language": "pl",
+    "level": 3,
+    "title": "Miks słów 2",
+    "words": [
+      {
+        "answer": "SERCE",
+        "clue": "Symbol uczuć, a zarazem narząd pompujący krew.",
+        "hint": "Mówi się, że można mieć je na dłoni.",
+        "row": 1,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "SPOKÓJ",
+        "clue": "Stan wolny od niepokoju i napięcia.",
+        "hint": "Można go odnaleźć w cichym miejscu.",
+        "row": 1,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "RADOŚĆ",
+        "clue": "Uczucie zadowolenia i szczęścia.",
+        "hint": "Może je wywołać spotkanie z bliską osobą.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      },
+      {
+        "answer": "SENS",
+        "clue": "Znaczenie lub cel czegoś.",
+        "hint": "Szukamy go w tym, co robimy.",
+        "row": 0,
+        "col": 4,
+        "direction": "down"
+      }
+    ]
+  },
+  {
+    "id": "mix-pl-3-3",
+    "language": "pl",
+    "level": 3,
+    "title": "Miks słów 3",
+    "words": [
+      {
+        "answer": "ŚWIAT",
+        "clue": "Ogół tego, co nas otacza.",
+        "hint": "Można go poznawać podczas podróży.",
+        "row": 2,
+        "col": 0,
+        "direction": "across"
+      },
+      {
+        "answer": "MYŚL",
+        "clue": "Treść pojawiająca się w umyśle.",
+        "hint": "Może być początkiem pomysłu.",
+        "row": 0,
+        "col": 0,
+        "direction": "down"
+      },
+      {
+        "answer": "WIĘŹ",
+        "clue": "Relacja łącząca ludzi.",
+        "hint": "Może zacieśniać się dzięki rozmowom.",
+        "row": 1,
+        "col": 2,
+        "direction": "down"
+      }
+    ]
+  }
+]

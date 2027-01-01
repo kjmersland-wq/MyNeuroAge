@@ -1,0 +1,214 @@
+{
+  "updated": "Sist oppdatert: 1. januar 2027",
+  "privacyPolicy": {
+    "title": "Personvern, sagt enkelt.",
+    "intro": "Treningen og vanene dine blir på enheten din. Bare det du selv velger å sende oss, og enkel besøksstatistikk, forlater den.",
+    "description": "Hva MyNeuroAge lagrer på enheten din, hva som skjer med kontaktmeldinger, og rettighetene dine etter GDPR.",
+    "sections": [
+      {
+        "heading": "Hvem er ansvarlig",
+        "paragraphs": [
+          "Kjell Mersland har utviklet og driver MyNeuroAge som privatperson bosatt i Polen. Han er behandlingsansvarlig etter EUs personvernforordning (GDPR).",
+          "Du kan kontakte ham om personvern på support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Dette blir på enheten din",
+        "paragraphs": [
+          "Treningsresultater, daglige vaner, kryssord, utmerkelser og innstillinger lagres lokalt i nettleseren din. Lagringen er nødvendig for at appen skal virke. Vi mottar aldri disse opplysningene og kan ikke lese dem.",
+          "Det finnes ingen konto og ingen skjult database. Vil du slette alt, sletter du nettstedsdataene for MyNeuroAge i nettleseren."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Når du kontakter oss",
+        "paragraphs": [
+          "Vi mottar navnet ditt, e-postadressen og meldingen for å kunne svare. Ikke ta med helseopplysninger.",
+          "Det rettslige grunnlaget er vår berettigede interesse i å svare deg (GDPR artikkel 6 nr. 1 bokstav f). Gjelder meldingen bruken din av tjenesten etter vilkårene, er grunnlaget artikkel 6 nr. 1 bokstav b. Det er frivillig å gi opplysningene, men vi kan ikke svare uten dem."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Besøksstatistikk",
+        "paragraphs": [
+          "Lovable, som drifter appen på nett, teller besøk for oss: hvilke sider som besøkes, hvor besøkende kommer fra, land, nettleser, operativsystem og enhetstype, hvor lenge de blir, hvor raskt sidene lastes, feil og klikk på knapper og lenker.",
+          "Vi teller grunnleggende besøksstatistikk for alle. Vi registrerer klikk for alle, med mindre nettleseren din sender signalet Global Privacy Control. Statistikken bruker ingen informasjonskapsler, lagrer ingenting på enheten din, tar ikke vare på IP-adresser og identifiserer deg ikke. Treningsresultater sendes ikke som statistikk.",
+          "Detaljerte data beholdes i 90 dager og daglige sammendrag i ett år. Vi bruker statistikken til å holde appen i drift og gjøre den bedre. Det er vår berettigede interesse (GDPR artikkel 6 nr. 1 bokstav f)."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Lovables personvernerklæring",
+            "href": "https://lovable.dev/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Informasjonskapsler",
+        "paragraphs": [
+          "Leverandøren som drifter nettstedet, setter én strengt nødvendig informasjonskapsel. Den sørger for at alle sidene du åpner, kommer fra samme versjon av nettstedet. Den inneholder ingen opplysninger om deg og utløper innen 7 dager. Vi bruker ingen informasjonskapsler til reklame."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Hvem som mottar opplysninger",
+        "paragraphs": [
+          "Vi selger ikke personopplysninger og bruker dem ikke til reklame. Vi bruker disse leverandørene:"
+        ],
+        "items": [
+          "Lovable drifter appen og sender kontaktmeldingen din videre.",
+          "Brevo (Frankrike) sender kontaktmeldingen som e-post. Brevo opplyser at databasene deres lagres i EU.",
+          "Google leverer Gmail-postkassen der vi leser meldingen din."
+        ],
+        "links": [
+          {
+            "label": "Brevos personvernerklæring",
+            "href": "https://www.brevo.com/legal/privacypolicy/"
+          },
+          {
+            "label": "Googles personvernerklæring",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Utenfor EØS",
+        "paragraphs": [
+          "Lovable og Google kan behandle opplysninger utenfor EØS. Personvernerklæringene deres forklarer hvor, og hvilke sikkerhetstiltak de bruker. Skriv til oss hvis du vil vite mer.",
+          "Trykker du på en delingsknapp, åpner du tjenesten til et annet selskap. Da gjelder selskapets egen personvernerklæring."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Hvor lenge vi beholder meldinger",
+        "paragraphs": [
+          "Vi beholder meldingen din, også kopien og sendeloggen hos Brevo, så lenge vi trenger den for å svare og følge opp, eller lenger hvis loven krever det. Du kan når som helst be oss slette den."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Rettighetene dine",
+        "paragraphs": [
+          "Du kan be om innsyn, retting, sletting, begrensning eller en kopi du kan ta med deg. Du kan også protestere mot behandling som bygger på berettiget interesse. Skriv til support@myneuroage.com. Vi svarer innen én måned.",
+          "Vi tar ingen automatiske avgjørelser med rettslig eller lignende virkning. Treningen tilpasser seg etter faste regler som kjører på din egen enhet, uten kunstig intelligens.",
+          "Du kan klage til det polske datatilsynet: Urząd Ochrony Danych Osobowych (UODO), ul. Stanisława Moniuszki 1A, 00-014 Warszawa. Du kan også kontakte tilsynet i EØS-landet der du bor. I Norge er det Datatilsynet."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Kontaktsiden til UODO",
+            "href": "https://www.uodo.gov.pl/p/kontakt"
+          },
+          {
+            "label": "Datatilsynet",
+            "href": "https://www.datatilsynet.no/"
+          }
+        ]
+      },
+      {
+        "heading": "Endringer",
+        "paragraphs": [
+          "Endrer vi hvordan vi behandler opplysninger, oppdaterer vi denne siden og datoen øverst."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  },
+  "terms": {
+    "title": "Enkle vilkår for en rolig tjeneste.",
+    "intro": "Vilkårene gjelder når du bruker MyNeuroAge. Tjenesten er laget for voksne.",
+    "description": "Vilkår for bruk av MyNeuroAge, drevet av Kjell Mersland i Polen.",
+    "sections": [
+      {
+        "heading": "Hvem leverer tjenesten",
+        "paragraphs": [
+          "Kjell Mersland har utviklet MyNeuroAge og leverer tjenesten som privatperson bosatt i Polen. Kontakt: support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Dette får du",
+        "paragraphs": [
+          "MyNeuroAge er en nettapp med visuell trening, oversikt over daglige vaner, kryssord og artikler om velvære. Fremgangen lagres bare på enheten din, så vi kan ikke hente den tilbake hvis den slettes."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Ikke medisinsk hjelp",
+        "paragraphs": [
+          "MyNeuroAge er et velværeverktøy. Det er ikke medisinsk utstyr, stiller ingen diagnose og garanterer ikke beskyttelse mot demens. Snakk med helsepersonell hvis du er bekymret for hukommelsen eller helsen."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Dette trenger du",
+        "paragraphs": [
+          "Du trenger en telefon, et nettbrett eller en datamaskin med oppdatert nettleser, og JavaScript og lokal lagring må være slått på. Du trenger internett første gang du åpner appen og når du sender en kontaktmelding."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Pris",
+        "paragraphs": [
+          "Appen er gratis i dag. Betalt medlemskap vises med priser i euro, men kan ikke kjøpes ennå, og ingen blir belastet. Før salget starter, publiserer vi kjøpsvilkår med informasjon om angreretten din."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Starte og slutte",
+        "paragraphs": [
+          "Avtalen begynner når du tar i bruk appen. Du kan slutte når som helst, uten å oppgi grunn, ved å lukke appen og slette nettstedsdataene."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "God bruk",
+        "paragraphs": [
+          "Du kan ikke bruke kontaktskjemaet til å sende ulovlig innhold, sende skadelig kode eller prøve å forstyrre tjenesten."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Klager",
+        "paragraphs": [
+          "Er noe galt, skriver du til support@myneuroage.com og beskriver problemet. Vi svarer på klager innen 14 dager.",
+          "Forbrukere i Polen kan også få gratis hjelp av det lokale forbrukerombudet (rzecznik konsumentów). Bor du i Norge, på Island eller i et annet EU-land, kan du kontakte Forbruker Europa eller landets europeiske forbrukersenter."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Rettigheter til innholdet",
+        "paragraphs": [
+          "Tekster, bilder og kryssord i MyNeuroAge er til personlig bruk. Lenker og delingsbilder kan du dele fritt."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Endringer og lovvalg",
+        "paragraphs": [
+          "Vi kan oppdatere vilkårene når tjenesten eller loven endres. Datoen øverst viser siste versjon.",
+          "Polsk rett gjelder. Du beholder alle ufravikelige forbrukerrettigheter du har i landet der du bor."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  }
+}

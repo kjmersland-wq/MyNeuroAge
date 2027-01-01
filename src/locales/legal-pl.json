@@ -1,0 +1,210 @@
+{
+  "updated": "Ostatnia aktualizacja: 1 stycznia 2027 r.",
+  "privacyPolicy": {
+    "title": "Prywatność prostymi słowami.",
+    "intro": "Twoje ćwiczenia i nawyki zostają na Twoim urządzeniu. Opuszcza je tylko to, co sam lub sama nam wyślesz, oraz proste statystyki odwiedzin.",
+    "description": "Co MyNeuroAge zapisuje na Twoim urządzeniu, co dzieje się z wiadomościami i jakie masz prawa na podstawie RODO.",
+    "sections": [
+      {
+        "heading": "Kto odpowiada za dane",
+        "paragraphs": [
+          "Kjell Mersland stworzył MyNeuroAge i prowadzi tę usługę jako osoba prywatna mieszkająca w Polsce. Jest administratorem danych w rozumieniu unijnego rozporządzenia o ochronie danych (RODO).",
+          "W sprawach prywatności napisz na adres support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Co zostaje na Twoim urządzeniu",
+        "paragraphs": [
+          "Wyniki ćwiczeń, codzienne nawyki, krzyżówki, odznaki i ustawienia są zapisywane w pamięci lokalnej przeglądarki. Bez tego aplikacja nie może działać. Nigdy nie otrzymujemy tych informacji i nie możemy ich odczytać.",
+          "Nie ma konta ani ukrytej bazy danych. Aby usunąć wszystko, wyczyść w przeglądarce dane witryny MyNeuroAge."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Gdy się z nami kontaktujesz",
+        "paragraphs": [
+          "Otrzymujemy Twoje imię i nazwisko, adres e-mail i wiadomość, aby móc odpowiedzieć. Prosimy nie podawać informacji o zdrowiu.",
+          "Podstawą prawną jest nasz prawnie uzasadniony interes polegający na udzieleniu odpowiedzi (art. 6 ust. 1 lit. f RODO). Jeśli wiadomość dotyczy korzystania z usługi zgodnie z regulaminem, podstawą jest art. 6 ust. 1 lit. b RODO. Podanie danych jest dobrowolne, ale bez nich nie możemy odpowiedzieć."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Statystyki odwiedzin",
+        "paragraphs": [
+          "Lovable, dostawca hostingu aplikacji, liczy dla nas odwiedziny: odwiedzane strony, źródło wejścia, kraj, przeglądarkę, system operacyjny i rodzaj urządzenia, czas wizyty, szybkość ładowania stron, błędy oraz kliknięcia przycisków i linków.",
+          "Podstawowe statystyki liczymy dla wszystkich odwiedzających. Kliknięcia rejestrujemy u wszystkich, chyba że przeglądarka wysyła sygnał Global Privacy Control. Statystyki nie używają plików cookie, nie zapisują niczego na urządzeniu, nie przechowują adresów IP i nie pozwalają Cię zidentyfikować. Wyniki ćwiczeń nie są wysyłane jako statystyki.",
+          "Szczegółowe dane są przechowywane przez 90 dni, a dzienne podsumowania przez rok. Używamy statystyk, aby utrzymywać i ulepszać aplikację, co jest naszym prawnie uzasadnionym interesem (art. 6 ust. 1 lit. f RODO)."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Polityka prywatności Lovable",
+            "href": "https://lovable.dev/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Pliki cookie",
+        "paragraphs": [
+          "Nasz dostawca hostingu zapisuje jeden niezbędny plik cookie. Dzięki niemu wszystkie otwierane strony pochodzą z tej samej wersji witryny. Nie zawiera on informacji o Tobie i wygasa w ciągu 7 dni. Nie używamy reklamowych plików cookie."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Kto otrzymuje dane",
+        "paragraphs": [
+          "Nie sprzedajemy danych osobowych i nie używamy ich do reklamy. Korzystamy z tych dostawców:"
+        ],
+        "items": [
+          "Lovable zapewnia hosting aplikacji i przekazuje Twoją wiadomość.",
+          "Brevo (Francja) wysyła wiadomość e-mailem. Brevo podaje, że przechowuje swoje bazy danych w UE.",
+          "Google zapewnia skrzynkę Gmail, w której czytamy Twoją wiadomość."
+        ],
+        "links": [
+          {
+            "label": "Polityka prywatności Brevo",
+            "href": "https://www.brevo.com/legal/privacypolicy/"
+          },
+          {
+            "label": "Polityka prywatności Google",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Poza Europejskim Obszarem Gospodarczym",
+        "paragraphs": [
+          "Lovable i Google mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym. Ich polityki prywatności wyjaśniają, gdzie to się dzieje i jakie stosują zabezpieczenia. Napisz do nas, jeśli chcesz wiedzieć więcej.",
+          "Po naciśnięciu przycisku udostępniania otwierasz usługę innej firmy i obowiązuje jej własna polityka prywatności."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Jak długo przechowujemy wiadomości",
+        "paragraphs": [
+          "Przechowujemy wiadomość, a także jej kopię i zapis wysyłki w Brevo, tak długo, jak potrzebujemy jej do odpowiedzi i dalszego kontaktu, albo dłużej, jeśli wymaga tego prawo. W każdej chwili możesz poprosić o jej usunięcie."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Twoje prawa",
+        "paragraphs": [
+          "Możesz zażądać dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia. Możesz też sprzeciwić się przetwarzaniu opartemu na prawnie uzasadnionym interesie. Napisz na adres support@myneuroage.com. Odpowiadamy w ciągu miesiąca.",
+          "Nie podejmujemy zautomatyzowanych decyzji, które wywołują skutki prawne lub podobnie istotne. Ćwiczenia dostosowują się według stałych reguł działających na Twoim urządzeniu, bez sztucznej inteligencji.",
+          "Możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (UODO), ul. Stanisława Moniuszki 1A, 00-014 Warszawa. Możesz też zwrócić się do organu w kraju EOG, w którym mieszkasz."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Strona kontaktowa UODO",
+            "href": "https://www.uodo.gov.pl/p/kontakt"
+          }
+        ]
+      },
+      {
+        "heading": "Zmiany",
+        "paragraphs": [
+          "Jeśli zmienimy sposób postępowania z danymi, zaktualizujemy tę stronę i datę na górze."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  },
+  "terms": {
+    "title": "Prosty regulamin spokojnej usługi.",
+    "intro": "Ten regulamin obowiązuje podczas korzystania z MyNeuroAge. Usługa jest przeznaczona dla dorosłych.",
+    "description": "Regulamin korzystania z MyNeuroAge, usługi prowadzonej przez Kjella Merslanda w Polsce.",
+    "sections": [
+      {
+        "heading": "Kto świadczy usługę",
+        "paragraphs": [
+          "Kjell Mersland stworzył MyNeuroAge i świadczy tę usługę jako osoba prywatna mieszkająca w Polsce. Kontakt: support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Co otrzymujesz",
+        "paragraphs": [
+          "MyNeuroAge to aplikacja internetowa z ćwiczeniem wzrokowym, dziennikiem codziennych nawyków, krzyżówkami i artykułami o dobrym samopoczuciu. Postępy są zapisywane tylko na Twoim urządzeniu, więc nie możemy ich przywrócić po usunięciu."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "To nie jest pomoc medyczna",
+        "paragraphs": [
+          "MyNeuroAge służy dobremu samopoczuciu. Nie jest wyrobem medycznym, nie stawia diagnozy i nie gwarantuje ochrony przed demencją. Jeśli martwisz się o pamięć lub zdrowie, porozmawiaj z lekarzem."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Wymagania techniczne",
+        "paragraphs": [
+          "Potrzebujesz telefonu, tabletu lub komputera z aktualną przeglądarką oraz włączoną obsługą JavaScriptu i pamięci lokalnej. Internet jest potrzebny przy pierwszym otwarciu aplikacji i do wysłania wiadomości."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Cena",
+        "paragraphs": [
+          "Aplikacja jest dziś bezpłatna. Płatne członkostwo jest pokazane z cenami w euro, ale nie można go jeszcze kupić i nie pobieramy żadnych opłat. Przed rozpoczęciem sprzedaży opublikujemy warunki zakupu wraz z informacją o prawie odstąpienia od umowy."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Rozpoczęcie i zakończenie",
+        "paragraphs": [
+          "Umowa zaczyna się, gdy zaczynasz korzystać z aplikacji. Możesz zrezygnować w każdej chwili, bez podania przyczyny, zamykając aplikację i usuwając dane witryny."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Zasady korzystania",
+        "paragraphs": [
+          "Nie wolno dostarczać treści o charakterze bezprawnym, w tym przez formularz kontaktowy, wysyłać szkodliwego kodu ani zakłócać działania usługi."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Reklamacje",
+        "paragraphs": [
+          "Jeśli coś jest nie tak, napisz na adres support@myneuroage.com i opisz problem. Na reklamacje odpowiadamy w ciągu 14 dni.",
+          "Konsumenci w Polsce mogą też uzyskać bezpłatną pomoc miejskiego lub powiatowego rzecznika konsumentów. Konsumenci z innych krajów UE, Norwegii i Islandii mogą zwrócić się do swojego Europejskiego Centrum Konsumenckiego."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Prawa do treści",
+        "paragraphs": [
+          "Teksty, obrazy i krzyżówki w MyNeuroAge są przeznaczone do użytku osobistego. Linki i obrazy do udostępniania możesz swobodnie przekazywać dalej."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Zmiany i prawo właściwe",
+        "paragraphs": [
+          "Możemy zaktualizować regulamin, gdy zmieni się usługa lub prawo. Data na górze wskazuje najnowszą wersję.",
+          "Obowiązuje prawo polskie. Zachowujesz wszystkie bezwzględnie obowiązujące prawa konsumenta przysługujące Ci w kraju zamieszkania."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  }
+}

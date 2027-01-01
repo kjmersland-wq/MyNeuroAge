@@ -1,0 +1,210 @@
+{
+  "updated": "Last updated: 1 January 2027",
+  "privacyPolicy": {
+    "title": "Your privacy, in plain words.",
+    "intro": "Your training and habits stay on your device. Only what you choose to send us, and simple visit statistics, leave it.",
+    "description": "What MyNeuroAge stores on your device, what happens to contact messages, and your rights under the GDPR.",
+    "sections": [
+      {
+        "heading": "Who is responsible",
+        "paragraphs": [
+          "Kjell Mersland developed and operates MyNeuroAge as a private individual living in Poland. He is the data controller under the EU General Data Protection Regulation (GDPR).",
+          "You can reach him about privacy at support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "What stays on your device",
+        "paragraphs": [
+          "Training results, daily habits, crosswords, medals and settings are saved in your browser’s local storage. This storage is needed for the app to work. We never receive this information and cannot read it.",
+          "There is no account and no hidden database. To delete everything, clear the website data for MyNeuroAge in your browser."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "When you contact us",
+        "paragraphs": [
+          "We receive your name, email address and message so that we can answer. Please do not include health details.",
+          "The legal basis is our legitimate interest in answering you (GDPR Article 6(1)(f)). If your message is about your use of the service under our terms, the basis is Article 6(1)(b). Giving this information is voluntary, but we cannot reply without it."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Visit statistics",
+        "paragraphs": [
+          "Lovable, which hosts the app, counts visits for us: pages visited, where visitors came from, country, browser, operating system and device type, how long they stay, how fast pages load, errors, and clicks on buttons and links.",
+          "We count basic visit statistics for every visitor. We record clicks for every visitor, unless your browser sends a Global Privacy Control signal. These statistics use no cookies, store nothing on your device, keep no IP address and do not identify you. Training results are not sent as statistics.",
+          "Detailed data is kept for 90 days and daily summaries for a year. We use the statistics to keep the app working and improve it, which is our legitimate interest (GDPR Article 6(1)(f))."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Lovable’s privacy policy",
+            "href": "https://lovable.dev/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Cookies",
+        "paragraphs": [
+          "Our hosting provider sets one strictly necessary cookie. It makes sure every page you load comes from the same version of the site. It holds no information about you and expires within 7 days. We use no advertising cookies."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Who receives information",
+        "paragraphs": [
+          "We do not sell personal data or use it for advertising. We use these providers:"
+        ],
+        "items": [
+          "Lovable hosts the app and passes on your contact message.",
+          "Brevo (France) sends the contact message as an email. Brevo states that it stores its databases in the EU.",
+          "Google provides the Gmail mailbox where we read your message."
+        ],
+        "links": [
+          {
+            "label": "Brevo’s privacy policy",
+            "href": "https://www.brevo.com/legal/privacypolicy/"
+          },
+          {
+            "label": "Google’s privacy policy",
+            "href": "https://policies.google.com/privacy"
+          }
+        ]
+      },
+      {
+        "heading": "Outside the European Economic Area",
+        "paragraphs": [
+          "Lovable and Google may process data outside the European Economic Area. Their privacy policies explain where, and which safeguards they use. Write to us if you want to know more.",
+          "If you tap a sharing button, you open another company’s service, and its own privacy policy applies."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "How long we keep messages",
+        "paragraphs": [
+          "We keep your message, including the copy and sending record at Brevo, for as long as we need it to answer and follow up, or longer if the law requires it. You can ask us to delete it at any time."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Your rights",
+        "paragraphs": [
+          "You can ask for access to your data, correction, deletion, restriction, or a copy to take elsewhere. You can also object to processing based on legitimate interest. Write to support@myneuroage.com. We answer within one month.",
+          "We make no automated decisions with legal or similar effect. The training adapts through fixed rules that run on your own device, without artificial intelligence.",
+          "You can complain to the Polish data protection authority: Urząd Ochrony Danych Osobowych (UODO), ul. Stanisława Moniuszki 1A, 00-014 Warszawa. You can also contact the authority in the EU or EEA country where you live."
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "UODO’s contact page",
+            "href": "https://www.uodo.gov.pl/p/kontakt"
+          }
+        ]
+      },
+      {
+        "heading": "Changes",
+        "paragraphs": [
+          "If we change how we handle information, we update this page and the date above."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  },
+  "terms": {
+    "title": "Simple terms for a calm service.",
+    "intro": "These terms apply when you use MyNeuroAge. The service is made for adults.",
+    "description": "Terms of use for MyNeuroAge, operated by Kjell Mersland in Poland.",
+    "sections": [
+      {
+        "heading": "Who provides the service",
+        "paragraphs": [
+          "Kjell Mersland developed MyNeuroAge and provides it as a private individual living in Poland. Contact: support@myneuroage.com."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "What you get",
+        "paragraphs": [
+          "MyNeuroAge is a web app with a visual training session, a daily habit tracker, crosswords and articles about wellbeing. Progress is saved only on your device, so we cannot restore it if it is deleted."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Not medical help",
+        "paragraphs": [
+          "MyNeuroAge is a wellness tool. It is not a medical device, gives no diagnosis and does not guarantee protection against dementia. Speak with a healthcare professional if you are worried about your memory or health."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "What you need",
+        "paragraphs": [
+          "You need a phone, tablet or computer with an up-to-date browser, JavaScript and local storage switched on. You need the internet the first time you open the app and to send a contact message."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Price",
+        "paragraphs": [
+          "The app is free today. Paid membership is shown with prices in euros, but cannot be bought yet, and no payment is taken. Before sales begin, we will publish the purchase terms, including information about your right of withdrawal."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Starting and stopping",
+        "paragraphs": [
+          "The agreement begins when you start using the app. You can stop at any time, without giving a reason, by closing the app and clearing its website data."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Fair use",
+        "paragraphs": [
+          "You may not use the contact form to send unlawful content, send harmful code or try to disrupt the service."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Complaints",
+        "paragraphs": [
+          "If something is wrong, write to support@myneuroage.com and describe the problem. We answer complaints within 14 days.",
+          "Consumers in Poland can also get free help from their local consumer ombudsman (rzecznik konsumentów). Consumers elsewhere in the EU, Norway and Iceland can contact their European Consumer Centre."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Rights to the content",
+        "paragraphs": [
+          "Texts, pictures and puzzles in MyNeuroAge are for your personal use. You may share links and the sharing pictures freely."
+        ],
+        "items": [],
+        "links": []
+      },
+      {
+        "heading": "Changes and law",
+        "paragraphs": [
+          "We may update these terms when the service or the law changes. The date above shows the latest version.",
+          "Polish law applies. You keep every mandatory consumer right you have in the country where you live."
+        ],
+        "items": [],
+        "links": []
+      }
+    ]
+  }
+}
