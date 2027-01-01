@@ -30,7 +30,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       ? "membership"
       : path.endsWith("/method")
         ? "method"
-        : "today";
+        : path.endsWith("/crossword")
+          ? "crossword"
+          : "today";
   const [installEvent, setInstallEvent] = useState<InstallEvent | null>(null);
   const [installHelp, setInstallHelp] = useState(false);
   const [installed, setInstalled] = useState(false);

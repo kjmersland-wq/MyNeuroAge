@@ -163,6 +163,19 @@ export function TodayView() {
           ))}
         </div>
       </section>
+      {lang === "no" && (
+        <section className="crossword-invitation">
+          <div>
+            <div className="eyebrow">{t.cw.eyebrow}</div>
+            <h2>{t.cw.inviteTitle}</h2>
+            <p>{t.cw.inviteDescription}</p>
+          </div>
+          <Link className="primary-button" to="/no/crossword">
+            {t.cw.open}
+            <ArrowRight size={20} />
+          </Link>
+        </section>
+      )}
       <section className="pillar-section">
         <div className="section-heading">
           <div className="eyebrow">{t.pillarsEyebrow}</div>

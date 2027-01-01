@@ -16,6 +16,7 @@ import { Route as NoRouteImport } from './routes/no'
 import { Route as PlRouteImport } from './routes/pl'
 import { Route as ProgressRouteImport } from './routes/progress'
 import { Route as NoIndexRouteImport } from './routes/no/index'
+import { Route as NoCrosswordRouteImport } from './routes/no/crossword'
 import { Route as NoMembershipRouteImport } from './routes/no/membership'
 import { Route as NoMethodRouteImport } from './routes/no/method'
 import { Route as NoProgressRouteImport } from './routes/no/progress'
@@ -57,6 +58,11 @@ const ProgressRoute = ProgressRouteImport.update({
 const NoIndexRoute = NoIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => NoRoute,
+} as any)
+const NoCrosswordRoute = NoCrosswordRouteImport.update({
+  id: '/crossword',
+  path: '/crossword',
   getParentRoute: () => NoRoute,
 } as any)
 const NoMembershipRoute = NoMembershipRouteImport.update({
@@ -102,6 +108,7 @@ export interface FileRoutesByFullPath {
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
+  '/no/crossword': typeof NoCrosswordRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
@@ -116,6 +123,7 @@ export interface FileRoutesByTo {
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
   '/progress': typeof ProgressRoute
+  '/no/crossword': typeof NoCrosswordRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
@@ -133,6 +141,7 @@ export interface FileRoutesById {
   '/no': typeof NoRouteWithChildren
   '/pl': typeof PlRouteWithChildren
   '/progress': typeof ProgressRoute
+  '/no/crossword': typeof NoCrosswordRoute
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
@@ -151,6 +160,7 @@ export interface FileRouteTypes {
     | '/no'
     | '/pl'
     | '/progress'
+    | '/no/crossword'
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
     | '/membership'
     | '/method'
     | '/progress'
+    | '/no/crossword'
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
@@ -181,6 +192,7 @@ export interface FileRouteTypes {
     | '/no'
     | '/pl'
     | '/progress'
+    | '/no/crossword'
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
@@ -251,6 +263,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof NoIndexRouteImport
       parentRoute: typeof NoRoute
     }
+    '/no/crossword': {
+      id: '/no/crossword'
+      path: '/crossword'
+      fullPath: '/no/crossword'
+      preLoaderRoute: typeof NoCrosswordRouteImport
+      parentRoute: typeof NoRoute
+    }
     '/no/membership': {
       id: '/no/membership'
       path: '/membership'
@@ -304,6 +323,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface NoRouteChildren {
+  NoCrosswordRoute: typeof NoCrosswordRoute
   NoMembershipRoute: typeof NoMembershipRoute
   NoMethodRoute: typeof NoMethodRoute
   NoProgressRoute: typeof NoProgressRoute
@@ -311,6 +331,7 @@ interface NoRouteChildren {
 }
 
 const NoRouteChildren: NoRouteChildren = {
+  NoCrosswordRoute: NoCrosswordRoute,
   NoMembershipRoute: NoMembershipRoute,
   NoMethodRoute: NoMethodRoute,
   NoProgressRoute: NoProgressRoute,

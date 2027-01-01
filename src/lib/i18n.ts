@@ -12,25 +12,38 @@ export function languageFromPath(path: string): Language {
 }
 export const dateLocales = { en: "en-GB", no: "nb-NO", pl: "pl-PL" };
 export const routes = {
-  en: { today: "/", progress: "/progress", membership: "/membership", method: "/method" },
+  en: {
+    today: "/",
+    progress: "/progress",
+    membership: "/membership",
+    method: "/method",
+    crossword: "/",
+  },
   no: {
     today: "/no",
     progress: "/no/progress",
     membership: "/no/membership",
     method: "/no/method",
+    crossword: "/no/crossword",
   },
   pl: {
     today: "/pl",
     progress: "/pl/progress",
     membership: "/pl/membership",
     method: "/pl/method",
+    crossword: "/pl",
   },
 } as const;
-export type View = "today" | "progress" | "membership" | "method";
+export type View = "today" | "progress" | "membership" | "method" | "crossword";
 export function pageHead(lang: Language, view: View) {
   const t = locales[lang];
   const title = `${t[view]} · MyNeuroAge`;
-  const description = view === "method" ? t.methodDescription : t.tagline;
+  const description =
+    view === "method"
+      ? t.methodDescription
+      : view === "crossword"
+        ? t.crosswordDescription
+        : t.tagline;
   return {
     meta: [
       { title },

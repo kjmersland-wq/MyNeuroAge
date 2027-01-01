@@ -1,3 +1,4 @@
+import { initialCrossword, parseCrossword, type CrosswordState } from "./crossword";
 export type Pillar = "brain" | "movement" | "social" | "diet";
 export type DayHabits = Record<Pillar, boolean>;
 export interface Trial {
@@ -15,6 +16,7 @@ export interface Session {
 }
 export interface RitualState {
   version: 1;
+  crossword: CrosswordState;
   days: Record<string, DayHabits>;
   sessions: Session[];
   medals: string[];
@@ -31,6 +33,7 @@ export const emptyHabits = (): DayHabits => ({
 });
 export const initialState = (): RitualState => ({
   version: 1,
+  crossword: initialCrossword(),
   days: {},
   sessions: [],
   medals: [],
@@ -75,7 +78,10 @@ export function treeGrowth(state: RitualState): { leaves: Pillar[]; blossoms: nu
   const order: Pillar[] = ["brain", "movement", "social", "diet"];
   const days = Object.entries(state.days).sort(([a], [b]) => a.localeCompare(b));
   return {
-    leaves: days.flatMap(([, day]) => order.filter((p) => day[p])),
+    leaves: [
+      ...days.flatMap(([, day]) => order.filter((p) => day[p])),
+      ...state.crossword.completed.map((): Pillar => "brain"),
+    ],
     blossoms: days.filter(([, day]) => order.every((p) => day[p])).length,
   };
 }
@@ -169,6 +175,7 @@ export function parseState(raw: string | null): RitualState {
     });
     return {
       version: 1,
+      crossword: parseCrossword(v["crossword"]),
       days,
       sessions,
       medals: v["medals"].filter(

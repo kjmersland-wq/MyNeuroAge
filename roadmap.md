@@ -15,3 +15,8 @@ Publication note: offline reopening of every page is verified on the production 
 - [x] Practice round, answer reveal, visual mask, balanced rounds, and personal starting level.
 - [x] Readable text sizes and contrast, simpler Today, tablet navigation.
 - [x] Sourced method page in three languages; installed app opens in the chosen language.
+
+## Norwegian crosswords
+- [x] Add nine handcrafted crosswords at three freely selectable levels, hints and letter help.
+- [x] Save progress locally, offer gradual progression, and reward distinct completions on the tree.
+- [x] Verify puzzles, persistence, keyboard controls, and mobile layout.
