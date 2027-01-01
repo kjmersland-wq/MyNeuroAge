@@ -5,3 +5,7 @@
 - [x] Test training rules, language paths, persistence, and mobile layout.
 
 Publication note: offline worker generation is verified; real offline reopening must be checked on the published app after an online visit. Membership checkout intentionally remains a no-payment placeholder.
+
+## Membership pricing
+- [x] Localize monthly membership labels and annual two-month savings message.
+- [x] Display and verify confirmed monthly/annual prices: 29/290 NOK, 2.90/29 USD, 8.90/89 PLN.

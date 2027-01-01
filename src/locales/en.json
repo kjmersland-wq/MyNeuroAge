@@ -88,6 +88,12 @@
     "Everything saved on your device"
   ],
   "currentPlan": "Your current plan",
+  "monthlyPrice": "$2.90",
+  "monthly": "Monthly membership",
+  "perMonth": "per month",
+  "monthlyDescription": "A little care, one month at a time.",
+  "annualSavings": "2 months free",
+  "annualSavingsDetail": "12 months for the price of 10 with annual membership.",
   "annual": "Annual membership",
   "bestValue": "BEST VALUE",
   "annualPrice": "$29",

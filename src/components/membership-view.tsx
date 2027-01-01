@@ -34,6 +34,31 @@ export function MembershipView() {
             <Check size={20} />
           </div>
         </section>
+        <section className="price-card monthly-card">
+          <Crown size={29} strokeWidth={1.4} />
+          <h2>{t.monthly}</h2>
+          <p>{t.monthlyDescription}</p>
+          <div className="price">
+            <strong className="price-amount">{t.monthlyPrice}</strong>
+            <span>{t.perMonth}</span>
+          </div>
+          <ul>
+            {t.annualFeatures.map((f) => (
+              <li key={f}>
+                <Check size={19} />
+                {f}
+              </li>
+            ))}
+          </ul>
+          <a
+            href="#checkout-placeholder"
+            className="primary-button"
+            onClick={() => setCheckout(true)}
+          >
+            {t.explore}
+            <ArrowUpRight size={20} />
+          </a>
+        </section>
         <section className="price-card annual-card">
           <div className="eyebrow best-value">
             <Crown size={16} />
@@ -42,8 +67,15 @@ export function MembershipView() {
           <h2>{t.annual}</h2>
           <p>{t.annualDescription}</p>
           <div className="price">
-            {t.annualPrice}
+            <strong className="price-amount">{t.annualPrice}</strong>
             <span>{t.perYear}</span>
+          </div>
+          <div className="annual-savings">
+            <span>
+              <Check size={17} />
+              {t.annualSavings}
+            </span>
+            <p>{t.annualSavingsDetail}</p>
           </div>
           <ul>
             {t.annualFeatures.map((f) => (

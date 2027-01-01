@@ -88,6 +88,12 @@
     "Alt lagres på din enhet"
   ],
   "currentPlan": "Din nåværende plan",
+  "monthlyPrice": "29 kr",
+  "monthly": "Månedsmedlemskap",
+  "perMonth": "per måned",
+  "monthlyDescription": "Litt omtanke, én måned om gangen.",
+  "annualSavings": "2 måneder gratis",
+  "annualSavingsDetail": "12 måneder til prisen av 10 med årsmedlemskap.",
   "annual": "Årsmedlemskap",
   "bestValue": "MEST FOR PENGENE",
   "annualPrice": "290 kr",

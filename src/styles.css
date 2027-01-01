@@ -1046,9 +1046,9 @@ svg {
 }
 .pricing-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  max-width: 900px;
+  max-width: 1048px;
   margin: 0 auto;
 }
 .price-card {
@@ -1075,6 +1075,9 @@ svg {
   font-size: 52px;
   line-height: 1.2;
   margin: 24px 0;
+}
+.price-amount {
+  font-weight: 400;
 }
 .price > span {
   font-family: var(--font-sans);
@@ -1110,6 +1113,25 @@ svg {
 .annual-card li svg,
 .best-value {
   color: var(--gold-light);
+}
+.annual-savings {
+  margin: -6px 0 15px;
+  color: var(--gold-light);
+}
+.annual-savings > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 1px solid color-mix(in oklch, var(--gold-light) 40%, transparent);
+  border-radius: 12px;
+  font-size: 16px;
+}
+.annual-savings > p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 10px;
+  color: var(--primary-foreground);
 }
 .current-plan {
   display: flex;
