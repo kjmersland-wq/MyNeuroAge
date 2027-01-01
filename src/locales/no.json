@@ -258,6 +258,7 @@
     "allLevel": "Alle kryssordene på dette nivået er løst. Du kan se svarene igjen eller velge et annet nivå.",
     "wellness": "Frivillig ordlek, ikke en medisinsk test. Kryssordet erstatter ikke den visuelle økten.",
     "solved": "Løst",
-    "wordLength": "{count} bokstaver"
+    "wordLength": "{count} bokstaver",
+    "specialLetters": "Ekstra bokstaver"
   }
 }

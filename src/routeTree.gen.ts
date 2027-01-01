@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CrosswordRouteImport } from './routes/crossword'
 import { Route as MembershipRouteImport } from './routes/membership'
 import { Route as MethodRouteImport } from './routes/method'
 import { Route as NoRouteImport } from './routes/no'
@@ -21,6 +22,7 @@ import { Route as NoMembershipRouteImport } from './routes/no/membership'
 import { Route as NoMethodRouteImport } from './routes/no/method'
 import { Route as NoProgressRouteImport } from './routes/no/progress'
 import { Route as PlIndexRouteImport } from './routes/pl/index'
+import { Route as PlCrosswordRouteImport } from './routes/pl/crossword'
 import { Route as PlMembershipRouteImport } from './routes/pl/membership'
 import { Route as PlMethodRouteImport } from './routes/pl/method'
 import { Route as PlProgressRouteImport } from './routes/pl/progress'
@@ -28,6 +30,11 @@ import { Route as PlProgressRouteImport } from './routes/pl/progress'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CrosswordRoute = CrosswordRouteImport.update({
+  id: '/crossword',
+  path: '/crossword',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MembershipRoute = MembershipRouteImport.update({
@@ -85,6 +92,11 @@ const PlIndexRoute = PlIndexRouteImport.update({
   path: '/',
   getParentRoute: () => PlRoute,
 } as any)
+const PlCrosswordRoute = PlCrosswordRouteImport.update({
+  id: '/crossword',
+  path: '/crossword',
+  getParentRoute: () => PlRoute,
+} as any)
 const PlMembershipRoute = PlMembershipRouteImport.update({
   id: '/membership',
   path: '/membership',
@@ -103,6 +115,7 @@ const PlProgressRoute = PlProgressRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/crossword': typeof CrosswordRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
   '/no': typeof NoRouteWithChildren
@@ -112,6 +125,7 @@ export interface FileRoutesByFullPath {
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
+  '/pl/crossword': typeof PlCrosswordRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
@@ -120,6 +134,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/crossword': typeof CrosswordRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
   '/progress': typeof ProgressRoute
@@ -127,6 +142,7 @@ export interface FileRoutesByTo {
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
+  '/pl/crossword': typeof PlCrosswordRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
@@ -136,6 +152,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/crossword': typeof CrosswordRoute
   '/membership': typeof MembershipRoute
   '/method': typeof MethodRoute
   '/no': typeof NoRouteWithChildren
@@ -145,6 +162,7 @@ export interface FileRoutesById {
   '/no/membership': typeof NoMembershipRoute
   '/no/method': typeof NoMethodRoute
   '/no/progress': typeof NoProgressRoute
+  '/pl/crossword': typeof PlCrosswordRoute
   '/pl/membership': typeof PlMembershipRoute
   '/pl/method': typeof PlMethodRoute
   '/pl/progress': typeof PlProgressRoute
@@ -155,6 +173,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/crossword'
     | '/membership'
     | '/method'
     | '/no'
@@ -164,6 +183,7 @@ export interface FileRouteTypes {
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
+    | '/pl/crossword'
     | '/pl/membership'
     | '/pl/method'
     | '/pl/progress'
@@ -172,6 +192,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/crossword'
     | '/membership'
     | '/method'
     | '/progress'
@@ -179,6 +200,7 @@ export interface FileRouteTypes {
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
+    | '/pl/crossword'
     | '/pl/membership'
     | '/pl/method'
     | '/pl/progress'
@@ -187,6 +209,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/crossword'
     | '/membership'
     | '/method'
     | '/no'
@@ -196,6 +219,7 @@ export interface FileRouteTypes {
     | '/no/membership'
     | '/no/method'
     | '/no/progress'
+    | '/pl/crossword'
     | '/pl/membership'
     | '/pl/method'
     | '/pl/progress'
@@ -205,6 +229,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CrosswordRoute: typeof CrosswordRoute
   MembershipRoute: typeof MembershipRoute
   MethodRoute: typeof MethodRoute
   NoRoute: typeof NoRouteWithChildren
@@ -219,6 +244,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/crossword': {
+      id: '/crossword'
+      path: '/crossword'
+      fullPath: '/crossword'
+      preLoaderRoute: typeof CrosswordRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/membership': {
@@ -298,6 +330,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlIndexRouteImport
       parentRoute: typeof PlRoute
     }
+    '/pl/crossword': {
+      id: '/pl/crossword'
+      path: '/crossword'
+      fullPath: '/pl/crossword'
+      preLoaderRoute: typeof PlCrosswordRouteImport
+      parentRoute: typeof PlRoute
+    }
     '/pl/membership': {
       id: '/pl/membership'
       path: '/membership'
@@ -341,6 +380,7 @@ const NoRouteChildren: NoRouteChildren = {
 const NoRouteWithChildren = NoRoute._addFileChildren(NoRouteChildren)
 
 interface PlRouteChildren {
+  PlCrosswordRoute: typeof PlCrosswordRoute
   PlMembershipRoute: typeof PlMembershipRoute
   PlMethodRoute: typeof PlMethodRoute
   PlProgressRoute: typeof PlProgressRoute
@@ -348,6 +388,7 @@ interface PlRouteChildren {
 }
 
 const PlRouteChildren: PlRouteChildren = {
+  PlCrosswordRoute: PlCrosswordRoute,
   PlMembershipRoute: PlMembershipRoute,
   PlMethodRoute: PlMethodRoute,
   PlProgressRoute: PlProgressRoute,
@@ -358,6 +399,7 @@ const PlRouteWithChildren = PlRoute._addFileChildren(PlRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CrosswordRoute: CrosswordRoute,
   MembershipRoute: MembershipRoute,
   MethodRoute: MethodRoute,
   NoRoute: NoRouteWithChildren,

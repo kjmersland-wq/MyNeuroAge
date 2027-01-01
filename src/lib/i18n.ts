@@ -17,7 +17,7 @@ export const routes = {
     progress: "/progress",
     membership: "/membership",
     method: "/method",
-    crossword: "/",
+    crossword: "/crossword",
   },
   no: {
     today: "/no",
@@ -31,7 +31,7 @@ export const routes = {
     progress: "/pl/progress",
     membership: "/pl/membership",
     method: "/pl/method",
-    crossword: "/pl",
+    crossword: "/pl/crossword",
   },
 } as const;
 export type View = "today" | "progress" | "membership" | "method" | "crossword";

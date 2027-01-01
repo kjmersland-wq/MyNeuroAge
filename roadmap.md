@@ -20,3 +20,8 @@ Publication note: offline reopening of every page is verified on the production 
 - [x] Add nine handcrafted crosswords at three freely selectable levels, hints and letter help.
 - [x] Save progress locally, offer gradual progression, and reward distinct completions on the tree.
 - [x] Verify puzzles, persistence, keyboard controls, and mobile layout.
+
+## Crosswords in all languages
+- [x] Add English and Polish puzzle collections and translated controls.
+- [x] Preserve Norwegian progress and separate language-level preferences.
+- [x] Check crossings, special letters, language switching, persistence and mobile layouts.

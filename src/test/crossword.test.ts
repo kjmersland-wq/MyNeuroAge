@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import {
   crosswords,
+  puzzlesForLanguage,
   wordCells,
   puzzleCells,
   initialCrossword,
@@ -10,10 +11,11 @@ import {
   normalizeAnswer,
 } from "@/lib/crossword";
 import { initialState, parseState, treeGrowth } from "@/lib/ritual";
-describe("Norwegian crosswords", () => {
+describe("Localized crosswords", () => {
   it("has three authored puzzles at each level, with matching crossings and no adjacent accidental words", () => {
     for (const level of [1, 2, 3])
-      expect(crosswords.filter((p) => p.level === level)).toHaveLength(3);
+      for (const lang of ["no", "en", "pl"] as const)
+        expect(puzzlesForLanguage(lang).filter((p) => p.level === level)).toHaveLength(3);
     for (const p of crosswords) {
       const cells: Record<string, string> = {};
       for (const word of p.words)
@@ -47,7 +49,7 @@ describe("Norwegian crosswords", () => {
   });
   it("offers a higher level only after three distinct completions and keeps easy selected", () => {
     let s = initialCrossword();
-    for (const p of crosswords.filter((p) => p.level === 1)) {
+    for (const p of puzzlesForLanguage("no").filter((p) => p.level === 1)) {
       if (s.completed.length < 2) expect(suggestedLevel(s)).toBeNull();
       s = setCrosswordLetters(s, p, puzzleCells(p));
     }
@@ -69,6 +71,30 @@ describe("Norwegian crosswords", () => {
       }).completed,
     ).toEqual([]);
     expect(parseState(JSON.stringify({ ...initialState(), crossword: s })).crossword).toEqual(s);
+  });
+  it("preserves Polish letters and restores them after saving", () => {
+    expect(normalizeAnswer("ąćęłńóśźż")).toBe("ĄĆĘŁŃÓŚŹŻ");
+    expect(normalizeAnswer("o\u0301")).toBe("Ó");
+    const p = puzzlesForLanguage("pl").find((p) => p.id === "pl-8")!;
+    const s = setCrosswordLetters(initialCrossword(), p, puzzleCells(p));
+    expect(parseCrossword(s).completed).toContain(p.id);
+    expect(parseCrossword(s).answers[p.id]).toEqual(puzzleCells(p));
+  });
+  it("keeps progress and suggestions separate across languages", () => {
+    let s = initialCrossword();
+    for (const p of puzzlesForLanguage("en").filter((p) => p.level === 1))
+      s = setCrosswordLetters(s, p, puzzleCells(p));
+    expect(suggestedLevel(s, "en")).toBe(2);
+    expect(suggestedLevel(s, "pl")).toBeNull();
+    expect(suggestedLevel(s, "no")).toBeNull();
+    s.views = { en: { level: 2, activeId: "en-4" }, pl: { level: 1, activeId: "pl-1" } };
+    expect(parseCrossword(s).views).toEqual(s.views);
+  });
+  it("restores legacy Norwegian crossword progress without language preferences", () => {
+    const s = setCrosswordLetters(initialCrossword(), crosswords[0]!, puzzleCells(crosswords[0]!));
+    const { views, ...legacy } = s;
+    expect(parseCrossword(legacy).completed).toEqual(s.completed);
+    expect(parseCrossword(legacy).answers).toEqual(s.answers);
   });
   it("grows a leaf without changing visual training, habits, or blossoms", () => {
     const s = initialState();

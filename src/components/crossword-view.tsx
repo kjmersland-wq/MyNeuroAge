@@ -2,10 +2,11 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Lightbulb, Leaf, PencilLine } from "lucide-react";
 import { useCopy, useRitual } from "./ritual-provider";
+import { routes } from "@/lib/i18n";
 import { GoldenDrift } from "./life-tree";
 import {
   CROSSWORD_LEVELS,
-  crosswords,
+  puzzlesForLanguage,
   puzzleCells,
   wordCells,
   normalizeAnswer,
@@ -15,16 +16,30 @@ import {
   type CrosswordWord,
 } from "@/lib/crossword";
 export function CrosswordView() {
-  const { t } = useCopy();
+  const { lang } = useCopy();
+  return <LocalizedCrossword key={lang} />;
+}
+function LocalizedCrossword() {
+  const { t, lang } = useCopy();
+  const crosswords = puzzlesForLanguage(lang);
   const c = t.cw;
   const { state, ready, update, chime } = useRitual();
-  const saved = state.crossword;
+  const preference =
+    state.crossword.views[lang] ??
+    ((lang === "no" && state.crossword.activeId.startsWith("lett-")) ||
+    (lang === "no" && state.crossword.activeId.startsWith("middels-")) ||
+    (lang === "no" && state.crossword.activeId.startsWith("utfordrende-"))
+      ? { level: state.crossword.level, activeId: state.crossword.activeId }
+      : { level: 1 as const, activeId: crosswords[0]!.id });
+  const saved = { ...state.crossword, ...preference };
   const p = crosswords.find((p) => p.id === saved.activeId) ?? crosswords[0]!;
   const [selection, setSelection] = useState(0);
   const [draft, setDraft] = useState("");
   const [hint, setHint] = useState(false);
   const [checked, setChecked] = useState(false);
   const [celebrate, setCelebrate] = useState(false);
+  const [focusedCell, setFocusedCell] = useState<string | null>(null);
+  const clueFocus = useRef(false);
   const refs = useRef<Record<string, HTMLInputElement | null>>({});
   const word = p.words[selection] ?? p.words[0]!;
   const selected = wordCells(word);
@@ -42,12 +57,27 @@ export function CrosswordView() {
   const solved = saved.completed.includes(p.id);
   const filled = keys.filter((k) => answers[k]).length;
   const wrong = keys.filter((k) => answers[k] && answers[k] !== cells[k]);
-  const suggestion = suggestedLevel(saved);
+  const suggestion = suggestedLevel(saved, lang);
   const next = crosswords.find(
     (x) => x.level === saved.level && !saved.completed.includes(x.id) && x.id !== p.id,
   );
   function choosePuzzle(id: string, level: CrosswordLevel) {
-    update((s) => ({ ...s, crossword: { ...s.crossword, activeId: id, level } }));
+    update((s) => ({
+      ...s,
+      crossword: {
+        ...s.crossword,
+        activeId: id,
+        level,
+        views: {
+          ...(s.crossword.views.no || !/^(lett|middels|utfordrende)-/.test(s.crossword.activeId)
+            ? {}
+            : { no: { level: s.crossword.level, activeId: s.crossword.activeId } }),
+          ...s.crossword.views,
+          [lang]: { activeId: id, level },
+        },
+      },
+    }));
+    setFocusedCell(null);
     setSelection(0);
     setDraft("");
     setHint(false);
@@ -78,7 +108,11 @@ export function CrosswordView() {
     if (w && !solved) {
       const positions = wordCells(w);
       const first = positions.find((k) => !answers[k]) ?? positions[0];
-      if (first) refs.current[first]?.focus();
+      if (first) {
+        clueFocus.current = true;
+        refs.current[first]?.focus();
+        clueFocus.current = false;
+      }
     }
   }
   function move(key: string, e: KeyboardEvent<HTMLInputElement>) {
@@ -112,7 +146,7 @@ export function CrosswordView() {
   }
   return (
     <div className="crossword-page">
-      <Link to="/no" className="text-link crossword-back">
+      <Link to={routes[lang].today} className="text-link crossword-back">
         <ArrowLeft size={18} />
         {c.back}
       </Link>
@@ -122,7 +156,10 @@ export function CrosswordView() {
         <p>{c.description}</p>
         <span className="crossword-total">
           <Leaf size={18} />
-          {c.progress.replace("{count}", String(saved.completed.length))}
+          {c.progress.replace(
+            "{count}",
+            String(crosswords.filter((p) => saved.completed.includes(p.id)).length),
+          )}
         </span>
       </section>
       <div className="crossword-levels" role="group" aria-label={c.chooseLevel}>
@@ -214,6 +251,8 @@ export function CrosswordView() {
                     spellCheck={false}
                     inputMode="text"
                     onFocus={() => {
+                      setFocusedCell(key);
+                      if (clueFocus.current) return;
                       if (!selected.includes(key)) {
                         const index = p.words.findIndex((w) => wordCells(w).includes(key));
                         setSelection(index);
@@ -253,6 +292,7 @@ export function CrosswordView() {
                 <input
                   id="crossword-word"
                   value={draft}
+                  onFocus={() => setFocusedCell(null)}
                   onChange={(e) => setDraft(normalizeAnswer(e.target.value))}
                   maxLength={word.answer.length}
                   autoCapitalize="characters"
@@ -270,6 +310,31 @@ export function CrosswordView() {
                 </button>
               </div>
             </form>
+          )}
+          {!solved && (
+            <div className="crossword-tools" role="group" aria-label={c.specialLetters}>
+              {(lang === "pl" ? "ĄĆĘŁŃÓŚŹŻ" : lang === "no" ? "ÆØÅ" : "")
+                .split("")
+                .map((letter) => (
+                  <button
+                    key={letter}
+                    disabled={!ready}
+                    aria-label={letter}
+                    onClick={() => {
+                      if (focusedCell && selected.includes(focusedCell)) {
+                        enter({ [focusedCell]: letter });
+                        const next = selected[selected.indexOf(focusedCell) + 1];
+                        if (next) refs.current[next]?.focus();
+                      } else
+                        setDraft((value) =>
+                          normalizeAnswer(value + letter).slice(0, word.answer.length),
+                        );
+                    }}
+                  >
+                    {letter}
+                  </button>
+                ))}
+            </div>
           )}
           {!solved && (
             <div className="crossword-tools">
