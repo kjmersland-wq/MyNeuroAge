@@ -1,0 +1,720 @@
+MYNEUROAGE – PRODUKT, KONKURRENTER OG INNTEKTSPOTENSIAL
+Rapport til Kjell Mersland
+Dato: 1. januar 2027
+Format: Norsk TXT-fil til lesing i GitHub.
+
+Denne rapporten ligger i prosjektets rotmappe. Den er ikke lagt inn som en
+side i appen eller som en offentlig nedlastingsfil. Dersom GitHub-repositoriet
+selv er offentlig, er også denne filen offentlig der.
+
+Leserveiledning:
+- «Bygget» betyr at funksjonen finnes i prosjektets nåværende kode.
+- «Kontrollert» betyr at en konkret kontroll ble utført i denne gjennomgangen.
+- «Planlagt» og «anbefaling» er ikke ferdige funksjoner.
+- Økonomiske scenarioer er regneeksempler, ikke inntektsprognoser.
+- Konkurrentinformasjon bygger på offentlig tilgjengelige kilder, ikke en
+  fullstendig praktisk test av konkurrentenes abonnementer.
+
+
+1. KORT KONKLUSJON
+==================
+
+MyNeuroAge er en fungerende, installérbar nettapp for et rolig daglig ritual:
+visuell oppmerksomhetstrening, kryssord, gode hverdagsvaner og personlig
+fremgang. Den kombinerer et særpreget gyllent livstre med tre språk og lagring
+av fremgang på brukerens egen enhet, uten innlogging eller en appdatabase.
+Den riktige tekniske betegnelsen er PWA, ikke WPA.
+
+Min vurdering: Dette er et lovende grunnlag for en liten, spesialisert
+velværevirksomhet. Det er ikke grunnlag for å kalle appen verdens beste,
+medisinsk dokumentert eller en sikker inntektskilde. De største aktørene har
+bredere øvelsesutvalg, etablert distribusjon og langt mer forskningsarbeid.
+
+Din mulighet er å være tydeligere og enklere for en bestemt målgruppe:
+«Et rolig daglig ritual for voksne som vil holde seg mentalt aktive – uten
+innlogging, prestasjonspress eller deling av personlig treningshistorikk.»
+Dette er en anbefalt posisjonering, ikke en dokumentert helseeffekt.
+
+Det kan være penger i dette, men tre ting må på plass først:
+1) Noen i målgruppen må faktisk ønske å bruke appen igjen og igjen.
+2) Det må finnes en tydelig merverdi de vil betale for.
+3) Betaling, tilgang og forbrukeroppfølging må fungere i praksis.
+
+I dag er medlemskapssiden en presentasjon med priser. Den tar ikke betaling.
+Det er derfor ingen ferdig abonnementsvirksomhet inne i denne appen ennå.
+
+
+2. HVEM APPEN ER LAGET FOR
+=========================
+
+Den avtalte målgruppen er voksne fra omtrent 50 år og oppover, særlig
+60–80-åringer. Appen er laget for personer som ønsker en enkel, vennlig
+hverdag med litt mental aktivitet og støtte til gode vaner.
+
+Det betyr ikke at alle i denne aldersgruppen har samme behov. Syn, motorikk,
+lesevaner og digital erfaring varierer mye. Store knapper og rolig språk er
+et godt utgangspunkt, men de erstatter ikke testing med ekte mennesker.
+
+En mulig kjøper kan være brukeren selv. En annen kan være et voksent barn
+som vil gi noe hyggelig til en forelder. Gavekjøp er en mulig videreutvikling,
+ikke en funksjon som allerede er implementert.
+
+Appen skal ikke presenteres som behandling, diagnose, demensforebygging med
+garanti eller en måte å beregne brukerens virkelige «hjernealder» på. Det
+finnes ingen validert biologisk eller klinisk hjernealderberegning i koden.
+
+
+3. DET SOM ER BYGGET
+===================
+
+A. Forside og daglig ritual
+-------------------------
+En lokalisert forside viser hilsen, dato, dagens visuelle treningsøkt,
+livstreet og status for fire søyler:
+- Hjerneaktivitet.
+- Bevegelse.
+- Sosial kontakt.
+- Kosthold og sanser.
+
+De tre siste kan krysses av og angres. Hjerneaktiviteten blir markert ved
+fullført visuell økt. Forsiden har også invitasjon til kryssord, ukesoversikt
+og små tips. Tipset velges etter dato; det er ikke en personlig AI-anbefaling.
+
+B. Visuell oppmerksomhetstrening
+-------------------------------
+Øvelsen viser et kjøretøy i midten og et tegn i en av åtte posisjoner rundt.
+Brukeren svarer etterpå på både kjøretøyet og tegnets plassering.
+
+Det som faktisk finnes:
+- Introduksjon med forklaring av fremgangsmåten.
+- Frivillig prøverunde med 1 500 ms visningstid.
+- 12 runder i en ordinær økt.
+- Fikseringsfase på 400 ms før bildet.
+- Første ordinære visning begynner på 450 ms.
+- Når begge svar er riktige: neste visning blir 40 ms kortere.
+- Ved feil: neste visning blir 50 ms lengre.
+- Nedre grense 80 ms og øvre grense 700 ms.
+- Senere økter starter ved det sist tilpassede nivået pluss 80 ms oppvarming,
+  begrenset oppad til 700 ms.
+- Visuell maske i 250 ms etter bildet.
+- To kjøretøy vises seks ganger hver i den planlagte økten.
+- Alle åtte posisjoner er med minst én gang i den planlagte økten.
+- Forstyrrende prikker brukes ved visningstider under 200 ms.
+- Svarene har ingen nedtelling.
+- Tilbakemelding viser riktig svar og hva som ble riktig eller galt.
+- Pause og avslutning er tilgjengelig; skjult fane setter øvelsen på pause.
+- Resultater og eventuelle nye utmerkelser vises etter økten.
+
+Visningstiden styres gjennom skjermens tegningsrammer. Den er ikke en
+laboratoriekalibrert måling: oppdateringsfrekvens, nettleser og maskinvare
+setter begrensninger. «80 ms» bør ikke behandles som en klinisk måleverdi.
+
+Det er én registrert visuell økt per dag i dagens modell. Forsiden låser
+starten når dagens hjerneøkt er gjort, og lagringen avviser en ekstra økt på
+samme dato. Ubegrensede økter for betalende brukere er ikke bygget.
+
+C. Kryssord på tre språk
+-----------------------
+Det finnes 18 kryssord på hvert språk, totalt 54:
+- 9 håndlagde kryssord per språk.
+- 9 ekstra ordmikser per språk, produsert av Python-generatoren.
+- 6 oppgaver per vanskelighetsnivå og språk.
+
+Språkene har egne ord og ledetråder: norsk, engelsk og polsk. Det er altså
+ikke norske oppgaver skjult bak oversatte knapper.
+
+Det finnes tre fritt valgbare nivåer. Etter tre fullførte oppgaver på et nivå
+foreslår appen neste nivå. Brukeren blir ikke tvunget videre. Kryssordene har
+hint, bokstavhjelp, feilmarkering, tastaturnavigasjon, støtte for relevante
+spesialbokstaver, lokal lagring og en feiring ved løsning. En ny, forskjellig
+fullført oppgave gir et hjerneblad på livstreet.
+
+Dette er små kryssord, ikke en stor avis-kryssordtjeneste. En endelig samling
+på 18 oppgaver per språk kan bli brukt opp av aktive brukere. Et løpende
+innholdsprogram er viktig dersom kryssord skal være en betalingsgrunn.
+
+D. Livstre, fremgang og utmerkelser
+---------------------------------
+Hver fullført vane gir et blad. En dag med alle fire søylene gir en blomst.
+Livstreet er appens sterkeste visuelle kjennetegn og gjør innsats synlig uten
+en rangering mellom brukere.
+
+Fremgangssiden viser:
+- Antall registrerte økter.
+- Beste korte visningstid med riktig svar.
+- Gjennomsnittlig treffprosent på tvers av økter.
+- Ukesoversikt over vaner.
+- Kurve for gjennomsnittlig visningstid i de siste 14 øktene.
+- De siste 10 øktene i historikken.
+- Fem mulige utmerkelser.
+
+Utmerkelsene gjelder første økt, tre sammenhengende treningsdager, alle fire
+søyler på en dag, riktig svar ved under 200 ms, og trening både lørdag og
+søndag. Dette er appresultater og mestringsmarkører, ikke helsevurderinger.
+
+E. Metoden og forklaringer bak vanene
+-----------------------------------
+Metodesiden forklarer delt oppmerksomhet, tilpasning og masken etter bildet.
+Den viser både forskning og begrensningene ved å overføre den til appen.
+
+Bevegelse, sosial kontakt og kosthold/sanser har egne undersider på alle tre
+språk. Hver gir begrunnelser, praktiske tips, kilder og et tydelig forbehold.
+Lenkene er separate fra knappene som markerer en vane som gjort.
+
+F. Språk, utseende og enkel bruk
+-------------------------------
+Det finnes engelsk, norsk og polsk, med 11 sidetyper per språk, totalt 33
+lokaliserte sideadresser. Språkbytte beholder den aktuelle sidetypen.
+
+Uttrykket er varmt og skandinavisk: smaragdgrønt, alabaster, messing/gull,
+serifoverskrifter og lettlest brødtekst. Treningen bruker en egen,
+skjermdekkende grønn flate. Lyd er valgfri og lagres som innstilling.
+
+Designet tar hensyn til mobil og større skjermer. Dette betyr ikke at det
+er dokumentert universelt utformet eller fullstendig WCAG-kontrollert.
+
+G. Installering og bruk uten nett
+-------------------------------
+Appen er satt opp som en installérbar PWA, med ikoner og egne manifestfiler
+for språkene. En installert app skal åpne i det valgte språket.
+
+Koden lager mellomlagring av appressurser og forsøker å lagre sidene i valgt
+språk etter åpning på nett. Registrering av offline-funksjonen er sperret i
+utvikling og redigeringspreview for å unngå gamle versjoner der.
+
+Offline-funksjonen er konfigurert. Tidligere prosjektarbeid har registrert
+kontroll av produksjonsversjonen, men den publiserte appens offline-atferd på
+en ekte telefon ble ikke testet på nytt i denne rapportgjennomgangen.
+Kontaktmeldinger og åpning av eksterne delingstjenester krever nett.
+
+H. Deling og merkevare
+---------------------
+På vanlige innholdssider finnes «Del litt glede» med logoer og lenker til
+WhatsApp, Facebook, Telegram, X og LinkedIn, samt e-post, kopiering og
+telefonens delingsmeny der nettleseren støtter det.
+
+Instagram/Stories-knappen åpner bilder som brukeren kan lagre og bruke
+manuelt. Den publiserer ikke automatisk til Instagram.
+
+Det er laget ni delingsbilder: ett på hvert språk i hvert av disse formatene:
+- 1 200 x 630 piksler for bred lenkeforhåndsvisning.
+- 1 080 x 1 080 piksler for kvadratisk innlegg.
+- 1 080 x 1 920 piksler for Story-format.
+
+Sidene har språktilpassede delingstitler, beskrivelser og bildeinformasjon,
+samt favicon og appikoner. Deling bruker offentlige sider og generiske
+invitasjoner, ikke brukerens fremgang. Plattformene bestemmer den endelige
+forhåndsvisningen; faktisk publisering til sosiale kontoer er ikke verifisert
+som del av denne rapporten.
+
+I. Kontakt, personvern og vilkår
+------------------------------
+Kontaktskjema, personvern og vilkår finnes på alle tre språk. Du er oppført
+som utvikler og ansvarlig for MyNeuroAge, som privatperson i Polen, med din
+godkjente postadresse og support@myneuroage.com som offentlig e-post.
+
+Skjemaet validerer navn, e-post og melding. Det har et skjult felt mot enkle
+automatiske innsendinger. Den planlagte leveringen går via Brevo til din
+faste mottaker, uten å lagre kontaktmeldinger i en appdatabase. Besøkende kan
+ikke velge hvem meldingen sendes til. Ved feil beholdes teksten, og appen
+viser ikke falsk bekreftelse på at meldingen er sendt.
+
+Viktig nå: Ingen tilgjengelig Brevo-tilkobling ble funnet i denne
+rapportgjennomgangen. Ekte e-postsending er derfor fortsatt et åpent punkt,
+ikke en funksjon rapporten kan erklære ferdig verifisert.
+
+J. Medlemskap
+-------------
+Prisene er like på alle språk:
+- 2,90 euro per måned.
+- 29 euro per år.
+
+Tolv månedsbetalinger koster 34,80 euro. Årspris gir 5,80 euro lavere pris,
+altså to måneder gratis sammenlignet med tolv månedsbetalinger. Besparelsen
+er omtrent 16,7 %. Det tilsvarer omtrent 2,42 euro per måned ved årskjøp,
+men kunden betaler i så fall 29 euro samlet for året.
+
+Betalingsdialogen sier at medlemskapet ikke kan kjøpes og at ingen betaling
+tas. Nye varianter og par/familiedeling er planlagt. Det finnes ikke ferdig
+abonnementshåndtering, kvitteringer, fornyelse, oppsigelse, refusjon eller
+kontroll av betalt tilgang i denne appen.
+
+
+4. TEKNISK STRUKTUR OG PYTHON
+============================
+
+Nettappen bruker TanStack Start, React, TypeScript og Tailwind v4.
+Personlig tilstand lagres i nettleserens localStorage og valideres ved
+innlasting. Det er ingen innlogging eller database for personlig fremgang.
+Serverfunksjonen i kontaktflyten er begrenset til å levere e-post.
+
+Dette er ikke en Python-app som kjører på brukerens telefon. Python brukes
+som et verktøy under utvikling:
+- python/vocabulary.json inneholder ordgrunnlaget.
+- python/generate_crosswords.py lager nye ordmikser med faste regler.
+- src/data/word-mixes.json inneholder resultatene nettappen leser.
+- --check kontrollerer at resultatfilen svarer til generatoren.
+
+Generatoren undersøker mulige kryssinger, krever avstand mellom loddrette
+ord, unngår nært beslektede ord som røper hverandre og prioriterer variasjon.
+Samme ordgrunnlag gir samme resultat. Den bruker ikke AI, nett eller en
+skjult database. Variasjonen er likevel begrenset av ordgrunnlaget.
+
+Treningsalgoritmen kjører i TypeScript i nettleseren. Den har faste regler,
+men rekkefølgen på kjøretøy og posisjoner blandes med tilfeldig utvalg. Det
+er derfor feil å si at absolutt alt i appen er deterministisk Python.
+
+Fordelen er lite sentral behandling og ingen løpende AI-modellkostnad for
+hver treningsøkt. Det betyr ikke gratis drift: hosting, e-post, domene,
+vedlikehold, innhold og kundehjelp må fremdeles dekkes.
+
+
+5. PERSONVERN – STYRKE OG BEGRENSNING
+===================================
+
+Du har valgt en sterk produktregel: Den personlige treningshistorikken skal
+forbli hos brukeren. Det kan gi tillit og gjøre starten enkel.
+
+Men formuleringen «ingenting forlater enheten» ville være uriktig. Appen
+har kontaktmeldinger, hosting og Lovables besøksstatistikk. Tilgjengelige
+innstillinger viste besøksstatistikk og klikkregistrering på. Dette er noe
+annet enn en skjult database med brukernes treningshistorikk.
+
+Lovables besøksstatistikk bruker ingen cookies, lagrer ingenting på
+besøkendes enhet, beholder ikke IP-adresser og identifiserer ikke personer.
+Den kan derfor heller ikke fortelle deg om samme person kom tilbake neste
+uke. Kontaktmeldinger er derimot personopplysninger når brukeren sender
+navn, e-post og melding. De må håndteres ansvarlig.
+
+Lokal lagring har praktiske ulemper:
+- Historikken synkroniseres ikke mellom telefon og PC.
+- Sletting av nettstedsdata kan slette fremgangen.
+- Ny telefon gir ikke automatisk den gamle historikken.
+- En annen nettadresse kan bety et annet lokalt lagringsområde.
+- Ingen ferdig funksjon for eksport/import av sikkerhetskopi ble funnet.
+
+Dersom du senere tar i bruk myneuroage.com, bør overgangen planlegges slik
+at brukeren ikke blir overrasket over manglende historikk på det nye domenet.
+En lokal eksport/import er en mulig forbedring, ikke noe som er bygget nå.
+
+Forretningsmessig skaper dette en avveining: Du har lite egen innsikt i
+langsiktig bruk. Ikke løs den med skjult sporing eller en database brukeren
+ikke ønsker. Frivillige pilottilbakemeldinger kan brukes til å lære, uten å
+sende personlige treningsresultater fra appen.
+
+
+6. FORSKNING OG METODISK TROVERDIGHET
+====================================
+
+Appen er inspirert av delt oppmerksomhet og tilpasset visuell
+bearbeidingstrening. Det er en mer konkret metode enn en uspesifisert
+påstand om «hjernetrim». Men den må ikke likestilles med et klinisk program.
+
+ACTIVE-oppfølgingen fra 2026 beskriver en gruppe med hurtighetstrening og
+oppfriskningsøkter som hadde lavere risiko for registrert demensdiagnose
+(hasardratio 0,75). Gruppen uten oppfriskning hadde ikke samme funn [1].
+En senere reanalyse utfordrer hvor statistisk sikre og særskilte
+konklusjonene er etter korreksjon for flere sammenligninger [2].
+
+Dette er ikke en studie av MyNeuroAge. Oppgavene, treningsmengden,
+instruksjonene, deltakerutvalget og målingene er ikke dokumentert like.
+Appens metodeside sier selv at ACTIVE-øktene varte 60–75 minutter, mens
+MyNeuroAge beskriver et ritual på omtrent fire minutter. Den faktiske
+brukstiden avhenger også av hvor lenge brukeren bruker på svarene.
+
+Ikke bruk «25 % mindre demens» som produktløfte. Ikke presenter bedre
+resultat i spillet som bevist bedre funksjon i hverdagen. Ikke bruk en
+ansvarsfraskrivelse nederst til å dekke over sterke løfter øverst.
+
+Lancet-kommisjonen er relevant for sammenhengen mellom flere påvirkbare
+risikofaktorer, men dokumenterer ikke at akkurat din kombinasjon av fire
+avkryssinger forebygger sykdom [3].
+
+Et troverdig neste metodisk steg er å teste forståelighet og regelmessig
+bruk, og få en fagperson til å gjennomgå øvelsen og påstandene. En virkelig
+påstand om helseeffekt vil kreve en helt annen dokumentasjon. Det er ikke
+nødvendig for å tilby et ærlig velværeprodukt med glede og hverdagsaktivitet.
+
+
+7. KONKURRENTENE – HVA DU ER OPP MOT
+===================================
+
+BrainHQ / Posit Science
+----------------------
+Dette er den nærmeste metodiske konkurrenten blant aktørene undersøkt her.
+BrainHQ beskriver tilpassede øvelser innen blant annet oppmerksomhet,
+hurtighet og hukommelse. De publiserer en omfattende oversikt over studier
+som har brukt øvelser eller vurderinger fra systemet [4].
+
+Deres egen støtteside oppgir 14 USD per måned og 96 USD per år for et
+personlig abonnement, avlest i denne gjennomgangen [5]. Dette er deres
+oppgitte dollarpriser, ikke en bekreftet sluttpris i euro for Norge/Polen.
+Valuta, land, skatt og eventuelle tilbud gjør direkte sammenligning usikker.
+
+Hva de har foran deg: forskningshistorikk, øvelsesbredde og etablerte
+abonnementsrutiner. Hva MyNeuroAge kan prøve å vinne på: lavere økonomisk
+terskel, mindre valgoverflod, norsk/polsk innhold og et rolig lokalt ritual.
+Det siste er en mulighet, ikke dokumentert at brukerne foretrekker deg.
+
+Lumosity
+--------
+Lumositys offentlige appbeskrivelse fremhever over 40 tilpassede spill,
+daglige økter, sammenligning og innsikt i resultatene [6]. Deres støtteside
+oppgir flere individuelle og familieplaner, men sier at pris avhenger av
+plan og varighet. Ingen entydig aktuell europris ble verifisert her [7].
+
+Hva de har foran deg: mengde innhold, gjenkjennelig merkevare og flere
+måter å trene på. Hva du kan differensiere på: mindre kompleksitet, mindre
+sammenligningspress og en tydelig voksen velværeopplevelse.
+
+En viktig historisk lærdom er at FTC i 2016 gikk til sak om villedende
+påstander i markedsføringen av Lumositys hjernetrening [8]. Det er ikke en
+påstand om at deres nåværende markedsføring er ulovlig. Lærdommen for deg
+er at kommersiell troverdighet krever forsiktighet med medisinske løfter.
+
+Peak
+----
+Peaks egne sider beskriver et bredt spillutvalg og en personlig trener.
+Pro-tilbudet inkluderer blant annet seks spill i en daglig økt, ubegrenset
+omspilling, flere spill og mer detaljert statistikk [9]. Gavesiden som ble
+lest oppga 34,99 USD for 12 måneder som engangsbetaling [10]. Dette er et
+oppgitt gavetilbud, ikke en verifisert europris for vanlig abonnement.
+
+Hva de har foran deg: variasjon og et allerede definert premiumprodukt.
+Hva du kan differensiere på: roligere rytme, livstreet, lokale språk og
+kombinasjonen med enkle hverdagsvaner.
+
+Gratis alternativer
+-------------------
+Du konkurrerer også med avisens kryssord, gratis puslespill, en tur, en
+telefonsamtale og vanlige huskelister. Dette er en produktvurdering, ikke
+markedsandelsdata. Mange vil ikke betale bare fordi noe kalles hjernetrim.
+
+Brukeren må oppleve noe mer: et ritual som er lett å holde, gode oppgaver,
+fint uttrykk og en følelse av å bli møtt med respekt. Lav pris alene er ikke
+en beskyttelse mot gratis alternativer.
+
+Samlet konkurransevurdering
+---------------------------
+Du er ikke foran disse aktørene i vitenskapelig dokumentasjon eller
+øvelsesbredde. Din mulige styrke er kombinasjonen av:
+- Enkel start uten konto.
+- Et særpreget, voksent uttrykk.
+- Norsk og polsk i tillegg til engelsk.
+- Personlig fremgang på enheten.
+- Én tydelig daglig økt og frivillig ordglede.
+- Vaner som peker ut mot det virkelige livet.
+
+En slik kombinasjon er en posisjon, ikke en unik patentert oppfinnelse.
+Utseende og enkle tilpasningsregler kan kopieres. Din langsiktige styrke må
+bli godt innhold, tillit, brukererfaring og en måte å nå målgruppen på.
+Ingen patent-, varemerke- eller full konkurransekartlegging er utført her.
+
+
+8. MARKEDSPOTENSIALET – OG HVA VI IKKE VET
+=========================================
+
+Det finnes et etablert marked for betalt hjernetrening: konkurrentenes
+abonnementer er konkret dokumentasjon på at slike tilbud selges. Det er
+ikke bevis på hvor mange som vil kjøpe akkurat din app eller hvor
+lønnsomme konkurrentene er.
+
+Den mest realistiske starten er en avgrenset norsk eller polsk målgruppe,
+ikke et forsøk på å slå alle globalt. Tre språk åpner flere muligheter,
+men krever også kvalitetssikring og kundehjelp på tre språk.
+
+Som bakgrunn beskriver WHO en stor global helseutfordring med demens [11].
+Det er ikke et tall på betalende kunder for en velværeapp. Personer med
+demens må heller ikke automatisk regnes som målgruppen din.
+
+Dagens eget datagrunnlag er svært lite. For tidsrommet
+25. desember 2026 kl. 10:55:12 UTC til 1. januar 2027 kl. 10:55:12 UTC
+returnerte besøksmålingen 2 besøk og 4 sidevisninger. Ingen av disse
+sidevisningene var merket som bot; det beviser ikke at de var potensielle
+kunder. Besøkene kan inkludere eierens egne kontroller.
+
+Det er for lite til å si noe om etterspørsel, konvertering, hva folk liker
+eller hvor de faller fra. Besøk er heller ikke unike personer. Den lokale
+historikken gir ikke deg et sentralt tall på fullførte treningsøkter per uke.
+
+Prosjektets mål er at eldre holder hodet skarpt etter hvert som de blir
+eldre, med fullførte treningsøkter per uke som måltall. Målet er en
+ambisjon. Måltallet er ikke dokumentert tilgjengelig som et samlet
+operatørtall i dagens løsning, og økter er ikke bevis på helseeffekt.
+
+
+9. ER DET PENGER FOR DEG I DETTE?
+================================
+
+Ja, det er en mulig inntektsmodell. Nei, det er ikke dokumentert fortjeneste.
+Appens medlemskap tar ikke betaling nå. Jeg har ikke kontrollert en ekstern
+regnskapskonto eller betalingstjeneste og kan derfor ikke si at du har hatt
+null inntekt fra andre kilder.
+
+Her er rene bruttoeksempler med prisene du har valgt:
+
+Betalende       Alle på 29 euro/år       Alle på 2,90 euro/mnd
+kunder          Brutto per år           Brutto mnd / 12 mnd
+----------------------------------------------------------------
+100             2 900 euro              290 / 3 480 euro
+500            14 500 euro            1 450 / 17 400 euro
+1 000          29 000 euro            2 900 / 34 800 euro
+5 000         145 000 euro           14 500 / 174 000 euro
+10 000        290 000 euro           29 000 / 348 000 euro
+
+Forutsetninger: Alle er betalende, samme pris hele året, ingen oppsigelser,
+ingen mislykkede betalinger, ingen refusjoner og ingen rabatter utover
+årsplanen. Månedsalternativet forutsetter at kunden betaler i alle 12 måneder.
+Det gjør tabellen til en illustrasjon, ikke en prognose.
+
+Årsinntekten delt på 12 er et månedlig gjennomsnitt, ikke nødvendigvis
+penger som kommer inn hver måned. Ved 1 000 årskunder er det omtrent
+2 416,67 euro i gjennomsnittlig brutto per måned, ikke 2 900 euro.
+
+Fra brutto må du dekke blant annet:
+- Eventuell merverdiavgift og annen skatt etter gjeldende regler.
+- Betalingskostnader og refusjoner.
+- Hosting, domene og e-post.
+- Markedsføring og eventuell partnerprovisjon.
+- Oppgaver, oversettelser, vedlikehold og kundehjelp.
+- Din egen tid.
+
+Vi har ikke hentet dine faktiske kostnader eller betalingsleverandørens
+tilbud. Ingen av kostnadstallene nedenfor er en leverandørpris.
+
+Et tydelig hypotetisk eksempel
+-----------------------------
+For å vise forskjellen på omsetning og fortjeneste antar vi:
+- 1 000 årskunder x 29 euro = 29 000 euro innbetalt.
+- For regnestykket alene antas at prisen inkluderer 23 % merverdiavgift.
+  Dette er ikke en konklusjon om riktig avgift for dine kunder.
+- Betalingsgebyr antas til 3 % av brutto + 0,30 euro per årsbetaling.
+- Faste driftskostnader antas til 100 euro per måned.
+- Årets arbeid med å skaffe kundene antas å koste 5 000 euro.
+
+Regnestykke:
+29 000 / 1,23                        = 23 577,24 euro uten antatt avgift
+(29 000 x 0,03) + (1 000 x 0,30)     =  1 170,00 euro i antatte gebyrer
+100 x 12                             =  1 200,00 euro i antatt fast drift
+Antatt kundeverving                  =  5 000,00 euro
+Resterende                          = 16 207,24 euro per år
+
+Det er omtrent 1 350,60 euro per måned før inntektsskatt, lønn for ditt
+arbeid, innholdsproduksjon, refusjoner og andre kostnader som ikke er med.
+Det er ikke din forventede inntekt. Eksemplet viser bare mekanikken.
+
+Hva lav pris betyr for markedsføring
+-----------------------------------
+Med de samme antakelsene gir én årskunde omtrent 22,41 euro etter den
+antatte avgiften og betalingsgebyret, men før øvrige kostnader. Dersom det
+koster 10 euro å skaffe kunden, er omtrent 45 % av dette beløpet allerede
+brukt. Dersom det koster 25 euro og kunden bare betaler ett år, er
+regnestykket negativt før annen drift.
+
+Med 2,90 euro månedspris gir samme antatte avgift og gebyrstruktur omtrent
+1,97 euro per betaling før øvrige kostnader. Ved fem betalende måneder er
+det bare omtrent 9,85 euro. Små månedsbeløp er sårbare for faste gebyrer og
+rask oppsigelse.
+
+Årsplanen kan derfor være god for forutsigbarhet og færre betalinger. Det
+betyr ikke at alle bør presses til å kjøpe et år. Tilbudet må være tydelig
+og rettferdig, med korrekt informasjon før kjøpet.
+
+Den mest lovende tidlige økonomien er antakelig lavkostdistribusjon gjennom
+anbefalinger og noen få relevante samarbeid, ikke store annonsekjøp før du
+vet om folk blir og betaler. Dette er en anbefaling, ikke et målt resultat.
+
+
+10. HVA ET BETALT PRODUKT BØR INNEHOLDE
+======================================
+
+Ikke selg medlemskap bare fordi et gullkort finnes på siden. Brukeren må
+forstå hva betalingen faktisk gir fra første dag.
+
+Forslag, ikke funksjoner som er bygget:
+- Regelmessig nytt kryssordinnhold på hvert språk.
+- Flere skånsomme øvelsesvarianter med tydelig forklaring.
+- Mulighet for ekstra økter uten å fremstille mer trening som garantert
+  bedre helse.
+- Eventuell gaveordning når betaling og tilgang er ordentlig løst.
+
+Ikke lov kommende familiebruk som om den allerede virker. At en bruker
+kan dele en offentlig lenke, er ikke et familieabonnement.
+
+Betalt tilgang er den viktigste arkitektoniske avveiningen. Dagens løsning
+har ikke konto, database eller sentral medlemsstatus. Et flagg i localStorage
+som sier «betalt», er ikke sikker kontroll av kjøp. Det kan manipuleres,
+slettes og følger ikke automatisk med til en annen enhet.
+
+En fremtidig betalingsmodell må avtales eksplisitt med deg. En ekstern
+betalingstjeneste vil behandle betalingsopplysninger, og eventuell kontroll
+av tilgang må designes uten å bryte kravet om lokal treningshistorikk.
+En engangsbetalt versjon eller frivillig støtte kan være alternativer, men
+ingen av dem er konfigurert, og de løser ikke nødvendigvis gjenoppretting
+av tilgang. Rapporten har ikke satt opp betaling, konto eller database.
+
+
+11. MINE TRE VIKTIGSTE ANBEFALINGER
+==================================
+
+1) Test det daglige ritualet med en liten, reell målgruppe først.
+   Forslag: 15–25 voksne, inkludert personer med ulik digital erfaring,
+   i omtrent fire uker. Dette er foreslått pilotstørrelse, ikke en
+   statistisk beregnet klinisk studie. Be frivillig om tilbakemelding på
+   forståelse, glede, gjenbruk og hva de savner. Se om de kan starte uten
+   hjelp, og om de ønsker å fortsette. Ikke samle helseopplysninger.
+   Du finner deltakerne; prosjektet kan forbedres etter konkrete funn.
+
+2) Gjør tilbud og kontakt troverdige før noen blir betalende.
+   Avklar den konkrete premiumfordelen, få nødvendig juridisk og
+   skattemessig gjennomgang i Polen, og fullfør Brevo-tilkoblingen når du
+   ønsker det. Kontroller én ekte melding helt frem til din innboks.
+   Betaling og tilgang må først bygges og verifiseres som en egen oppgave.
+
+3) Finn én liten distribusjonsvei du kan gjenta.
+   Etter at ritualet er forståelig: test et samarbeid med én relevant
+   seniorgruppe eller forening, med tillatelse fra dem. Mål om tilbudet
+   fører til reell interesse og senere kjøp, ikke bare likes. Ingen slike
+   samarbeid er inngått, og ingen annonser er startet i denne gjennomgangen.
+
+En eventuell pilot bør undersøke bruksglede og brukbarhet, ikke gi
+medisinske effektløfter. For langsiktig gjenbruk kan du få frivillige
+svar direkte fra deltakerne; besøksstatistikken identifiserer ikke
+returnerende personer. Ikke innfør skjult måling for å fylle dette hullet.
+
+
+12. RISIKOENE SOM KAN STOPPE INNTEKTEN
+=====================================
+
+- Et begrenset innholdsutvalg gjør at betalende brukere går lei.
+- Utydelig forskjell mellom gratis og betalt gir få kjøp.
+- Ingen ferdig løsning for betalt tilgang kan gjøre abonnement upålitelig.
+- Manglende lokal sikkerhetskopi kan gi skuffelse ved ny telefon eller
+  sletting av nettstedsdata.
+- For sterke helsepåstander kan ødelegge tillit og gi regulatoriske problemer.
+- Liten månedspris tåler dårlig dyr kundeverving og mye individuell støtte.
+- Tre språk gir tre innholds- og støtteforpliktelser.
+- PWA-installering kan være uvant for deler av målgruppen.
+- Vennlig design uten ekte brukertesting kan fremdeles være vanskelig å bruke.
+- Et énmannsprodukt er avhengig av din kapasitet til drift og vedlikehold.
+
+Juridiske sider er laget, men en tekst alene er ingen GDPR-sertifisering
+eller garanti for lovlig abonnementsvirksomhet. Avklar faktisk praksis,
+avtaler med leverandører, lagring av kontaktmeldinger, forbrukerrettigheter,
+merverdiavgift og eventuell registreringsplikt før salg. Regler varierer med
+land og kunde; en relevant polsk fagperson må vurdere din situasjon.
+
+
+13. HVA SOM BLE KONTROLLERT FOR DENNE RAPPORTEN
+==============================================
+
+Gjennomgangen omfattet prosjektets kode, språkfiler, produktminner,
+arbeidsliste, publiseringsstatus, tilgjengelig Brevo-status og offentlige
+konkurrent- og forskningskilder.
+
+Konkret kontroll i denne gjennomgangen:
+- Forsiden og første treningsintroduksjon åpnet i nettleseren.
+- Norsk medlemskapsside viste 2,90 euro og 29 euro.
+- Medlemskapsknappen åpnet beskjeden om at kjøp ikke er tilgjengelig.
+- Fremgangssiden åpnet med tom, lokal historikk i en ny nettleserprofil.
+- Alle 44 automatiske tester i prosjektet besto.
+- Python-generatorens --check rapporterte at resultatfilen var oppdatert.
+- Resultatfilen inneholdt 27 Python-genererte oppgaver, 9 på hvert språk.
+- Besøksgrunnlaget ble lest for siste syv dager.
+
+Dette ble ikke fullstendig kontrollert på nytt:
+- Hele treningsøkten, alle kryssord og alle mobilflyter i én ny ende-til-ende-test.
+- Offline-gjenåpning på en ekte telefon av nåværende publiserte versjon.
+- Faktiske innlegg og endelig forhåndsvisning hos alle sosiale plattformer.
+- Ekte levering av kontaktmeldinger.
+- Klinisk effekt, full tilgjengelighetsrevisjon eller juridisk godkjenning.
+- Faktiske inntekter, kostnadsregnskap, kundelojalitet eller betalingsvilje.
+- Konkurrentenes interne tall eller en full praktisk test av deres produkter.
+
+Rapporten tilfører ingen ny brukerfunksjon og endrer ikke treningsreglene.
+
+
+14. SAMLET VURDERING TIL DEG
+===========================
+
+Du har nå mer enn en idé: en sammenhengende app med faktisk trening,
+kryssord, lokalt lagret fremgang, flere språk, et godt visuelt kjennetegn,
+deling og informasjon om deg som driver tjenesten.
+
+Det er et godt utgangspunkt for et ærlig nisjeprodukt, særlig hvis den
+rolige brukeropplevelsen treffer voksne som synes store spillapper blir
+for masete. Den vurderingen må testes med målgruppen; den er ikke bevist.
+
+Den kommersielle hovedutfordringen er ikke å legge til enda mer pynt. Det
+er å få folk til å ønske ritualet, gi dem en reell grunn til å betale og
+levere det du lover over tid. Ved 29 euro per år kan noen hundre kunder gi
+et tilskudd, mens flere tusen kan gi en vesentlig virksomhet. Antallet og
+fortjenesten er ukjent, og omsetning er ikke lønn.
+
+Mitt ærlige svar: Ja, det finnes et inntektspotensial. Nei, du bør ikke
+planlegge privatøkonomien som om pengene allerede er sikret. Første bevis
+bør være fornøyde, tilbakevendende pilotbrukere og deretter ekte betalende
+kunder, ikke en påstand om å være verdens beste eller forebygge demens.
+
+
+15. KILDER OG HVORDAN DE SKAL LESES
+===================================
+
+Offentlige kilder ble lest 1. januar 2027. Konkurrentprisene er avleste
+opplysninger, kan endres og er ikke valutaomregnet. Leverandørenes egne
+påstander er ikke uavhengige vurderinger fra denne rapporten.
+
+[1] Coe mfl., ACTIVE-oppfølging, 2026:
+Impact of cognitive training on claims-based diagnosed dementia over 20 years.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12884427/
+
+[2] Dickens, reanalyse av ACTIVE, 2026:
+Reanalyzing the impact of cognitive training over 20 years in the ACTIVE study.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13284741/
+
+[3] Lancet-kommisjonen, 2024:
+Dementia prevention, intervention, and care.
+https://doi.org/10.1016/s0140-6736(24)01296-0
+Appens kilde til samme kommisjonsrapport:
+https://discovery.ucl.ac.uk/id/eprint/10196488/1/Livingston_Lancet%20Commission%20accepted%20version.pdf
+Denne rapportgjennomgangen kontrollerte appens henvisning, ikke alle
+anbefalinger i hele kommisjonsrapporten på nytt.
+
+[4] BrainHQ: oversikt over publiserte studier.
+https://www.brainhq.com/world-class-science/information-researchers/
+
+[5] BrainHQ: abonnementstyper og oppgitte priser.
+https://support.brainhq.com/hc/en-us/articles/115002061823-Which-subscription-plan-is-right-for-me
+
+[6] Lumosity: offentlig appbeskrivelse.
+https://apps.apple.com/us/app/lumosity-brain-training-games/id577232024
+
+[7] Lumosity: abonnementstyper og prisinformasjon.
+https://help.lumosity.com/hc/en-us/articles/31155289787927-What-are-the-types-of-Lumosity-subscriptions-available
+https://help.lumosity.com/hc/en-us/articles/31154645494167-What-is-the-cost-of-a-Lumosity-subscription
+
+[8] FTC: klagen i Lumosity-saken, 2016.
+https://search.ftc.gov/system/files/documents/cases/160105lumoslabscmpt.pdf
+Beskrivelse av en historisk håndhevingssak, ikke vurdering av dagens produkt.
+
+[9] Peak: offisiell nettside og innhold i Peak Pro.
+https://www.peak.net/
+https://peaklabs.zendesk.com/hc/en-us/articles/47933249423117-What-is-Peak-Pro
+
+[10] Peak: avlest tilbud for et 12-måneders gavekjøp.
+https://get.peak.net/en/gift
+
+[11] WHO: rapport om demenshandlingsplan, 11. desember 2024.
+https://apps.who.int/gb/ebwha/pdf_files/EB156/B156_36-en.pdf
+Brukt som bakgrunn om helseutfordringen, ikke til å anslå appmarkedets verdi.
+
+Internt kontrollgrunnlag:
+- src/lib/ritual.ts og src/components/training-session.tsx.
+- src/lib/crossword.ts, Python-generatoren og ordmiksresultatene.
+- TodayView, ProgressView, MembershipView, ShareJoy og forklaringssidene.
+- src/lib/offline.ts og vite.config.ts.
+- Kontaktfunksjonene og kontakt-/juridiske tekster på alle tre språk.
+- src/lib/i18n.ts, roadmap.md og prosjektets lagrede produktkrav.
+- Prosjektets publiseringsstatus og besøksmåling, med tidsrom i seksjon 8.
+
+SLUTT PÅ RAPPORTEN

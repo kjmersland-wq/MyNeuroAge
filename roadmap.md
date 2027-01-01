@@ -47,3 +47,7 @@ Sharing publication note: public social previews require republishing. Actual po
 - [x] Display and verify the approved developer role and postal address on contact, privacy and terms pages in all three languages, on desktop and mobile.
 - [x] Present Kjell Mersland as a private individual (no registered company).
 - [ ] Waiting on user: connect Brevo, then send and confirm one real test message.
+
+## Product and business report
+- [x] Write a complete Norwegian TXT report for GitHub only: current features, competitors, potential, revenue scenarios and limitations.
+- [x] Verify sources, numerical examples and the finished report; keep the public app unchanged.
